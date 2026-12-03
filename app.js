@@ -2030,7 +2030,10 @@ function connectGuess(correct) {
     const p = state.players[state.currentPlayerIdx];
     p.score += pts;
     logEntry(p, 'right', pts);
-    state.anchorIdx = state.currentPlayerIdx;   // control follows the winner (next connect)
+    // Catching a connect passed on to you is a bonus and doesn't use up your turn: the order
+    // carries on from the player it was first asked to, so the next connect goes to the seat
+    // after them (as with a bounced MCQ in Long and Theme rounds).
+    state.anchorIdx = state.originalPlayerIdx != null ? state.originalPlayerIdx : state.currentPlayerIdx;
     connectReveal(state.currentPlayerIdx, pts);
   } else {
     logEntry(state.players[state.currentPlayerIdx], 'wrong', 0);  // wrong guess: 0, forfeit
