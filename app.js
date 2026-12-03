@@ -29,7 +29,10 @@ const THEME_OPTIONS = [
 // Kashmir and Science & Technology joined on 2026-11-09 as sets made for their own round.
 // Picture This: Harder joined on 2026-11-18 (famous names, unfamiliar pictures).
 const THEME_ONLY_TAGS = ['lost_in_translation', 'passbooks_floppies', 'picture_this', 'current_affairs',
-                         'kashmir', 'science_tech', 'picture_this_hard'];
+                         'kashmir', 'science_tech', 'picture_this_hard',
+                         // Young Mode themes (2026-12-03)
+                         'young_binge', 'young_bolly', 'young_playlist', 'young_sport',
+                         'young_startups', 'young_plates'];
 
 // Picture questions carry `image` (a file under images/pt/) and `credit` (the free-licence
 // attribution, shown after the reveal).
@@ -129,8 +132,63 @@ function isStlQuestion(q) {
   return Array.isArray(q.themes) && q.themes.includes(STL_MODE_TAG);
 }
 
+// Young Mode (2026-12-03): a set for urban 22-to-34-year-olds. Every question comes from the
+// batch tagged `young_mode`; family games never see it. Theme rounds left on "Freshest
+// theme" get, at the start of each game, the themes with the most questions nobody at the
+// table has seen, so three games cover each of the six themes twice.
+const YOUNG_MODE_TAG = 'young_mode';
+const YOUNG_AUTO_THEME = 'young_auto';
+const YOUNG_THEME_OPTIONS = [
+  { id: YOUNG_AUTO_THEME,  label: 'Freshest theme (picked at the start)' },
+  { id: 'young_binge',     label: 'Binge Watch' },
+  { id: 'young_bolly',     label: 'Bollywood, 2000 onwards' },
+  { id: 'young_playlist',  label: 'Playlist' },
+  { id: 'young_sport',     label: 'Beyond Cricket' },
+  { id: 'young_startups',  label: 'Apps and Startups' },
+  { id: 'young_plates',    label: 'Plates and Places' },
+];
+// Lineup loaded when Young Mode is switched on (still editable on the setup screen).
+const YOUNG_LINEUP = [
+  { type: 'theme',   count: 6, theme: YOUNG_AUTO_THEME },
+  { type: 'theme',   count: 6, theme: YOUNG_AUTO_THEME },
+  { type: 'long',    count: 2 },
+  { type: 'theme',   count: 6, theme: YOUNG_AUTO_THEME },
+  { type: 'connect', count: 6 },
+  { type: 'theme',   count: 6, theme: YOUNG_AUTO_THEME },
+  { type: 'hotseat', count: HOTSEAT_SECONDS.length },
+];
+
+function isYoungQuestion(q) {
+  return Array.isArray(q.themes) && q.themes.includes(YOUNG_MODE_TAG);
+}
+// Which special set a question belongs to, and which one this game plays.
+function questionMode(q) { return isStlQuestion(q) ? 'stl' : isYoungQuestion(q) ? 'young' : 'normal'; }
+function gameMode() { return state.stlMode ? 'stl' : state.youngMode ? 'young' : 'normal'; }
+
+// Resolve "Freshest theme" rounds for this game (after buildPool, with partySeen loaded).
+function resolveYoungThemes() {
+  const real = YOUNG_THEME_OPTIONS.map(o => o.id).filter(id => id !== YOUNG_AUTO_THEME);
+  const isAuto = r => r.type === 'theme' && (r._auto || r.theme === YOUNG_AUTO_THEME);
+  const taken = new Set(state.rounds.filter(r => r.type === 'theme' && !isAuto(r)).map(r => r.theme));
+  const fresh = id => (state.pool.byTheme[id] || []).filter(q => !state.partySeen.has(q.id)).length;
+  const ranked = real.filter(id => !taken.has(id))
+    .sort((a, b) => fresh(b) - fresh(a) || real.indexOf(a) - real.indexOf(b));
+  let k = 0;
+  state.rounds.forEach(r => {
+    if (!isAuto(r) || !ranked.length) return;
+    r._auto = true;
+    r.theme = ranked[k % ranked.length];
+    k += 1;
+  });
+}
+// Put resolved rounds back to "Freshest theme" (setup screen, end of game).
+function unresolveYoungThemes() {
+  state.rounds.forEach(r => { if (r._auto) { r.theme = YOUNG_AUTO_THEME; delete r._auto; } });
+}
+
 function currentThemeOptions() {
   if (state.stlMode) return STL_THEME_OPTIONS;
+  if (state.youngMode) return YOUNG_THEME_OPTIONS;
   return state.iranianMode ? IRANIAN_THEME_OPTIONS : THEME_OPTIONS;
 }
 
@@ -179,6 +237,8 @@ const state = {
   iranianMode: false,
   stlMode: false,
   roundsBeforeStl: null,      // lineup to restore when St. Louis Mode is switched off
+  youngMode: false,
+  roundsBeforeYoung: null,    // lineup to restore when Young Mode is switched off
   hotseatWagers: [],          // the four wagers locked in by the player in the Hot Seat
   hotseatTally: 0,            // that player's net points so far in their Hot Seat run
   jodiActive: false,          // this round is being played in Jodi teams
@@ -257,6 +317,7 @@ function addPlayer() {
 function renderRounds() {
   const list = $('#round-list');
   list.innerHTML = '';
+  unresolveYoungThemes();
   state.rounds.forEach((r, i) => {
     const cells = [el('div', { class: 'label' }, roundLabel(r))];
 
@@ -266,7 +327,7 @@ function renderRounds() {
       // snap to the first available theme to keep the round playable.
       if (!themeOpts.some(o => o.id === r.theme)) r.theme = themeOpts[0].id;
       const sel = el('select', {
-        onchange: (e) => { r.theme = e.target.value; },
+        onchange: (e) => { r.theme = e.target.value; delete r._auto; },
       });
       themeOpts.forEach(opt => {
         const o = el('option', { value: opt.id }, opt.label);
@@ -374,7 +435,7 @@ function buildPool() {
   state.questions.forEach(q => {
     if (q.callback) return;                 // callbacks feed the end-game Long Tail only
     if (q.connect) {                        // connects feed Connect rounds only
-      if (state.stlMode === isStlQuestion(q)) state.pool.connect.push(q);
+      if (questionMode(q) === gameMode()) state.pool.connect.push(q);
       return;
     }
     // Theme-only questions go into their own theme's pool and nowhere else, so their
@@ -438,8 +499,10 @@ function iranianModeFilter() {
 // other game (normal or Iranian) never sees that batch.
 function modeFilterFn() {
   if (state.stlMode) return isStlQuestion;
+  if (state.youngMode) return isYoungQuestion;
   const iran = iranianModeFilter();
-  return iran ? (q => !isStlQuestion(q) && iran(q)) : (q => !isStlQuestion(q));
+  const normal = q => !isStlQuestion(q) && !isYoungQuestion(q);
+  return iran ? (q => normal(q) && iran(q)) : normal;
 }
 
 // ----- Question freshness / source selector -----
@@ -467,13 +530,14 @@ function recentDateSet() {
 function newBatchDate() {
   let latest = '';
   for (const q of state.questions) {
-    if (q.callback || q.connect || isThemeOnly(q) || isStlQuestion(q)) continue;
+    if (q.callback || q.connect || isThemeOnly(q) || isStlQuestion(q) || isYoungQuestion(q)) continue;
     if (q.created && q.created > latest) latest = q.created;
   }
   return recentDateSet().has(latest) ? latest : null;
 }
 function isNewQuestion(q, batchDate) {
-  return !!batchDate && q.created === batchDate && !q.callback && !q.connect && !isThemeOnly(q) && !isStlQuestion(q);
+  return !!batchDate && q.created === batchDate && !q.callback && !q.connect && !isThemeOnly(q) && !isStlQuestion(q)
+    && !isYoungQuestion(q);
 }
 
 // Count of new *playable* regular questions (callbacks and connects feed their own rounds).
@@ -493,6 +557,11 @@ function buildActiveQuestions() {
   // St. Louis Mode ignores the selector: its own batch is the whole pool.
   if (state.stlMode) {
     state.activeQuestions = all.filter(isStlQuestion);
+    return;
+  }
+  // Young Mode likewise plays only its own batch.
+  if (state.youngMode) {
+    state.activeQuestions = all.filter(isYoungQuestion);
     return;
   }
   if (state.questionSource === 'full' || state.iranianMode) {
@@ -1072,6 +1141,7 @@ function startGame() {
   state.used.clear();
   state.partySeen = loadAllPlayersSeen();
   buildPool();
+  if (state.youngMode) resolveYoungThemes();
 
   // Prime TTS — some browsers require a user gesture before speech works
   if (state.voiceHost) speak(' ');
@@ -1103,7 +1173,7 @@ async function startRound() {
     intro = `Long Question round. ${r.count} question${r.count > 1 ? 's' : ''} per player. Get it right and the next question moves to the next person.` + pounceNote;
     spokenIntro = 'Long Question round.' + (r.pounce ? ' Pounce and bounce is on.' : '') + (jodiOn ? ' A jodi round.' : '');
   } else if (r.type === 'theme') {
-    const t = [...THEME_OPTIONS, ...IRANIAN_THEME_OPTIONS, ...STL_THEME_OPTIONS].find(t => t.id === r.theme);
+    const t = [...THEME_OPTIONS, ...IRANIAN_THEME_OPTIONS, ...STL_THEME_OPTIONS, ...YOUNG_THEME_OPTIONS].find(t => t.id === r.theme);
     intro = `Theme round: ${t ? t.label : r.theme}. ${r.count} questions, control follows the correct answer.` + pounceNote;
     spokenIntro = `Theme round. ${t ? t.label : r.theme}.` + (r.pounce ? ' Pounce and bounce is on.' : '') + (jodiOn ? ' A jodi round.' : '');
   } else if (r.type === 'connect') {
@@ -1446,7 +1516,7 @@ function renderHeader() {
   if (r) {
     let label = `Round ${state.currentRoundIdx + 1} of ${state.rounds.length} • ${roundLabel(r)}`;
     if (r.type === 'theme') {
-      const t = [...THEME_OPTIONS, ...IRANIAN_THEME_OPTIONS, ...STL_THEME_OPTIONS].find(t => t.id === r.theme);
+      const t = [...THEME_OPTIONS, ...IRANIAN_THEME_OPTIONS, ...STL_THEME_OPTIONS, ...YOUNG_THEME_OPTIONS].find(t => t.id === r.theme);
       label += ` • ${t ? t.label : r.theme}`;
     }
     if (state.jodiActive) label += ` • Jodi: ${state.teams.map((_, t) => seatName(t)).join(' vs ')}`;
@@ -2023,7 +2093,7 @@ async function connectReveal(playerIdx, pts) {
 // ----- Long Tail (end-of-game callback round) -----
 async function startLongTailOrEnd() {
   // Iranian and St. Louis Modes skip Long Tail — callbacks are India-anchored connections.
-  if (state.iranianMode || state.stlMode) return endGame();
+  if (state.iranianMode || state.stlMode || state.youngMode) return endGame();
   const callbacks = state.questions.filter(q => q.callback && !state.used.has(q.id));
   if (!callbacks.length) return endGame();
   // Prefer a callback nobody at the table has seen; repeat one only when all are seen.
@@ -2128,6 +2198,7 @@ async function settleLongTail(playerIdx, correct) {
 function endGame() {
   // Persist this session's questions into each named player's individual seen-set
   persistSessionToPlayers();
+  unresolveYoungThemes();
 
   showScreen('end');
   renderWinnerView();
@@ -2322,6 +2393,7 @@ function renderSourceOptions() {
 // switching off restores it. Mutually exclusive with Iranian Mode.
 function setStlMode(on) {
   if (on === state.stlMode) return;
+  if (on && state.youngMode) setYoungMode(false);
   state.stlMode = on;
   $('#stl-mode').checked = on;
   if (on) {
@@ -2343,6 +2415,36 @@ function setStlMode(on) {
     const n = state.questions.filter(q => isStlQuestion(q) && !q.connect).length;
     const c = state.questions.filter(q => isStlQuestion(q) && q.connect).length;
     hint.textContent = `Plays only the St. Louis batch (${n} questions + ${c} connects); the Question set choice above is ignored and Long Tail is skipped. Theme rounds: Chitrahaar, Friends and MTV, Bangalore Days, Doctor Doctor, Sport, Stateside.`;
+    hint.style.display = on ? 'block' : 'none';
+  }
+}
+
+// Young Mode on/off. Switching on loads YOUNG_LINEUP (remembering the current lineup);
+// switching off restores it. Mutually exclusive with Iranian and St. Louis Modes.
+function setYoungMode(on) {
+  if (on === state.youngMode) return;
+  if (on && state.stlMode) setStlMode(false);
+  state.youngMode = on;
+  $('#young-mode').checked = on;
+  if (on) {
+    if (state.iranianMode) {
+      state.iranianMode = false;
+      $('#iranian-mode').checked = false;
+      const ih = $('#iranian-mode-hint');
+      if (ih) ih.style.display = 'none';
+    }
+    state.roundsBeforeYoung = state.rounds;
+    state.rounds = YOUNG_LINEUP.map(r => ({ ...r }));
+  } else if (state.roundsBeforeYoung) {
+    state.rounds = state.roundsBeforeYoung;
+    state.roundsBeforeYoung = null;
+  }
+  renderRounds();
+  const hint = $('#young-mode-hint');
+  if (hint) {
+    const n = state.questions.filter(q => isYoungQuestion(q) && !q.connect).length;
+    const c = state.questions.filter(q => isYoungQuestion(q) && q.connect).length;
+    hint.textContent = `Plays only the Young Mode set (${n} questions + ${c} connects); the Question set choice above is ignored and Long Tail is skipped. Rounds left on "Freshest theme" pick the themes this table has seen least. Finish each game so the app remembers what was asked.`;
     hint.style.display = on ? 'block' : 'none';
   }
 }
@@ -2398,6 +2500,7 @@ function init() {
   }));
   $('#iranian-mode').addEventListener('change', e => {
     if (e.target.checked && state.stlMode) setStlMode(false);
+    if (e.target.checked && state.youngMode) setYoungMode(false);
     state.iranianMode = e.target.checked;
     // Re-render rounds so the theme dropdown swaps to the right option set,
     // and snap any India-only theme back to a valid one.
@@ -2406,6 +2509,7 @@ function init() {
     if (hint) hint.style.display = state.iranianMode ? 'block' : 'none';
   });
   $('#stl-mode').addEventListener('change', e => setStlMode(e.target.checked));
+  $('#young-mode').addEventListener('change', e => setYoungMode(e.target.checked));
 
   $('#voice-select').addEventListener('change', e => {
     const v = getAllVoices().find(x => x.voiceURI === e.target.value);

@@ -64408,6 +64408,5099 @@ window.QUESTIONS_DATA = {
         "Khashaba Jadhav",
         "Guru Hanuman"
       ]
+    },
+    {
+      "id": "q1203y001",
+      "topic": "general",
+      "question": "This TVF series, first released online in 2019, was shot in colour and then graded into black and white in post-production. It follows teenagers cramming for the IIT entrance exam in a Rajasthan city packed with coaching institutes, guided by a physics teacher everyone calls Jeetu Bhaiya. Name the series.",
+      "answer": "Kota Factory",
+      "accept": [
+        "kota factory"
+      ],
+      "explanation": "Kota Factory, created by Saurabh Khanna for TVF, was graded into monochrome in post-production; Jitendra Kumar plays Jeetu Bhaiya, and later seasons streamed on Netflix.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Aspirants",
+        "Flames",
+        "Hostel Daze"
+      ]
+    },
+    {
+      "id": "q1203y002",
+      "topic": "general",
+      "question": "In this sitcom, first shown on Star One in 2004, a snobbish Mumbai socialite renames her daughter-in-law Manisha as Monisha because the original name sounds too middle class, while her younger son recites dreadful poetry to anyone who will listen. Name the show.",
+      "answer": "Sarabhai vs Sarabhai",
+      "accept": [
+        "sarabhai vs sarabhai",
+        "sarabhai versus sarabhai",
+        "sarabhai v s sarabhai",
+        "sarabhai"
+      ],
+      "explanation": "Sarabhai vs Sarabhai ran on Star One from 2004 to 2006, with Ratna Pathak Shah as Maya and Rajesh Kumar as the poet Rosesh, and returned on Hotstar in 2017.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Khichdi",
+        "Office Office",
+        "Dekh Bhai Dekh"
+      ]
+    },
+    {
+      "id": "q1203y003",
+      "topic": "general",
+      "question": "Season 2 of this Regency-era Netflix drama from Shonda Rhimes's production company introduced the Sharma sisters, Kate and Edwina. As the Sharma women prepare for Edwina's wedding, an instrumental version of the title song of the 2001 Hindi film Kabhi Khushi Kabhie Gham plays. Name the series.",
+      "answer": "Bridgerton",
+      "accept": [
+        "bridgerton"
+      ],
+      "explanation": "Kris Bowers's instrumental of the Kabhi Khushi Kabhie Gham title track plays in episode six of Bridgerton's second season, released in 2022.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Sanditon",
+        "Downton Abbey",
+        "The Gilded Age"
+      ]
+    },
+    {
+      "id": "q1203y004",
+      "topic": "general",
+      "question": "Vikramaditya Motwane's 2023 Prime Video period drama follows a fictional Bombay film studio called Roy Talkies in the late 1940s, where a loyal lab assistant becomes a matinee idol. Its one-word title is the film trade's word for a long theatrical run, a silver one lasting twenty-five weeks. The sixties star Rajendra Kumar was even nicknamed after it. Name the series.",
+      "answer": "Jubilee",
+      "accept": [
+        "jubilee"
+      ],
+      "explanation": "Jubilee, co-created by Vikramaditya Motwane and Soumik Sen, stars Prosenjit Chatterjee as Srikant Roy, Aditi Rao Hydari and Aparshakti Khurana.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Matinee",
+        "Premiere",
+        "Houseful"
+      ]
+    },
+    {
+      "id": "q1203y005",
+      "topic": "general",
+      "question": "In Squid Game, a giant doll made the Korean version of the playground game Red Light, Green Light famous worldwide. The Korean chant literally announces that South Korea's national flower has bloomed. Which flower is that?",
+      "answer": "Hibiscus",
+      "accept": [
+        "hibiscus",
+        "rose of sharon",
+        "mugunghwa",
+        "hibiscus syriacus",
+        "syrian hibiscus"
+      ],
+      "explanation": "The chant Mugunghwa kkochi pieotseumnida means the mugunghwa has bloomed; the mugunghwa, Hibiscus syriacus or rose of Sharon, is South Korea's national flower.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Cherry blossom",
+        "Magnolia",
+        "Plum blossom"
+      ]
+    },
+    {
+      "id": "q1203y006",
+      "topic": "general",
+      "question": "Mindy Kaling's Netflix teen comedy Never Have I Ever follows Devi Vishwakumar, a hot-headed Tamil-American high-schooler in California. Her story is narrated, unexpectedly, by a tennis legend famous for his own on-court tantrums. Name him.",
+      "answer": "John McEnroe",
+      "accept": [
+        "john mcenroe",
+        "mcenroe",
+        "john mc enroe"
+      ],
+      "explanation": "John McEnroe, the idol of Devi's late father, narrates most episodes of Never Have I Ever, and his famous temper mirrors Devi's own outbursts.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Andre Agassi",
+        "Jimmy Connors",
+        "Bjorn Borg"
+      ]
+    },
+    {
+      "id": "q1203y007",
+      "topic": "general",
+      "question": "In May 2018 Fox cancelled this police sitcom, created by Dan Goor and Michael Schur and set in a fictional precinct of the New York police department. After a fan campaign on social media, NBC picked it up for another season about thirty hours later. Name the show.",
+      "answer": "Brooklyn Nine-Nine",
+      "accept": [
+        "brooklyn nine-nine",
+        "brooklyn nine nine",
+        "brooklyn 99",
+        "b99"
+      ],
+      "explanation": "Brooklyn Nine-Nine, starring Andy Samberg as Jake Peralta, ran on Fox from 2013 to 2018 and then on NBC until 2021.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Parks and Recreation",
+        "Superstore",
+        "The Good Place"
+      ]
+    },
+    {
+      "id": "q1203y008",
+      "topic": "general",
+      "question": "Jason Sudeikis first played this folksy American football coach in 2013 promos for NBC Sports' new Premier League coverage, in which he is hired, absurdly, to manage Tottenham Hotspur. Seven years later the character got his own comedy series on Apple TV Plus. Name the character.",
+      "answer": "Ted Lasso",
+      "accept": [
+        "ted lasso",
+        "lasso"
+      ],
+      "explanation": "Ted Lasso began as an NBC Sports promo character in 2013 and became an Apple TV Plus series in 2020.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Coach Taylor",
+        "Coach Beard",
+        "Mike Bassett"
+      ]
+    },
+    {
+      "id": "q1203y009",
+      "topic": "general",
+      "question": "In this TVF series on SonyLIV, the everyday squabbles of the middle-class Mishra family, sons Annu and Aman included, are narrated by a clay object in their home that also gives the show its name. Name the series.",
+      "answer": "Gullak",
+      "accept": [
+        "gullak"
+      ],
+      "explanation": "Gullak means piggy bank; the clay gullak, voiced by Shivankit Singh Parihar, narrates the Mishra family's anecdotes from the first season in 2019.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Yeh Meri Family",
+        "Home Shanti",
+        "Tripling"
+      ]
+    },
+    {
+      "id": "q1203y010",
+      "topic": "general",
+      "question": "This 2015 TVF web series, whose first episode was titled Tu Beer Hai, follows four friends who quit their jobs to build a startup. Its one-word title can describe both the jugs that beer is served in and founders making their case to investors. Name the series.",
+      "answer": "Pitchers",
+      "accept": [
+        "pitchers",
+        "tvf pitchers",
+        "the pitchers"
+      ],
+      "explanation": "TVF Pitchers premiered in June 2015 with Naveen Kasturia, Jitendra Kumar, Arunabh Kumar and Abhay Mahajan; a second season came on ZEE5 in 2022.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Tumblers",
+        "Founders",
+        "Mugs"
+      ]
+    },
+    {
+      "id": "q1203y011",
+      "topic": "general",
+      "question": "Since July 2008, the electronics-shop owner Jethalal Gada, his wife Daya, their son Tapu and the strict tuition teacher Bhide have all lived in the same fictional Mumbai housing society on Sony SAB. The show itself grew out of a Gujarati humourist's weekly magazine column. Name the housing society.",
+      "answer": "Gokuldham Society",
+      "accept": [
+        "gokuldham",
+        "gokuldham society",
+        "gokuldham co-operative housing society",
+        "gokuldham cooperative housing society"
+      ],
+      "explanation": "Taarak Mehta Ka Ooltah Chashmah, based on Tarak Mehta's Chitralekha column Duniya Ne Undha Chashma, is set in Gokuldham Co-operative Housing Society.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Vrindavan Society",
+        "Navrang Society",
+        "Anand Vihar Society"
+      ]
+    },
+    {
+      "id": "q1203y012",
+      "topic": "general",
+      "question": "Netflix's Stranger Things opens in 1983 with four boys playing a tabletop fantasy game in a basement in Hawkins, Indiana. When a creature from another dimension starts hunting them, they call it the Demogorgon, after a demon prince from that same game. Name the game.",
+      "answer": "Dungeons and Dragons",
+      "accept": [
+        "dungeons and dragons",
+        "dungeons & dragons",
+        "d and d",
+        "dnd",
+        "d&d",
+        "dungeons n dragons"
+      ],
+      "explanation": "The boys of Stranger Things borrow the name Demogorgon from Dungeons and Dragons, where he is the Prince of Demons.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Warhammer",
+        "Magic the Gathering",
+        "Pathfinder"
+      ]
+    },
+    {
+      "id": "q1203y013",
+      "topic": "general",
+      "question": "Every 23 December, some fans mark Festivus, the holiday for the rest of us, with a bare aluminium pole, an Airing of Grievances and Feats of Strength. The holiday was popularised by a December 1997 episode of which New York sitcom of the nineties?",
+      "answer": "Seinfeld",
+      "accept": [
+        "seinfeld"
+      ],
+      "explanation": "Festivus reached the world through the Seinfeld episode The Strike, first aired on 18 December 1997 and co-written by Dan O'Keefe, whose father invented the holiday.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Friends",
+        "Mad About You",
+        "Spin City"
+      ]
+    },
+    {
+      "id": "q1203y014",
+      "topic": "general",
+      "question": "In this children's TV show of the early 2000s, a schoolboy named Sanju finds a magic pencil that brings whatever he draws to life. Name the show.",
+      "answer": "Shaka Laka Boom Boom",
+      "accept": [
+        "shaka laka boom boom",
+        "shakalaka boom boom",
+        "shaka laka"
+      ],
+      "explanation": "Shaka Laka Boom Boom began on DD National in 2000 and moved to Star Plus in 2002, where Kinshuk Vaidya played Sanju.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_binge",
+        "young_mode"
+      ],
+      "distractors": [
+        "Son Pari",
+        "Shararat",
+        "Baal Veer"
+      ]
+    },
+    {
+      "id": "q1203y015",
+      "topic": "cinema",
+      "question": "In Rajkumar Hirani's 2006 sequel, a big-hearted Mumbai goon starts seeing visions of the Mahatma and swaps muscle for flowers, polite persistence and non-violent protest. What word did the film popularise for this new style of protest?",
+      "answer": "Gandhigiri",
+      "accept": [
+        "gandhigiri",
+        "gandhi giri"
+      ],
+      "explanation": "Lage Raho Munna Bhai popularised Gandhigiri, and Gandhigiri-style protests, such as mailing flowers to officials, followed the film.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Satyagraha",
+        "Dadagiri",
+        "Bhaigiri"
+      ]
+    },
+    {
+      "id": "q1203y016",
+      "topic": "cinema",
+      "question": "Mumbai's dabbawalas are famed for almost never getting a delivery wrong. In Ritesh Batra's 2013 film, one rare mix-up sends a young wife's carefully cooked meals to a lonely accountant about to retire, played by Irrfan Khan, and the two begin exchanging notes. Name the film.",
+      "answer": "The Lunchbox",
+      "accept": [
+        "the lunchbox",
+        "lunchbox",
+        "dabba"
+      ],
+      "explanation": "The Lunchbox, with Irrfan Khan as Saajan Fernandes and Nimrat Kaur as Ila, screened in Critics' Week at Cannes in 2013 and won its Viewers' Choice Award.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Ship of Theseus",
+        "Qissa",
+        "Titli"
+      ]
+    },
+    {
+      "id": "q1203y017",
+      "topic": "books",
+      "question": "In the second half of the 2013 film Lootera, an ailing Sonakshi Sinha pins her hopes on the last leaf clinging to a tree outside her window, and Ranveer Singh secretly ties a painted leaf to the branch. That half adapts a 1907 short story by which American writer famous for surprise endings?",
+      "answer": "O. Henry",
+      "accept": [
+        "o henry",
+        "o. henry",
+        "ohenry",
+        "william sydney porter"
+      ],
+      "explanation": "Lootera's second half adapts O. Henry's 1907 short story The Last Leaf; O. Henry was the pen name of William Sydney Porter.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Mark Twain",
+        "Edgar Allan Poe",
+        "Ernest Hemingway"
+      ]
+    },
+    {
+      "id": "q1203y018",
+      "topic": "cinema",
+      "question": "Zoya Akhtar's 2015 film Dil Dhadakne Do follows the squabbling Mehra family on a Mediterranean voyage aboard a luxury liner for the parents' thirtieth anniversary. The story is narrated by the family dog, voiced by which superstar?",
+      "answer": "Aamir Khan",
+      "accept": [
+        "aamir khan",
+        "aamir"
+      ],
+      "explanation": "Aamir Khan voices Pluto, the Mehra family's dog and narrator, in Dil Dhadakne Do.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Shah Rukh Khan",
+        "Salman Khan",
+        "Akshay Kumar"
+      ]
+    },
+    {
+      "id": "q1203y019",
+      "topic": "cinema",
+      "question": "In Zindagi Na Milegi Dobara, three friends on a bachelor road trip through Spain each choose one adventure. They go deep-sea diving on the Costa Brava and skydiving over Seville, and finally run with the bulls at the San Fermin festival. In which city does that final run take place?",
+      "answer": "Pamplona",
+      "accept": [
+        "pamplona",
+        "iruna",
+        "iruña"
+      ],
+      "explanation": "Imran's challenge, the running of the bulls at San Fermin in Pamplona, is the climax of the 2011 film.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Bunol",
+        "Valencia",
+        "Granada"
+      ]
+    },
+    {
+      "id": "q1203y020",
+      "topic": "cinema",
+      "question": "In R. Balki's 2009 film, Amitabh Bachchan won the National Award for playing Auro, a witty schoolboy with progeria, a rare condition that ages the body early. Auro's father is played by Amitabh's own son. Name this film, whose short title is what Auro calls his dad.",
+      "answer": "Paa",
+      "accept": [
+        "paa",
+        "pa"
+      ],
+      "explanation": "In Paa, Amitabh Bachchan plays Auro and Abhishek Bachchan plays his father Amol Arte, with Vidya Balan as his mother; it won Amitabh his third National Award for Best Actor.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Baghban",
+        "Piku",
+        "Cheeni Kum"
+      ]
+    },
+    {
+      "id": "q1203y021",
+      "topic": "cinema",
+      "question": "In Ayan Mukerji's 2013 film, Ranbir Kapoor's restless Bunny tells Naina that he wants to fly, to run, even to fall, but never to stop. Name the film.",
+      "answer": "Yeh Jawaani Hai Deewani",
+      "accept": [
+        "yeh jawaani hai deewani",
+        "yeh jawani hai deewani",
+        "ye jawani hai deewani",
+        "yjhd"
+      ],
+      "explanation": "Yeh Jawaani Hai Deewani starred Ranbir Kapoor as Bunny and Deepika Padukone as Naina; Bunny's line in Hindi begins Main udna chahta hoon.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Wake Up Sid",
+        "Tamasha",
+        "Bachna Ae Haseeno"
+      ]
+    },
+    {
+      "id": "q1203y022",
+      "topic": "cinema",
+      "question": "In Om Shanti Om, Shah Rukh Khan declares that if you want something with all your heart, the whole universe conspires to bring it to you. A strikingly similar sentence appears in which 1988 novel by a Brazilian author, about a shepherd boy's journey to the pyramids?",
+      "answer": "The Alchemist",
+      "accept": [
+        "the alchemist",
+        "alchemist",
+        "o alquimista"
+      ],
+      "explanation": "Paulo Coelho's The Alchemist, written in Portuguese in 1988, says that when you really want something to happen, the whole universe will conspire so that your wish comes true.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "The Little Prince",
+        "Siddhartha",
+        "Jonathan Livingston Seagull"
+      ]
+    },
+    {
+      "id": "q1203y023",
+      "topic": "cinema",
+      "question": "In this 2015 film set in Haridwar in 1995, a young cassette-shop owner is pushed into an arranged marriage with Sandhya, played by Bhumi Pednekar in her debut, and the couple's fortunes turn on a race in which husbands must carry their wives. Name the film.",
+      "answer": "Dum Laga Ke Haisha",
+      "accept": [
+        "dum laga ke haisha",
+        "dum lagaa ke haisha",
+        "dum laga ke haisa"
+      ],
+      "explanation": "Sharat Katariya's Dum Laga Ke Haisha starred Ayushmann Khurrana and Bhumi Pednekar and won the National Award for Best Hindi Film.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Hindi Medium",
+        "Badhaai Ho",
+        "Bala"
+      ]
+    },
+    {
+      "id": "q1203y024",
+      "topic": "cinema",
+      "question": "She choreographed Chaiyya Chaiyya on the roof of a moving train and shared a Tony Award nomination for the choreography of the Broadway musical Bombay Dreams, then turned director in 2004 with a Shah Rukh Khan film. Name her.",
+      "answer": "Farah Khan",
+      "accept": [
+        "farah khan",
+        "farah"
+      ],
+      "explanation": "Farah Khan won a Filmfare award for Chaiyya Chaiyya, was nominated for the Tony for Best Choreography with Anthony Van Laast for Bombay Dreams, and made her directing debut with Main Hoon Na in 2004.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Saroj Khan",
+        "Vaibhavi Merchant",
+        "Geeta Kapur"
+      ]
+    },
+    {
+      "id": "q1203y025",
+      "topic": "cinema",
+      "question": "Sanjay Leela Bhansali's 2005 film Black stars Rani Mukerji as Michelle, a girl who can neither see nor hear, and the eccentric teacher who finally breaks through to her. The story was inspired by the life and 1903 autobiography of which American writer and activist?",
+      "answer": "Helen Keller",
+      "accept": [
+        "helen keller",
+        "keller"
+      ],
+      "explanation": "Black drew on Helen Keller's life and her 1903 autobiography The Story of My Life, and won the National Award for Best Hindi Feature Film.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Eleanor Roosevelt",
+        "Louisa May Alcott",
+        "Rachel Carson"
+      ]
+    },
+    {
+      "id": "q1203y026",
+      "topic": "cinema",
+      "question": "In this 2007 Hindi comedy, a snobbish music producer invites a chatty income-tax inspector named Bharat Bhushan, who fancies himself a singer, to dinner so that his friends can laugh at him, and pays dearly for it. It was a remake of Francis Veber's French farce The Dinner Game. Name the Hindi film.",
+      "answer": "Bheja Fry",
+      "accept": [
+        "bheja fry"
+      ],
+      "explanation": "Sagar Ballary's Bheja Fry, with Vinay Pathak as Bharat Bhushan and Rajat Kapoor as the host, remade the 1998 French film Le Diner de Cons.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Mixed Doubles",
+        "Bhagam Bhag",
+        "Dhol"
+      ]
+    },
+    {
+      "id": "q1203y027",
+      "topic": "cinema",
+      "question": "In Dibakar Banerjee's 2006 debut, a middle-class Delhi family loses its plot of land to a smooth builder played by Boman Irani, so the family stages an elaborate con to win it back. Name the film.",
+      "answer": "Khosla Ka Ghosla",
+      "accept": [
+        "khosla ka ghosla",
+        "khosla ka ghosla!"
+      ],
+      "explanation": "Khosla Ka Ghosla, with Anupam Kher as Kamal Kishore Khosla, won the National Award for Best Hindi Feature Film.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Do Dooni Chaar",
+        "Oye Lucky Lucky Oye",
+        "Band Baaja Baaraat"
+      ]
+    },
+    {
+      "id": "q1203y028",
+      "topic": "cinema",
+      "question": "In Ashwiny Iyer Tiwari's 2017 film, a tomboyish small-town girl played by Kriti Sanon reads a novel whose heroine seems just like her, and sets out to find its author, who turns out to be more complicated than she expects. The film was adapted from The Ingredients of Love, a novel published under the name Nicolas Barreau. Name the film.",
+      "answer": "Bareilly Ki Barfi",
+      "accept": [
+        "bareilly ki barfi",
+        "bareily ki barfi",
+        "bareilly ki barfee"
+      ],
+      "explanation": "Bareilly Ki Barfi, starring Kriti Sanon, Ayushmann Khurrana and Rajkummar Rao, is based on Nicolas Barreau's novel The Ingredients of Love.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_bolly",
+        "young_mode"
+      ],
+      "distractors": [
+        "Luka Chuppi",
+        "Mimi",
+        "Raabta"
+      ]
+    },
+    {
+      "id": "q1203y029",
+      "topic": "cinema",
+      "question": "On 21 July 2023, Greta Gerwig's pink comedy about a famous doll and Christopher Nolan's biopic of a physicist opened on the same day, and the internet fused the two into a single portmanteau and a double-feature craze. What was it called?",
+      "answer": "Barbenheimer",
+      "accept": [
+        "barbenheimer"
+      ],
+      "explanation": "Barbenheimer was the meme-driven phenomenon around the simultaneous release of Barbie and Oppenheimer on 21 July 2023.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Oppenbarbie",
+        "Barbomb",
+        "Nolanwig"
+      ]
+    },
+    {
+      "id": "q1203y030",
+      "topic": "cinema",
+      "question": "In the 2023 animated film Spider-Man Across the Spider-Verse, Pavitr Prabhakar, the Spider-Man of India, swings through a crowded city that fuses Mumbai with Manhattan. What is that city called?",
+      "answer": "Mumbattan",
+      "accept": [
+        "mumbattan",
+        "mumbhattan",
+        "mumbatten"
+      ],
+      "explanation": "Mumbattan is Pavitr Prabhakar's home city in Across the Spider-Verse, where he is voiced in English by Karan Soni.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Bombattan",
+        "Mumbai Nagar",
+        "New Bombay"
+      ]
+    },
+    {
+      "id": "q1203y031",
+      "topic": "cinema",
+      "question": "In late March 2025, after ChatGPT gained a new image generator, social media filled with photographs redrawn in the soft, hand-painted look of one Japanese animation studio, and even Sam Altman of OpenAI changed his profile picture to one. Name the studio.",
+      "answer": "Studio Ghibli",
+      "accept": [
+        "studio ghibli",
+        "ghibli"
+      ],
+      "explanation": "The new image generation built into GPT-4o, launched in ChatGPT in late March 2025, set off a viral wave of pictures in the style of Studio Ghibli films.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Toei Animation",
+        "Studio Pierrot",
+        "Kyoto Animation"
+      ]
+    },
+    {
+      "id": "q1203y032",
+      "topic": "books",
+      "question": "In a comedy sketch for Queen Elizabeth the Second's celebrations of seventy years on the throne, in June 2022, the Queen took tea with a bear from darkest Peru and revealed that she, too, keeps a marmalade sandwich in her handbag for emergencies. Name the bear, called after the London railway station where he was found.",
+      "answer": "Paddington",
+      "accept": [
+        "paddington",
+        "paddington bear"
+      ],
+      "explanation": "Paddington, created by Michael Bond in 1958, joined the Queen in a pre-recorded sketch for the Platinum Party at the Palace on 4 June 2022.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Winnie the Pooh",
+        "Rupert Bear",
+        "Fozzie Bear"
+      ]
+    },
+    {
+      "id": "q1203y033",
+      "topic": "general",
+      "question": "The internet prank of sending a link that promises one thing but opens a 1987 music video instead took off in 2007, and the singer himself sprang it on millions of television viewers at the Macy's Thanksgiving parade in 2008. Name the singer whose first name the prank carries.",
+      "answer": "Rick Astley",
+      "accept": [
+        "rick astley",
+        "astley"
+      ],
+      "explanation": "Rickrolling uses Rick Astley's 1987 hit Never Gonna Give You Up; it spread from 4chan in 2007.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Rick Springfield",
+        "Ricky Martin",
+        "Rick James"
+      ]
+    },
+    {
+      "id": "q1203y034",
+      "topic": "cinema",
+      "question": "Most film franchises inspire theme-park rides, but this one went the other way. It began as a Disneyland ride that opened in 1967, the last one Walt Disney personally oversaw, and became a blockbuster film series in 2003. Name the franchise.",
+      "answer": "Pirates of the Caribbean",
+      "accept": [
+        "pirates of the caribbean",
+        "pirates of the carribean",
+        "pirates"
+      ],
+      "explanation": "The Pirates of the Caribbean ride opened at Disneyland on 18 March 1967 and inspired the film series that began with The Curse of the Black Pearl in 2003.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Indiana Jones",
+        "Jurassic Park",
+        "Toy Story"
+      ]
+    },
+    {
+      "id": "q1203y035",
+      "topic": "general",
+      "question": "The first video ever uploaded to YouTube, in April 2005, is a 19-second clip called Me at the Zoo, in which co-founder Jawed Karim stands at the San Diego Zoo in front of two large animals. Which animals?",
+      "answer": "Elephants",
+      "accept": [
+        "elephants",
+        "elephant"
+      ],
+      "explanation": "In Me at the Zoo, Jawed Karim notes that the cool thing about the elephants is their really, really, really long trunks.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Giraffes",
+        "Hippos",
+        "Rhinos"
+      ]
+    },
+    {
+      "id": "q1203y036",
+      "topic": "general",
+      "question": "In 2023 this Indian comedian won an International Emmy for best comedy for his Netflix stand-up special Landing, and a year later he hosted the International Emmy Awards ceremony itself in New York. Name him.",
+      "answer": "Vir Das",
+      "accept": [
+        "vir das",
+        "das"
+      ],
+      "explanation": "Vir Das: Landing shared the 2023 International Emmy for comedy with Derry Girls, and Das hosted the 52nd International Emmy Awards in New York on 25 November 2024.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Zakir Khan",
+        "Kenny Sebastian",
+        "Biswa Kalyan Rath"
+      ]
+    },
+    {
+      "id": "q1203y037",
+      "topic": "cinema",
+      "question": "In the 2008 animated film Kung Fu Panda, the clumsy panda Po dreams of kung fu while working in his adoptive father's noodle restaurant. His father, Mr Ping, is quite obviously not a panda. What kind of animal is he?",
+      "answer": "Goose",
+      "accept": [
+        "goose",
+        "a goose",
+        "chinese goose"
+      ],
+      "explanation": "Mr Ping, voiced by James Hong, is a goose who runs a noodle restaurant and raised Po, voiced by Jack Black.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Crane",
+        "Rooster",
+        "Peacock"
+      ]
+    },
+    {
+      "id": "q1203y038",
+      "topic": "cinema",
+      "question": "For the 2011 film Mission Impossible Ghost Protocol, this actor climbed the outside of the Burj Khalifa in Dubai himself, secured by cables that were later erased digitally. Name him.",
+      "answer": "Tom Cruise",
+      "accept": [
+        "tom cruise",
+        "cruise"
+      ],
+      "explanation": "Tom Cruise performed the Burj Khalifa climb in Brad Bird's Ghost Protocol, which also featured Anil Kapoor as a Mumbai media tycoon.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Matt Damon",
+        "Keanu Reeves",
+        "Daniel Craig"
+      ]
+    },
+    {
+      "id": "q1203y039",
+      "topic": "general",
+      "question": "This blue robotic cat, sent back from the twenty-second century to help a hopeless schoolboy, pulls gadgets out of a four-dimensional pocket. He has no ears because a robotic mouse chewed them off, which is why he is terrified of mice. Name him.",
+      "answer": "Doraemon",
+      "accept": [
+        "doraemon"
+      ],
+      "explanation": "Doraemon, created by Fujiko F. Fujio, was sent back in time to help Nobita; the anime reached Indian television in 2005.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Astro Boy",
+        "Korosuke",
+        "Hello Kitty"
+      ]
+    },
+    {
+      "id": "q1203y040",
+      "topic": "cinema",
+      "question": "His face is rarely seen in his most famous roles. He gave motion-capture performances as Gollum in The Lord of the Rings, as the giant ape in the 2005 King Kong, and as the ape leader in the Planet of the Apes reboot. He later directed Mowgli and a Venom sequel. Name this actor.",
+      "answer": "Andy Serkis",
+      "accept": [
+        "andy serkis",
+        "serkis"
+      ],
+      "explanation": "Andy Serkis, co-founder of the performance-capture studio The Imaginarium, also directed Breathe, Mowgli: Legend of the Jungle and Venom: Let There Be Carnage.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Doug Jones",
+        "Toby Kebbell",
+        "Benedict Cumberbatch"
+      ]
+    },
+    {
+      "id": "q1203y041",
+      "topic": "books",
+      "question": "Lauren Weisberger wrote her 2003 novel The Devil Wears Prada after working as personal assistant to the editor of American Vogue, and reviewers saw that editor in the icy Miranda Priestly, whom Meryl Streep played on screen in 2006. Name the editor.",
+      "answer": "Anna Wintour",
+      "accept": [
+        "anna wintour",
+        "wintour"
+      ],
+      "explanation": "Weisberger was Anna Wintour's assistant at Vogue, and some reviewers saw Wintour as the inspiration for Miranda Priestly.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Tina Brown",
+        "Diana Vreeland",
+        "Carine Roitfeld"
+      ]
+    },
+    {
+      "id": "q1203y042",
+      "topic": "books",
+      "question": "A 2005 bestseller by the economist Steven Levitt and the journalist Stephen Dubner, which applied economic thinking to everyday puzzles, spun off a long-running radio show and podcast hosted by Dubner. Give the one-word title shared by the book and the show.",
+      "answer": "Freakonomics",
+      "accept": [
+        "freakonomics",
+        "freakonomics radio"
+      ],
+      "explanation": "Freakonomics Radio, hosted by Stephen Dubner with Levitt as a regular guest, is a spin-off of the 2005 book.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Nudge",
+        "Outliers",
+        "Blink"
+      ]
+    },
+    {
+      "id": "q1203y043",
+      "topic": "general",
+      "question": "On this BBC radio programme, first broadcast in 1942, guests imagine being cast away alone and pick eight recordings, a book and one luxury item to take with them, besides the complete works of Shakespeare and a religious or philosophical text. Name the programme.",
+      "answer": "Desert Island Discs",
+      "accept": [
+        "desert island discs"
+      ],
+      "explanation": "Desert Island Discs was devised by Roy Plomley and first broadcast on 29 January 1942; Lauren Laverne first presented it in 2018.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Just a Minute",
+        "In Our Time",
+        "The Archers"
+      ]
+    },
+    {
+      "id": "q1203y044",
+      "topic": "music",
+      "question": "In April 2024 a 2022 love song from Brahmastra, composed by Pritam with words by Amitabh Bhattacharya and sung by Arijit Singh, became the first Indian song to pass 500 million streams on the world's biggest music-streaming app. Name it.",
+      "answer": "Kesariya",
+      "accept": [
+        "kesariya"
+      ],
+      "explanation": "Kesariya, sung by Arijit Singh for Brahmastra: Part One, crossed 500 million streams on the biggest music-streaming app in April 2024.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Apna Bana Le",
+        "Chaleya",
+        "Satranga"
+      ]
+    },
+    {
+      "id": "q1203y045",
+      "topic": "music",
+      "question": "In 2022 the Oslo dance crew Quick Style went viral with a routine at one of their members' weddings, set to a 2016 party song sung by Amar Arshi, Badshah and Neha Kakkar for the film Baar Baar Dekho. Name the song.",
+      "answer": "Kala Chashma",
+      "accept": [
+        "kala chashma",
+        "kaala chashma"
+      ],
+      "explanation": "Kala Chashma, from Baar Baar Dekho with Katrina Kaif and Sidharth Malhotra, found a new global audience in 2022 through Quick Style's wedding dance.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Genda Phool",
+        "DJ Waley Babu",
+        "Abhi Toh Party Shuru Hui Hai"
+      ]
+    },
+    {
+      "id": "q1203y046",
+      "topic": "music",
+      "question": "In October 2024 the K-pop singer Rosé teamed up with Bruno Mars on a song named after a Korean drinking game, with the game's chant as its chorus. It spent twelve weeks at the top of the Billboard Global 200. Name the song.",
+      "answer": "APT.",
+      "accept": [
+        "apt",
+        "apt.",
+        "apartment",
+        "a p t"
+      ],
+      "explanation": "APT., from Rosé's album Rosie, takes its name from the drinking game Apartment and topped the Billboard Global 200 for 12 weeks.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Die with a Smile",
+        "Seven",
+        "Pink Venom"
+      ]
+    },
+    {
+      "id": "q1203y047",
+      "topic": "music",
+      "question": "Three James Bond films in a row, Skyfall, Spectre and No Time to Die, won the Oscar for Best Original Song with their theme songs. The third was written with her brother Finneas by which American singer, who later won a second Oscar for a song from Barbie?",
+      "answer": "Billie Eilish",
+      "accept": [
+        "billie eilish",
+        "eilish",
+        "billie"
+      ],
+      "explanation": "Billie Eilish and Finneas O'Connell won the 2022 Oscar for No Time to Die, after the themes of Skyfall and Spectre had won for the two previous Bond films.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Olivia Rodrigo",
+        "Lana Del Rey",
+        "Lady Gaga"
+      ]
+    },
+    {
+      "id": "q1203y048",
+      "topic": "music",
+      "question": "For Shah Rukh Khan's 2011 superhero film Ra One, Vishal and Shekhar brought in the Senegalese-American star Akon, who sang part of a duet with Hamsika Iyer in Hindi. Name the song, whose title translates roughly as flashy girl.",
+      "answer": "Chammak Challo",
+      "accept": [
+        "chammak challo",
+        "chamak challo"
+      ],
+      "explanation": "Chammak Challo from Ra One, composed by Vishal-Shekhar with Akon, featured Akon singing in Hindi alongside Hamsika Iyer.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Dard-e-Disco",
+        "Desi Girl",
+        "Bhaag DK Bose"
+      ]
+    },
+    {
+      "id": "q1203y049",
+      "topic": "music",
+      "question": "In 2013 Yo Yo Honey Singh made a tribute to Rajinikanth for the Chennai Express soundtrack, with Shah Rukh Khan and Deepika Padukone in the video. Its full title carried the tag The Thalaivar Tribute. Name the song.",
+      "answer": "Lungi Dance",
+      "accept": [
+        "lungi dance",
+        "the lungi dance"
+      ],
+      "explanation": "Lungi Dance, composed and sung by Honey Singh, came out with the Chennai Express soundtrack in 2013 as a tribute to Rajinikanth.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Titli",
+        "Ready Steady Po",
+        "Tera Rastaa Chhodoon Na"
+      ]
+    },
+    {
+      "id": "q1203y050",
+      "topic": "music",
+      "question": "Born Sooraj Cherukat in Malappuram and raised partly in Houston, this rapper shot the video for his 2024 hit Big Dawgs inside a well of death, the stunt arena familiar from Indian fairs. The song reached the Billboard Hot 100. What is his stage name?",
+      "answer": "Hanumankind",
+      "accept": [
+        "hanumankind",
+        "hanuman kind"
+      ],
+      "explanation": "Hanumankind's Big Dawgs, produced by Kalmi and filmed in a well of death in Kerala, peaked at number 23 on the Billboard Hot 100.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Dabzee",
+        "Vedan",
+        "Paal Dabba"
+      ]
+    },
+    {
+      "id": "q1203y051",
+      "topic": "music",
+      "question": "In November 2021 Billboard named a 2019 single the biggest hit in the history of its Hot 100, ending the long reign of Chubby Checker's The Twist. Name the Toronto singer, born Abel Tesfaye, who recorded it.",
+      "answer": "The Weeknd",
+      "accept": [
+        "the weeknd",
+        "weeknd"
+      ],
+      "explanation": "The Weeknd's Blinding Lights, after 90 weeks on the Hot 100, displaced The Twist at the top of Billboard's all-time chart in November 2021.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Drake",
+        "Shawn Mendes",
+        "Justin Bieber"
+      ]
+    },
+    {
+      "id": "q1203y052",
+      "topic": "music",
+      "question": "In August 2020 a South Korean boy band released its first song recorded fully in English. It debuted at number one on the Billboard Hot 100, a first for an all-South Korean act, and earned the group its first Grammy nomination. Name the band.",
+      "answer": "BTS",
+      "accept": [
+        "bts",
+        "bangtan boys",
+        "bangtan sonyeondan"
+      ],
+      "explanation": "BTS's Dynamite debuted at number one on the Hot 100 in 2020 and was nominated for Best Pop Duo or Group Performance.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "EXO",
+        "Stray Kids",
+        "Seventeen"
+      ]
+    },
+    {
+      "id": "q1203y053",
+      "topic": "music",
+      "question": "In May 2017 a remix featuring Justin Bieber took a reggaeton song by the Puerto Ricans Luis Fonsi and Daddy Yankee to number one in the United States, the first mostly Spanish-language chart-topper there since Macarena in 1996. Name the song.",
+      "answer": "Despacito",
+      "accept": [
+        "despacito"
+      ],
+      "explanation": "The Justin Bieber remix of Despacito reached number one on the Billboard Hot 100 in May 2017 and stayed there for 16 weeks.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Mi Gente",
+        "Bailando",
+        "Taki Taki"
+      ]
+    },
+    {
+      "id": "q1203y054",
+      "topic": "music",
+      "question": "On 1 February 2026, Debí Tirar Más Fotos became the first album entirely in Spanish to win the Grammy for Album of the Year. A week later its Puerto Rican singer headlined the Super Bowl halftime show. Name him.",
+      "answer": "Bad Bunny",
+      "accept": [
+        "bad bunny",
+        "benito"
+      ],
+      "explanation": "Bad Bunny won Album of the Year at the 2026 Grammys and headlined the Super Bowl LX halftime show on 8 February 2026.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "J Balvin",
+        "Daddy Yankee",
+        "Maluma"
+      ]
+    },
+    {
+      "id": "q1203y055",
+      "topic": "music",
+      "question": "Anurag Kashyap's 2009 film Dev D, with its brass-band heartbreak number Emosanal Atyachar, won its composer the National Award for best music direction. He went on to score Udaan and Lootera. Name him.",
+      "answer": "Amit Trivedi",
+      "accept": [
+        "amit trivedi",
+        "trivedi"
+      ],
+      "explanation": "Amit Trivedi won the National Film Award for Best Music Direction for Dev.D, the soundtrack that made his name.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Sneha Khanwilkar",
+        "Ram Sampath",
+        "Shantanu Moitra"
+      ]
+    },
+    {
+      "id": "q1203y056",
+      "topic": "music",
+      "question": "Udyan Sagar, who grew up in Ahmedabad, launched his 2015 album Bass Rani from the back of a truck during Mumbai's Ganesh festival, taking desi bass music onto the street. What is his stage name?",
+      "answer": "Nucleya",
+      "accept": [
+        "nucleya"
+      ],
+      "explanation": "Nucleya, born Udyan Sagar, released his debut album Bass Rani in 2015 at a Ganpati procession in Mumbai.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Ritviz",
+        "Lost Stories",
+        "Zaeden"
+      ]
+    },
+    {
+      "id": "q1203y057",
+      "topic": "music",
+      "question": "In 2008 a former keyboardist of the Rawalpindi pop band Vital Signs partnered with Coca-Cola to launch Coke Studio in Pakistan, and produced its first six seasons. Name him.",
+      "answer": "Rohail Hyatt",
+      "accept": [
+        "rohail hyatt",
+        "hyatt",
+        "rohail hayat"
+      ],
+      "explanation": "Rohail Hyatt, formerly of Vital Signs, created Coke Studio Pakistan in 2008 and produced seasons one to six, and later seasons 12 and 13.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_playlist",
+        "young_mode"
+      ],
+      "distractors": [
+        "Bilal Maqsood",
+        "Ali Azmat",
+        "Salman Ahmad"
+      ]
+    },
+    {
+      "id": "q1203y058",
+      "topic": "general",
+      "question": "In December 2024 Magnus Carlsen was fined two hundred dollars at the World Rapid Championship in New York for violating the dress code, and he quit the event rather than change. What was he wearing?",
+      "answer": "Jeans",
+      "accept": [
+        "jeans",
+        "denim",
+        "blue jeans",
+        "denims"
+      ],
+      "explanation": "FIDE fined Carlsen for wearing jeans and did not pair him for round nine when he refused to change; after FIDE relaxed the rule he returned for the World Blitz.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Shorts",
+        "Tracksuit",
+        "Baseball cap"
+      ]
+    },
+    {
+      "id": "q1203y059",
+      "topic": "general",
+      "question": "At Paris 2024 a 51-year-old pistol shooter took silver in the mixed team event wearing everyday glasses and a T-shirt, his free hand tucked in his pocket, and became a worldwide meme of effortless cool. Which country does he shoot for?",
+      "answer": "Turkey",
+      "accept": [
+        "turkey",
+        "türkiye",
+        "turkiye"
+      ],
+      "explanation": "Yusuf Dikeç and Şevval İlayda Tarhan won silver in the 10m air pistol mixed team, Türkiye's first Olympic shooting medal.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Greece",
+        "Serbia",
+        "Azerbaijan"
+      ]
+    },
+    {
+      "id": "q1203y060",
+      "topic": "cricket",
+      "question": "She had been left out of India's squad for the 2025 Women's World Cup and came in only as an injury replacement for Pratika Rawal. In the final against South Africa at Navi Mumbai she scored 87 and took two wickets to be named Player of the Match. Name her.",
+      "answer": "Shafali Verma",
+      "accept": [
+        "shafali verma",
+        "shafali",
+        "shefali verma",
+        "verma"
+      ],
+      "explanation": "Shafali Verma's 87 and two wickets helped India beat South Africa by 52 runs for their first Women's World Cup title in November 2025.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Richa Ghosh",
+        "Smriti Mandhana",
+        "Deepti Sharma"
+      ]
+    },
+    {
+      "id": "q1203y061",
+      "topic": "cricket",
+      "question": "On 23 April 2013 in Bengaluru, a Jamaican opener for Royal Challengers hit 175 not out off 66 balls against Pune Warriors, with seventeen sixes and a hundred that took just thirty balls. Name him.",
+      "answer": "Chris Gayle",
+      "accept": [
+        "chris gayle",
+        "gayle"
+      ],
+      "explanation": "Chris Gayle's 175 not out for RCB against Pune Warriors in 2013 included 17 sixes and a 30-ball hundred.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Kieron Pollard",
+        "Andre Russell",
+        "AB de Villiers"
+      ]
+    },
+    {
+      "id": "q1203y062",
+      "topic": "cricket",
+      "question": "The very first IPL match, on 18 April 2008 in Bengaluru, set the tone for the whole league when a New Zealand opener smashed 158 not out off 73 balls for Kolkata Knight Riders. Name him.",
+      "answer": "Brendon McCullum",
+      "accept": [
+        "brendon mccullum",
+        "mccullum",
+        "baz"
+      ],
+      "explanation": "Brendon McCullum's 158 not out, with 13 sixes, set up a 140-run win for KKR over RCB in the IPL's opening game.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Ross Taylor",
+        "Jacob Oram",
+        "Daniel Vettori"
+      ]
+    },
+    {
+      "id": "q1203y063",
+      "topic": "general",
+      "question": "At Paris 2024, a 37-year-old beat Carlos Alcaraz in the men's tennis final to win his first Olympic gold, completing a career Golden Slam of all four majors plus Olympic singles. Name him.",
+      "answer": "Novak Djokovic",
+      "accept": [
+        "novak djokovic",
+        "djokovic",
+        "novak"
+      ],
+      "explanation": "Novak Djokovic beat Alcaraz in two tie-breaks on 4 August 2024 to become the fifth player to complete the career Golden Slam.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Andy Murray",
+        "Stan Wawrinka",
+        "Alexander Zverev"
+      ]
+    },
+    {
+      "id": "q1203y064",
+      "topic": "general",
+      "question": "Bookmakers offered five thousand to one against this club before the 2015 to 2016 season, yet Claudio Ranieri's side won the Premier League by ten points. Name the club.",
+      "answer": "Leicester City",
+      "accept": [
+        "leicester city",
+        "leicester",
+        "the foxes",
+        "foxes"
+      ],
+      "explanation": "Leicester City, 5,000-1 outsiders, won their first top-flight English title in 2016 by ten points.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Southampton",
+        "West Ham United",
+        "Burnley"
+      ]
+    },
+    {
+      "id": "q1203y065",
+      "topic": "general",
+      "question": "In the 2022 World Cup final at Lusail, a French forward scored a hat-trick, only the second ever in a men's World Cup final after Geoff Hurst's in 1966, and still ended up on the losing side. Name him.",
+      "answer": "Kylian Mbappé",
+      "accept": [
+        "kylian mbappe",
+        "mbappe",
+        "mbappé",
+        "kylian mbappé",
+        "kylian"
+      ],
+      "explanation": "Kylian Mbappé scored three as France drew 3-3 with Argentina, who won the shoot-out, and he took the Golden Boot with eight goals.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Antoine Griezmann",
+        "Olivier Giroud",
+        "Ousmane Dembélé"
+      ]
+    },
+    {
+      "id": "q1203y066",
+      "topic": "cricket",
+      "question": "From the 2023 IPL season, each side could name substitutes at the toss and bring one on during the match to replace anyone in its eleven. Chennai's Tushar Deshpande was the first to come on this way. What is this kind of substitute called?",
+      "answer": "Impact Player",
+      "accept": [
+        "impact player",
+        "impact sub",
+        "impact substitute"
+      ],
+      "explanation": "The Impact Player rule, first tried in the Syed Mushtaq Ali Trophy, arrived in the IPL in 2023, and Tushar Deshpande replaced Ambati Rayudu in the season opener.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Super Sub",
+        "X Factor Player",
+        "Concussion Substitute"
+      ]
+    },
+    {
+      "id": "q1203y067",
+      "topic": "general",
+      "question": "In December 2023 a player from Chennai became India's third woman grandmaster, and with her younger brother formed the first brother-and-sister pair of grandmasters in chess history. Name her.",
+      "answer": "R Vaishali",
+      "accept": [
+        "vaishali",
+        "r vaishali",
+        "vaishali rameshbabu",
+        "rameshbabu vaishali"
+      ],
+      "explanation": "Vaishali Rameshbabu earned the title at the El Llobregat Open, joining her brother R Praggnanandhaa as a grandmaster.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Harika Dronavalli",
+        "Tania Sachdev",
+        "Divya Deshmukh"
+      ],
+      "option_answer": "Vaishali Rameshbabu"
+    },
+    {
+      "id": "q1203y068",
+      "topic": "general",
+      "question": "In Vienna on 12 October 2019, helped by rotating teams of pacemakers, a Kenyan ran the marathon distance in one hour, 59 minutes and 40 seconds, the first person to go under two hours, though it does not count as a world record. Name him.",
+      "answer": "Eliud Kipchoge",
+      "accept": [
+        "eliud kipchoge",
+        "kipchoge"
+      ],
+      "explanation": "Eliud Kipchoge clocked 1:59:40 at the INEOS 1:59 Challenge, a staged run that World Athletics does not ratify as a record.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Geoffrey Mutai",
+        "Mo Farah",
+        "Kenenisa Bekele"
+      ]
+    },
+    {
+      "id": "q1203y069",
+      "topic": "general",
+      "question": "Formula One raced at the Buddh International Circuit near Delhi only three times, from 2011 to 2013, and one driver won all three. Name him.",
+      "answer": "Sebastian Vettel",
+      "accept": [
+        "sebastian vettel",
+        "vettel",
+        "seb vettel"
+      ],
+      "explanation": "Sebastian Vettel won every Indian Grand Prix and clinched his fourth straight world title at Buddh in October 2013.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Mark Webber",
+        "Fernando Alonso",
+        "Kimi Raikkonen"
+      ]
+    },
+    {
+      "id": "q1203y070",
+      "topic": "general",
+      "question": "On FIDE's December 2024 rating list, a 21-year-old from Warangal became only the second Indian ever to cross a classical rating of 2800, after Viswanathan Anand. Name him.",
+      "answer": "Arjun Erigaisi",
+      "accept": [
+        "arjun erigaisi",
+        "erigaisi",
+        "arjun"
+      ],
+      "explanation": "Arjun Erigaisi reached 2801 on the December 2024 list, the second Indian after Anand to pass 2800.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Nihal Sarin",
+        "Vidit Gujrathi",
+        "Pentala Harikrishna"
+      ]
+    },
+    {
+      "id": "q1203y071",
+      "topic": "general",
+      "question": "Ranked 150th in the world, an 18-year-old Briton came through three rounds of qualifying and won the 2021 US Open without dropping a set, the first qualifier of the Open Era to win a Grand Slam singles title. Name her.",
+      "answer": "Emma Raducanu",
+      "accept": [
+        "emma raducanu",
+        "raducanu"
+      ],
+      "explanation": "Emma Raducanu beat Leylah Fernandez 6-4, 6-3 in the final, becoming the first British woman to win a Grand Slam singles title since Virginia Wade in 1977.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_sport",
+        "young_mode"
+      ],
+      "distractors": [
+        "Leylah Fernandez",
+        "Katie Boulter",
+        "Iga Swiatek"
+      ]
+    },
+    {
+      "id": "q1203y072",
+      "topic": "general",
+      "question": "When a rugby club formed by British residents in India folded in the 1870s, its leftover silver rupee coins were melted down into an ornate trophy, presented in 1878. England and Scotland still play for it every year. Name the trophy.",
+      "answer": "Calcutta Cup",
+      "accept": [
+        "calcutta cup",
+        "the calcutta cup"
+      ],
+      "explanation": "The Calcutta Football Club's remaining silver rupees became the Calcutta Cup, the oldest trophy in international rugby.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Webb Ellis Cup",
+        "Bledisloe Cup",
+        "Triple Crown"
+      ]
+    },
+    {
+      "id": "q1203y073",
+      "topic": "music",
+      "question": "In October 2003, Club Brugge fans in Milan for a Champions League game took up an American rock duo's guitar riff as a chant. Roma fans learned it from them, and it became the unofficial anthem of Italy's 2006 World Cup win. Name the song.",
+      "answer": "Seven Nation Army",
+      "accept": [
+        "seven nation army",
+        "7 nation army"
+      ],
+      "explanation": "The White Stripes' Seven Nation Army riff spread from Club Brugge to Roma to Italy's national team, and was sung in Rome's streets after the 2006 final.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Song 2",
+        "Mr Brightside",
+        "Smells Like Teen Spirit"
+      ]
+    },
+    {
+      "id": "q1203y074",
+      "topic": "general",
+      "question": "This sport has appeared at the Olympics only once, at Paris in 1900, when a British club side beat a French team in a two-day match. It returns at Los Angeles 2028 in its short twenty-over form. Name the sport.",
+      "answer": "Cricket",
+      "accept": [
+        "cricket",
+        "t20 cricket",
+        "t20"
+      ],
+      "explanation": "Cricket's only Olympic match was Great Britain against France in 1900, and the IOC approved its return in T20 form for LA 2028.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Rugby",
+        "Polo",
+        "Lacrosse"
+      ]
+    },
+    {
+      "id": "q1203y075",
+      "topic": "general",
+      "question": "Paris 2024 gave Olympic debuts to a sport born in the Bronx, contested at the Place de la Concorde in head-to-head battles, with Japan's Ami Yuasa and Canada's Phil Wizard taking gold. It will not be on the programme at Los Angeles 2028. Name the sport.",
+      "answer": "Breaking",
+      "accept": [
+        "breaking",
+        "breakdancing",
+        "break dancing",
+        "breakdance"
+      ],
+      "explanation": "Breaking made its Olympic debut at the Place de la Concorde in Paris in 2024 and is not slated for LA 2028.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Skateboarding",
+        "Sport climbing",
+        "Surfing"
+      ]
+    },
+    {
+      "id": "q1203y076",
+      "topic": "general",
+      "question": "The leader of the Tour de France has officially worn a distinctive jersey since 1919, in a colour said to have been chosen to match the newsprint of L'Auto, the paper that organised the race. Which colour?",
+      "answer": "Yellow",
+      "accept": [
+        "yellow",
+        "maillot jaune",
+        "jaune"
+      ],
+      "explanation": "Eugène Christophe first wore the maillot jaune in July 1919, and L'Auto was printed on yellow paper.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Pink",
+        "White",
+        "Orange"
+      ]
+    },
+    {
+      "id": "q1203y077",
+      "topic": "general",
+      "question": "Developed in England and first seen on Channel 4's coverage of a Lord's Test in May 2001, this ball-tracking system is now also used to judge line calls in tennis, and has belonged to Sony since 2011. Name it.",
+      "answer": "Hawk-Eye",
+      "accept": [
+        "hawk-eye",
+        "hawkeye",
+        "hawk eye"
+      ],
+      "explanation": "Hawk-Eye was first used by Channel 4 at the England versus Pakistan Test at Lord's in 2001, and Sony bought the company in 2011.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Snickometer",
+        "Hot Spot",
+        "UltraEdge"
+      ]
+    },
+    {
+      "id": "q1203y078",
+      "topic": "cricket",
+      "question": "At the IPL auction in Dubai in December 2023, Pat Cummins went to Sunrisers Hyderabad for a record 20.5 crore rupees. Less than two hours later Kolkata Knight Riders broke that record, paying 24.75 crore for one of his Australian fast-bowling teammates. Name him.",
+      "answer": "Mitchell Starc",
+      "accept": [
+        "mitchell starc",
+        "starc"
+      ],
+      "explanation": "Mitchell Starc's 24.75 crore sale to KKR on 19 December 2023 made him the most expensive IPL buy up to that point.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Josh Hazlewood",
+        "Jason Behrendorff",
+        "Spencer Johnson"
+      ]
+    },
+    {
+      "id": "q1203y079",
+      "topic": "music",
+      "question": "In January 2024 an Emmy for a farewell concert film shot at Dodger Stadium made this British singer only the nineteenth person to complete an EGOT, an Emmy, Grammy, Oscar and Tony. His Tony came in 2000 for the score of the musical Aida. Name him.",
+      "answer": "Elton John",
+      "accept": [
+        "elton john",
+        "sir elton john",
+        "elton"
+      ],
+      "explanation": "Elton John Live: Farewell from Dodger Stadium won the Emmy for Outstanding Variety Special in January 2024, completing his EGOT.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Phil Collins",
+        "Rod Stewart",
+        "Sting"
+      ]
+    },
+    {
+      "id": "q1203y080",
+      "topic": "general",
+      "question": "At a session in Tokyo in July 2021, the IOC voted to add one word, after a dash, to the Olympic motto Faster, Higher, Stronger. What is the added word in English?",
+      "answer": "Together",
+      "accept": [
+        "together",
+        "communiter"
+      ],
+      "explanation": "The motto became Faster, Higher, Stronger, Together, in Latin Citius, Altius, Fortius, Communiter, approved unanimously on 20 July 2021.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Further",
+        "Fairer",
+        "Kinder"
+      ]
+    },
+    {
+      "id": "q1203y081",
+      "topic": "music",
+      "question": "Created in 1991 by Perry Farrell of Jane's Addiction, this festival held its first edition in Asia in January 2023 at Mumbai's Mahalaxmi Racecourse, with Imagine Dragons and The Strokes headlining. Name the festival.",
+      "answer": "Lollapalooza",
+      "accept": [
+        "lollapalooza",
+        "lollapalooza india",
+        "lolla"
+      ],
+      "explanation": "Lollapalooza India debuted on 28 and 29 January 2023 at Mahalaxmi Racecourse, the festival's first event in Asia.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Coachella",
+        "Glastonbury",
+        "Tomorrowland"
+      ]
+    },
+    {
+      "id": "q1203y082",
+      "topic": "general",
+      "question": "Since Sam Snead in 1949, every champion at Augusta has received a club garment, traditionally helped into it by the previous year's winner, and may take it home only while he is the reigning champion. What is it?",
+      "answer": "Green jacket",
+      "accept": [
+        "green jacket",
+        "the green jacket",
+        "a green jacket"
+      ],
+      "explanation": "The Masters green jacket, worn by Augusta National members since 1937, has gone to every champion since 1949 and otherwise stays at the club.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Red jacket",
+        "Navy blazer",
+        "White cardigan"
+      ]
+    },
+    {
+      "id": "q1203y083",
+      "topic": "music",
+      "question": "Written for the 1945 Rodgers and Hammerstein musical Carousel, this song became a UK number one for Gerry and the Pacemakers in 1963 and is now the anthem sung before matches at Anfield. Name it.",
+      "answer": "You'll Never Walk Alone",
+      "accept": [
+        "you'll never walk alone",
+        "youll never walk alone",
+        "ynwa",
+        "never walk alone"
+      ],
+      "explanation": "You'll Never Walk Alone has been Liverpool's anthem since the early 1960s, and its title is the club's motto.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Sweet Caroline",
+        "Blue Moon",
+        "I'm Forever Blowing Bubbles"
+      ]
+    },
+    {
+      "id": "q1203y084",
+      "topic": "general",
+      "question": "The magazine France Football first handed out this award in 1956, to a 41-year-old Stanley Matthews. As of 2025, Lionel Messi has won it a record eight times. Name the award.",
+      "answer": "Ballon d'Or",
+      "accept": [
+        "ballon d'or",
+        "ballon dor",
+        "the ballon d'or"
+      ],
+      "explanation": "The Ballon d'Or was created by France Football in 1956, and Messi's eight wins run from 2009 to 2023.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Golden Boot",
+        "FIFA World Player of the Year",
+        "Laureus Sportsman of the Year"
+      ]
+    },
+    {
+      "id": "q1203y085",
+      "topic": "music",
+      "question": "This Londoner has named each of her albums after her age at the time she made it: 19 in 2008, then 21, 25 and 30. Name her.",
+      "answer": "Adele",
+      "accept": [
+        "adele",
+        "adele adkins"
+      ],
+      "explanation": "Adele's albums 19, 21, 25 and 30 are each named for how old she was while writing them.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Amy Winehouse",
+        "Duffy",
+        "Dua Lipa"
+      ]
+    },
+    {
+      "id": "q1203y086",
+      "topic": "general",
+      "question": "First played in 1888 in the hills around Shimla, and named after the foreign secretary of British India who started it, this football competition is widely described as the oldest club tournament in Asia. Name it.",
+      "answer": "Durand Cup",
+      "accept": [
+        "durand cup",
+        "the durand cup",
+        "durand"
+      ],
+      "explanation": "The Durand Cup, first held in 1888 near Shimla, is named after Henry Mortimer Durand, foreign secretary of British India from 1884 to 1894.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "IFA Shield",
+        "Rovers Cup",
+        "Santosh Trophy"
+      ]
+    },
+    {
+      "id": "q1203y087",
+      "topic": "business",
+      "question": "For years its founders said the name blended two English words. In truth, Daniel Ek misheard a word his co-founder Martin Lorentzon shouted from the next room, looked it up online, found nothing, and registered the domain within minutes. Name the Stockholm company.",
+      "answer": "Spotify",
+      "accept": [
+        "spotify"
+      ],
+      "explanation": "Ek has admitted the spot-plus-identify story was cover for an embarrassing accident: he misheard a name Lorentzon shouted from another room.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Deezer",
+        "Shazam",
+        "SoundCloud"
+      ]
+    },
+    {
+      "id": "q1203y088",
+      "topic": "business",
+      "question": "Twitter's old logo had a name, and in 2011 co-founder Biz Stone, who grew up near Boston, confirmed that it honoured a Boston Celtics basketball legend. Which player?",
+      "answer": "Larry Bird",
+      "accept": [
+        "larry bird",
+        "bird"
+      ],
+      "explanation": "The Twitter bird was called Larry, after Celtics great Larry Bird; Biz Stone confirmed it on Twitter in August 2011.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Bill Russell",
+        "Paul Pierce",
+        "Kevin McHale"
+      ]
+    },
+    {
+      "id": "q1203y089",
+      "topic": "business",
+      "question": "Stewart Butterfield's team built an internal chat tool while making an online game called Glitch. The game flopped, the tool became the product, and Butterfield has said its five-letter name stood for Searchable Log of All Communication and Knowledge. Name it.",
+      "answer": "Slack",
+      "accept": [
+        "slack"
+      ],
+      "explanation": "Slack grew out of Tiny Speck's failed online game Glitch; Butterfield picked the name in 2012 and has said it stood for a searchable log of all communication and knowledge.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Asana",
+        "Skype",
+        "Trello"
+      ]
+    },
+    {
+      "id": "q1203y090",
+      "topic": "business",
+      "question": "Two nineteen-year-old Stanford dropouts named their app, launched in Mumbai in 2021, after a unit of time, a trillionth of a billionth of a second, which the company's chief executive calls the shortest measurable. Name the app.",
+      "answer": "Zepto",
+      "accept": [
+        "zepto"
+      ],
+      "explanation": "Zepto, founded in 2021 by Aadit Palicha and Kaivalya Vohra, takes its name from the zeptosecond, ten to the power minus twenty-one seconds.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Dunzo",
+        "Instamart",
+        "BigBasket"
+      ]
+    },
+    {
+      "id": "q1203y091",
+      "topic": "business",
+      "question": "This Japanese sportswear company from Kobe, formed in a 1977 merger, takes its name from the first letters of a Latin motto adapted from the Roman poet Juvenal, meaning a sound mind in a sound body. Name the brand.",
+      "answer": "ASICS",
+      "accept": [
+        "asics"
+      ],
+      "explanation": "ASICS stands for Anima Sana In Corpore Sano, a variant of Juvenal's mens sana in corpore sano; the company was formed in 1977 when Kihachiro Onitsuka's firm merged with GTO and JELENK.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Mizuno",
+        "Yonex",
+        "Descente"
+      ]
+    },
+    {
+      "id": "q1203y092",
+      "topic": "business",
+      "question": "In 2003 a Beijing computer maker called Legend wanted an English name it could use around the world, so it kept a piece of its old name and added the Latin for new. In 2004 the renamed company agreed to buy IBM's personal computer business. Name it.",
+      "answer": "Lenovo",
+      "accept": [
+        "lenovo"
+      ],
+      "explanation": "Lenovo combines Le, from Legend, with novo, Latin for new; the new name was announced in April 2003 and the IBM PC deal was announced in December 2004.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Haier",
+        "Huawei",
+        "Acer"
+      ]
+    },
+    {
+      "id": "q1203y093",
+      "topic": "business",
+      "question": "On a backpacking trip in South Africa, sitting under a big tree, Ashish Hemrajani heard a radio advertisement selling rugby tickets online. He went home to Mumbai, quit his advertising job and in 1999 set up Bigtree Entertainment. What is its ticketing app called?",
+      "answer": "BookMyShow",
+      "accept": [
+        "bookmyshow",
+        "book my show",
+        "bms"
+      ],
+      "explanation": "Hemrajani and his friends Parikshit Dar and Rajesh Balpande set up Bigtree Entertainment in 1999; its consumer ticketing brand is BookMyShow.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "TicketNew",
+        "Insider",
+        "District"
+      ]
+    },
+    {
+      "id": "q1203y094",
+      "topic": "business",
+      "question": "In 2010 Kevin Systrom and Mike Krieger refocused their check-in app Burbn on photo sharing and renamed it, blending an instant camera with an old way of sending urgent messages. Name the app.",
+      "answer": "Instagram",
+      "accept": [
+        "instagram",
+        "insta"
+      ],
+      "explanation": "Instagram is a blend of instant camera and telegram; it grew out of Systrom's earlier app Burbn and launched in October 2010.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Snapchat",
+        "Pinterest",
+        "Flickr"
+      ]
+    },
+    {
+      "id": "q1203y095",
+      "topic": "business",
+      "question": "This Chinese company's name means millet, or literally little rice. Co-founded in Beijing by Lei Jun in 2010, it is best known in India for its phones, and in 2024 it launched its first electric car. Name the company.",
+      "answer": "Xiaomi",
+      "accept": [
+        "xiaomi",
+        "mi"
+      ],
+      "explanation": "Xiaomi is the Chinese word for millet; Lei Jun and his co-founders started it in Beijing in April 2010, and its SU7 electric car launched on 28 March 2024.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Oppo",
+        "Vivo",
+        "OnePlus"
+      ]
+    },
+    {
+      "id": "q1203y096",
+      "topic": "business",
+      "question": "Its name is an anglicised twist on a Sanskrit word for an actress, or one in the spotlight. Founded in 2012 by a former investment banker, this company listed on the Indian stock market in 2021. Name it.",
+      "answer": "Nykaa",
+      "accept": [
+        "nykaa",
+        "nyka"
+      ],
+      "explanation": "Nykaa, founded by Falguni Nayar in 2012, takes its name from the Sanskrit nayaka, meaning one in the spotlight; it listed in November 2021.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Purplle",
+        "Mamaearth",
+        "Sugar Cosmetics"
+      ]
+    },
+    {
+      "id": "q1203y097",
+      "topic": "business",
+      "question": "Luis von Ahn helped invent CAPTCHA, the squiggly-letter test that proves you are human. In 2011 he co-founded this language-learning app in Pittsburgh, whose green owl mascot stars in endless memes about stalking users who skip a lesson. Name the app.",
+      "answer": "Duolingo",
+      "accept": [
+        "duolingo"
+      ],
+      "explanation": "Von Ahn, a Carnegie Mellon professor behind CAPTCHA and reCAPTCHA, co-founded Duolingo with his student Severin Hacker in 2011.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Babbel",
+        "Memrise",
+        "Rosetta Stone"
+      ]
+    },
+    {
+      "id": "q1203y098",
+      "topic": "business",
+      "question": "In December 2021 the Gurugram grocery app Grofers changed its name to signal deliveries in about ten minutes, in roughly the time it takes to shut and open your eyes. Zomato bought it the following year. What is it called now?",
+      "answer": "Blinkit",
+      "accept": [
+        "blinkit",
+        "blink it"
+      ],
+      "explanation": "Grofers rebranded as Blinkit on 13 December 2021 as it pivoted to quick commerce; Zomato completed its acquisition in August 2022.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Instamart",
+        "Dunzo",
+        "JioMart"
+      ]
+    },
+    {
+      "id": "q1203y099",
+      "topic": "business",
+      "question": "In June 2022 an edtech company that began as a Prayagraj teacher's YouTube channel raised 100 million dollars and became India's 101st unicorn, unusually claiming it had been profitable all along. Name the company.",
+      "answer": "Physics Wallah",
+      "accept": [
+        "physics wallah",
+        "physicswallah",
+        "pw",
+        "physics wala",
+        "physicswala"
+      ],
+      "explanation": "Alakh Pandey's Physics Wallah raised 100 million dollars in its first funding round in June 2022 at a 1.1 billion dollar valuation.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Unacademy",
+        "Vedantu",
+        "Adda247"
+      ]
+    },
+    {
+      "id": "q1203y100",
+      "topic": "business",
+      "question": "Its four letters stand for its founder's initials, the farm where he was born, Elmtaryd, and the village where he was raised, Agunnaryd, in southern Sweden. Its first Indian store opened in Hyderabad in 2018. Name the brand.",
+      "answer": "IKEA",
+      "accept": [
+        "ikea"
+      ],
+      "explanation": "IKEA stands for Ingvar Kamprad, Elmtaryd and Agunnaryd; its first Indian store opened in Hyderabad on 9 August 2018.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_startups",
+        "young_mode"
+      ],
+      "distractors": [
+        "Electrolux",
+        "H and M",
+        "Volvo"
+      ]
+    },
+    {
+      "id": "q1203y101",
+      "topic": "general",
+      "question": "In 1975 a Chinese-Indian cook at Mumbai's Cricket Club of India was asked for something new. He skipped the garam masala, reached for soy sauce and cornflour, and named the dish after a region of northeast China it had nothing to do with. Name the dish.",
+      "answer": "Chicken Manchurian",
+      "accept": [
+        "chicken manchurian",
+        "manchurian"
+      ],
+      "explanation": "Nelson Wang, who later founded the China Garden restaurants, is widely credited with inventing chicken Manchurian at the Cricket Club of India in 1975.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Chilli chicken",
+        "Chicken lollipop",
+        "Dragon chicken"
+      ]
+    },
+    {
+      "id": "q1203y102",
+      "topic": "general",
+      "question": "This chilli sauce is named after a town in Thailand, but its best-known bottle is made in California by a company that founder David Tran, a refugee, named after the freighter that carried him to Hong Kong. Name the sauce.",
+      "answer": "Sriracha",
+      "accept": [
+        "sriracha",
+        "rooster sauce"
+      ],
+      "explanation": "Sriracha is named after the Thai town of Si Racha; Huy Fong Foods is named after the refugee freighter Huey Fong, and the rooster marks Tran's birth year, 1945, in the zodiac.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Tabasco",
+        "Peri-peri",
+        "Gochujang"
+      ]
+    },
+    {
+      "id": "q1203y103",
+      "topic": "general",
+      "question": "On a trip to Thailand, Austrian marketer Dietrich Mateschitz found that a local tonic called Krating Daeng eased his jet lag. For its 1987 launch in Austria, he loosely translated the tonic's Thai name. What did he call it?",
+      "answer": "Red Bull",
+      "accept": [
+        "red bull",
+        "redbull"
+      ],
+      "explanation": "Krating Daeng, launched by Chaleo Yoovidhya in 1976, means red gaur; Mateschitz and Chaleo founded Red Bull GmbH in 1984, and it was first sold in Austria on 1 April 1987.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Monster",
+        "Sting",
+        "Rockstar"
+      ]
+    },
+    {
+      "id": "q1203y104",
+      "topic": "general",
+      "question": "Despite what many diners assume, this fiery Goan curry has nothing to do with potatoes. Its name is a garbled form of a Portuguese phrase for a wine and garlic marinade, which is how the dish began. Name it.",
+      "answer": "Vindaloo",
+      "accept": [
+        "vindaloo",
+        "vindalho"
+      ],
+      "explanation": "Vindaloo descends from the Portuguese carne de vinha d'alhos, meat in wine and garlic; in Goa the wine became palm vinegar.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Xacuti",
+        "Cafreal",
+        "Balchao"
+      ]
+    },
+    {
+      "id": "q1203y105",
+      "topic": "general",
+      "question": "In 2023 this chocolate bar had to drop the Matterhorn from its packaging, because moving some production to Slovakia broke Swiss rules on what can be sold as Swiss. Name the chocolate.",
+      "answer": "Toblerone",
+      "accept": [
+        "toblerone"
+      ],
+      "explanation": "Mondelez moved part of Toblerone's production from Bern to Bratislava, so under Swissness law the Matterhorn gave way to a stylised mountain that still hides the Bern bear.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Lindt",
+        "Milka",
+        "Ferrero Rocher"
+      ]
+    },
+    {
+      "id": "q1203y106",
+      "topic": "general",
+      "question": "This salad turned 100 in July 2024. It is credited to an Italian-born restaurateur in Tijuana, Mexico, who is said to have made it at the table from romaine, Parmesan, croutons, egg and Worcestershire sauce for Americans escaping Prohibition. Name the salad.",
+      "answer": "Caesar salad",
+      "accept": [
+        "caesar salad",
+        "caesar",
+        "caesar's salad"
+      ],
+      "explanation": "The Caesar salad is credited to Caesar Cardini, who moved his restaurant from San Diego to Tijuana to serve alcohol during Prohibition; tradition dates it to 4 July 1924.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Cobb salad",
+        "Waldorf salad",
+        "Greek salad"
+      ]
+    },
+    {
+      "id": "q1203y107",
+      "topic": "general",
+      "question": "This coffee is named after an order of friars whose hooded brown robes matched the colour of espresso mixed with frothed milk. Name the drink.",
+      "answer": "Cappuccino",
+      "accept": [
+        "cappuccino"
+      ],
+      "explanation": "The cappuccino takes its name from the Capuchin friars, whose brown hooded habits it resembles in colour.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Macchiato",
+        "Cortado",
+        "Latte"
+      ]
+    },
+    {
+      "id": "q1203y108",
+      "topic": "general",
+      "question": "During the 2020 lockdown, whipped instant coffee went viral under the name of a Korean honeycomb toffee. In 2021 the same sweet starred in Squid Game, where players had to carve a shape out of it without cracking it. What is it called?",
+      "answer": "Dalgona",
+      "accept": [
+        "dalgona",
+        "dalgona coffee",
+        "dalgona candy",
+        "ppopgi"
+      ],
+      "explanation": "Dalgona coffee was named after dalgona, a Korean candy of melted sugar and baking soda, which was the second game in season one of Squid Game.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Tteokbokki",
+        "Hotteok",
+        "Bingsu"
+      ]
+    },
+    {
+      "id": "q1203y109",
+      "topic": "general",
+      "question": "Kainaz Messman opened this patisserie in Colaba, Mumbai, with her family in 2004, and its brownies built a national chain. Its name comes from the cacao tree's botanical name and is Greek for food of the gods. Name it.",
+      "answer": "Theobroma",
+      "accept": [
+        "theobroma"
+      ],
+      "explanation": "Theobroma opened in Colaba in October 2004; theos means god and broma food, and Theobroma cacao is the cocoa tree.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Le 15",
+        "Mad Over Donuts",
+        "Monginis"
+      ]
+    },
+    {
+      "id": "q1203y110",
+      "topic": "geography",
+      "question": "In Zindagi Na Milegi Dobara the three friends end up in a giant tomato fight, La Tomatina, held on the last Wednesday of August in a small town near Valencia. Name the town.",
+      "answer": "Bunol",
+      "accept": [
+        "bunol",
+        "buñol",
+        "bunyol"
+      ],
+      "explanation": "La Tomatina takes place every year in Buñol, in Spain's Valencian Community; the film shot its sequence there.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Pamplona",
+        "Ronda",
+        "Sitges"
+      ],
+      "option_answer": "Buñol"
+    },
+    {
+      "id": "q1203y111",
+      "topic": "geography",
+      "question": "Game of Thrones used the walled old town of this Adriatic port as King's Landing, filming Cersei's walk of atonement on its Jesuit Stairs, and Star Wars: The Last Jedi turned it into the casino city of Canto Bight. Name the Croatian city.",
+      "answer": "Dubrovnik",
+      "accept": [
+        "dubrovnik"
+      ],
+      "explanation": "Dubrovnik's old town stood in for King's Landing from season two of Game of Thrones, and in March 2016 it doubled as Canto Bight in The Last Jedi.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Zadar",
+        "Pula",
+        "Rovinj"
+      ]
+    },
+    {
+      "id": "q1203y112",
+      "topic": "geography",
+      "question": "Opened in 2018 in the Ba Na Hills resort, the Golden Bridge seems to be held up by two enormous hands that look like weathered stone, and it made headlines around the world within weeks. In which country is it?",
+      "answer": "Vietnam",
+      "accept": [
+        "vietnam",
+        "viet nam"
+      ],
+      "explanation": "The Golden Bridge, Cau Vang, opened in June 2018 in the Ba Na Hills resort near Da Nang; its hands are fibreglass and wire mesh made to look like stone.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Thailand",
+        "Indonesia",
+        "Malaysia"
+      ]
+    },
+    {
+      "id": "q1203y113",
+      "topic": "geography",
+      "question": "The Jacobite steam train crosses this viaduct of 21 concrete arches in the Scottish Highlands, opened in 1901 and nicknamed the Harry Potter bridge after it appeared in four of the films. Name the viaduct.",
+      "answer": "Glenfinnan Viaduct",
+      "accept": [
+        "glenfinnan viaduct",
+        "glenfinnan"
+      ],
+      "explanation": "The Glenfinnan Viaduct, built of mass concrete by Robert McAlpine, appears in four Harry Potter films.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Ribblehead Viaduct",
+        "Culloden Viaduct",
+        "Ballochmyle Viaduct"
+      ]
+    },
+    {
+      "id": "q1203y114",
+      "topic": "geography",
+      "question": "This ruined hilltop fort in north Goa, first built by the Adil Shahi rulers and later rebuilt by the Portuguese, is known to a generation simply as the Dil Chahta Hai fort, after the film's three friends sat on its walls gazing out to sea in the film. What is its real name?",
+      "answer": "Chapora Fort",
+      "accept": [
+        "chapora fort",
+        "chapora"
+      ],
+      "explanation": "Chapora Fort, above the Chapora river near Vagator, became a tourist magnet after the 2001 film Dil Chahta Hai.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_plates",
+        "young_mode"
+      ],
+      "distractors": [
+        "Aguada Fort",
+        "Cabo de Rama Fort",
+        "Reis Magos Fort"
+      ]
+    },
+    {
+      "id": "q1203y115",
+      "topic": "general",
+      "question": "In 2013 sunlight bouncing off the concave glass face of a new London skyscraper at 20 Fenchurch Street melted parts of a parked Jaguar, and the press swapped the second half of the tower's nickname for Scorchie. What is that nickname, taken from the tower's top-heavy shape?",
+      "answer": "Walkie-Talkie",
+      "accept": [
+        "walkie-talkie",
+        "walkie talkie",
+        "the walkie-talkie"
+      ],
+      "explanation": "Rafael Vinoly's 20 Fenchurch Street focused sunlight onto the street below in 2013, earning the name Walkie-Scorchie; a permanent sunshade was fitted in 2014.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "The Gherkin",
+        "The Cheesegrater",
+        "The Shard"
+      ],
+      "option_answer": "The Walkie-Talkie"
+    },
+    {
+      "id": "q1203y116",
+      "topic": "business",
+      "question": "On 22 May 2010, Florida programmer Laszlo Hanyecz paid ten thousand bitcoin, then worth about forty-one dollars, for two of something. Crypto fans now mark the date every year. Two what?",
+      "answer": "Pizzas",
+      "accept": [
+        "pizzas",
+        "pizza",
+        "two pizzas",
+        "papa john's pizzas"
+      ],
+      "explanation": "Hanyecz's two Papa John's pizzas, bought via a forum user, are remembered every 22 May as Bitcoin Pizza Day.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Burgers",
+        "Tacos",
+        "Coffees"
+      ]
+    },
+    {
+      "id": "q1203y117",
+      "topic": "general",
+      "question": "In 1931 Harry Beck, an engineering draughtsman used to drawing electrical circuit diagrams, sketched in his spare time a map that ignored real distances and used only straight lines, horizontal, vertical and at 45 degrees. First issued in 1933, it became the model for metro maps worldwide. Which railway network did that map show?",
+      "answer": "London Underground",
+      "accept": [
+        "london underground",
+        "the underground",
+        "the tube",
+        "tube",
+        "london tube",
+        "london"
+      ],
+      "explanation": "Beck's diagrammatic Tube map, first issued as a pocket map in January 1933, replaced geographic accuracy with clarity and is still the basis of the map today.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Moscow Metro",
+        "New York Subway",
+        "Berlin U-Bahn"
+      ]
+    },
+    {
+      "id": "q1203y118",
+      "topic": "general",
+      "question": "Chandigarh, Bagdogra, Madurai, Ranchi and Mangaluru all have three-letter airport codes that begin with the same two letters, a series that is used for many Indian airports. Which two letters?",
+      "answer": "IX",
+      "accept": [
+        "ix",
+        "i x"
+      ],
+      "explanation": "Chandigarh is IXC, Bagdogra IXB, Madurai IXM, Ranchi IXR and Mangaluru IXE.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "IN",
+        "VA",
+        "IA"
+      ]
+    },
+    {
+      "id": "q1203y119",
+      "topic": "business",
+      "question": "Since 1986 The Economist has compared the price of one fast-food item around the world as a light-hearted test of whether currencies are over- or undervalued. Which burger?",
+      "answer": "Big Mac",
+      "accept": [
+        "big mac",
+        "big mac index"
+      ],
+      "explanation": "Pam Woodall introduced the Big Mac index in The Economist in September 1986 as a tongue-in-cheek guide to purchasing power parity.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Whopper",
+        "Quarter Pounder",
+        "McChicken"
+      ]
+    },
+    {
+      "id": "q1203y120",
+      "topic": "geography",
+      "question": "Moshe Safdie's doughnut-shaped glass-and-steel complex, opened at this airport in 2019, wraps around the Rain Vortex, a 40-metre waterfall billed as the world's tallest indoor one. Name the airport.",
+      "answer": "Changi Airport",
+      "accept": [
+        "changi",
+        "changi airport",
+        "jewel changi",
+        "singapore changi",
+        "singapore"
+      ],
+      "explanation": "Jewel Changi Airport in Singapore, designed by Safdie Architects, opened in April 2019 with the Rain Vortex at its centre.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Hamad Airport",
+        "Incheon Airport",
+        "Haneda Airport"
+      ]
+    },
+    {
+      "id": "q1203y121",
+      "topic": "general",
+      "question": "Sorbonne professor Carlos Moreno popularised this planning idea, which Paris made a centrepiece of its city policy: work, school, shops and a doctor all within a short walk or bicycle ride of home. What is the idea called?",
+      "answer": "15-minute city",
+      "accept": [
+        "15-minute city",
+        "15 minute city",
+        "fifteen minute city",
+        "fifteen-minute city",
+        "quarter-hour city"
+      ],
+      "explanation": "Carlos Moreno of Paris 1 Pantheon-Sorbonne set out the 15-minute city in 2016, Paris took it up from 2020, and the idea won the Obel Award in 2021.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Garden city",
+        "Smart city",
+        "Sponge city"
+      ]
+    },
+    {
+      "id": "q1203y122",
+      "topic": "business",
+      "question": "In 1931 a London newspaper, advised by the typographer Stanley Morison to drop its spindly nineteenth-century type, had him design a replacement with the artist Victor Lardent. It became one of the most popular typefaces of all time and was long the default in Microsoft Word. Name it.",
+      "answer": "Times New Roman",
+      "accept": [
+        "times new roman",
+        "times"
+      ],
+      "explanation": "The Times commissioned Times New Roman in 1931 and first used it on 3 October 1932; Calibri replaced it as Word's default font in Office 2007.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Garamond",
+        "Georgia",
+        "Baskerville"
+      ]
+    },
+    {
+      "id": "q1203y123",
+      "topic": "geography",
+      "question": "When Frank Gehry's titanium-clad Guggenheim museum opened in 1997, it drew almost four million visitors in its first three years, revived a struggling Basque industrial city, and gave planners a name for the idea that one spectacular building can transform a city. Name the city.",
+      "answer": "Bilbao",
+      "accept": [
+        "bilbao"
+      ],
+      "explanation": "The Guggenheim Museum Bilbao opened in October 1997, and its effect on the city's fortunes became known as the Bilbao effect.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "San Sebastian",
+        "Valencia",
+        "Barcelona"
+      ]
+    },
+    {
+      "id": "q1203y124",
+      "topic": "general",
+      "question": "He worked with Le Corbusier in Paris in the early 1950s, designed the IIM Bangalore campus and the Aranya low-cost housing in Indore, and in 2018 became the first Indian to win the Pritzker Prize, architecture's highest honour. Name him.",
+      "answer": "Balkrishna Doshi",
+      "accept": [
+        "balkrishna doshi",
+        "b v doshi",
+        "bv doshi",
+        "doshi",
+        "balkrishna vithaldas doshi"
+      ],
+      "explanation": "B. V. Doshi worked with Le Corbusier from 1951 to 1954 and won the Pritzker Architecture Prize in 2018.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Charles Correa",
+        "Raj Rewal",
+        "Laurie Baker"
+      ]
+    },
+    {
+      "id": "q1203y125",
+      "topic": "general",
+      "question": "In 2018 UNESCO listed two groups of buildings facing each other across Mumbai's Oval Maidan. On one side stand Victorian Gothic landmarks; on the other, streamlined twentieth-century apartment blocks and cinemas like the Eros, in which style?",
+      "answer": "Art Deco",
+      "accept": [
+        "art deco",
+        "deco"
+      ],
+      "explanation": "The Victorian Gothic and Art Deco Ensembles of Mumbai became a World Heritage Site in June 2018; the Art Deco buildings line the west of the Oval Maidan and Marine Drive.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Art Nouveau",
+        "Bauhaus",
+        "Brutalism"
+      ]
+    },
+    {
+      "id": "q1203y126",
+      "topic": "business",
+      "question": "Quick-commerce apps keep their ten-minute promise by packing orders in small neighbourhood warehouses that serve only online orders and are closed to walk-in shoppers. What are these outlets called?",
+      "answer": "Dark stores",
+      "accept": [
+        "dark stores",
+        "dark store",
+        "dark shops"
+      ],
+      "explanation": "A dark store is a retail outlet or distribution centre that exists only to fulfil online orders and is not open to the public.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Cloud kitchens",
+        "Pop-up stores",
+        "Cash and carry stores"
+      ]
+    },
+    {
+      "id": "q1203y127",
+      "topic": "business",
+      "question": "Put up the day before International Women's Day in 2017 by an asset manager urging companies to put more women on their boards, a bronze girl stared down Wall Street's Charging Bull. In 2018 she was moved to face the New York Stock Exchange. What is the statue called?",
+      "answer": "Fearless Girl",
+      "accept": [
+        "fearless girl",
+        "the fearless girl"
+      ],
+      "explanation": "Kristen Visbal's Fearless Girl was installed on 7 March 2017 for State Street Global Advisors and moved to Broad Street, facing the NYSE, in December 2018.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Brave Girl",
+        "Defiant Girl",
+        "Little Rebel"
+      ]
+    },
+    {
+      "id": "q1203y128",
+      "topic": "business",
+      "question": "India's first 20-rupee coin for general circulation, announced in 2019 and released in 2020, has a nickel-silver ring around a nickel-brass centre, and it is not round. How many sides does it have?",
+      "answer": "Twelve",
+      "accept": [
+        "twelve",
+        "12",
+        "12 sides",
+        "dodecagon"
+      ],
+      "explanation": "The 20-rupee coin is a 12-sided polygon, 27 millimetres across; it entered circulation in May 2020.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Eight",
+        "Ten",
+        "Eleven"
+      ]
+    },
+    {
+      "id": "q1203y129",
+      "topic": "business",
+      "question": "Inspired by the black and white stones of the board game Go, engineer Masahiro Hara's team at the Japanese company Denso Wave designed it in 1994 to track car parts on the factory floor. Today you scan one to pay at a chai stall. What is it?",
+      "answer": "QR code",
+      "accept": [
+        "qr code",
+        "qr",
+        "quick response code"
+      ],
+      "explanation": "Masahiro Hara's team at Denso Wave created the Quick Response code in 1994 to track car parts, and the company chose not to enforce its key patent on standard codes, so anyone could use them.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Data Matrix code",
+        "NFC tag",
+        "RFID chip"
+      ]
+    },
+    {
+      "id": "q1203y130",
+      "topic": "geography",
+      "question": "The AI boom has been a windfall for a small British territory in the Caribbean, because its two-letter internet country code happens to be A I. In 2024, sales of those web addresses brought in nearly a quarter of its government's revenue. Name the island.",
+      "answer": "Anguilla",
+      "accept": [
+        "anguilla"
+      ],
+      "explanation": "Anguilla owns the dot ai domain, which earned it about 39 million dollars in 2024, close to a quarter of government revenue.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Antigua",
+        "Aruba",
+        "Montserrat"
+      ]
+    },
+    {
+      "id": "q1203y131",
+      "topic": "general",
+      "question": "In October 2018, moments after the hammer fell at Sotheby's in London, a framed painting of a girl reaching for a red heart-shaped balloon slid down through a shredder hidden in its own frame and came out half in strips. Which anonymous street artist pulled off the stunt?",
+      "answer": "Banksy",
+      "accept": [
+        "banksy"
+      ],
+      "explanation": "Banksy's Girl with Balloon partly shredded itself at Sotheby's in October 2018; renamed Love is in the Bin, it resold there in 2021 for about 18.6 million pounds.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Shepard Fairey",
+        "Invader",
+        "JR"
+      ]
+    },
+    {
+      "id": "q1203y132",
+      "topic": "geography",
+      "question": "Just after midnight on 1 August 2015, India and Bangladesh swapped 162 tiny pockets of land, including the world's only third-order case: a patch of India inside Bangladesh inside India inside Bangladesh. What is the word for a piece of one country completely surrounded by another?",
+      "answer": "Enclave",
+      "accept": [
+        "enclave",
+        "enclaves",
+        "chhitmahal",
+        "chitmahal",
+        "chhit",
+        "exclave",
+        "exclaves"
+      ],
+      "explanation": "The 2015 India-Bangladesh land swap exchanged 162 enclaves, or chhitmahals, among them Dahala Khagrabari, the world's only counter-counter-enclave.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Corridor",
+        "Buffer zone",
+        "Protectorate"
+      ]
+    },
+    {
+      "id": "q1203y133",
+      "topic": "general",
+      "question": "In October 2024, at its launch site in Texas, SpaceX caught its returning Super Heavy rocket booster in mid-air with a pair of giant mechanical arms on the launch tower, on the very first try. What nickname, borrowed from the dining table, have those arms been given?",
+      "answer": "Chopsticks",
+      "accept": [
+        "chopsticks",
+        "chopstick",
+        "the chopsticks"
+      ],
+      "explanation": "On 13 October 2024, during Starship's fifth test flight, the tower's arms, nicknamed the chopsticks, caught the Super Heavy booster; the tower itself is called Mechazilla.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Tongs",
+        "Forks",
+        "Ladles"
+      ]
+    },
+    {
+      "id": "q1203y134",
+      "topic": "history",
+      "question": "In 2023, a 21-year-old student used AI to read the first word ever recovered from inside an unopened scroll that had been carbonised by Mount Vesuvius in 79 AD. The word was the Greek for purple. Name the Roman town where the scrolls were dug out of a buried villa.",
+      "answer": "Herculaneum",
+      "accept": [
+        "herculaneum",
+        "ercolano"
+      ],
+      "explanation": "Luke Farritor read porphyras, Greek for purple, in a Herculaneum scroll for the Vesuvius Challenge, announced in October 2023; the scrolls come from the Villa of the Papyri.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Pompeii",
+        "Stabiae",
+        "Oplontis"
+      ]
+    },
+    {
+      "id": "q1203y135",
+      "topic": "world",
+      "question": "In August 2019, a group of Icelanders climbed a mountain to unveil a plaque titled A Letter to the Future, marking the spot where something called Ok had been, the first of its kind their country had lost to climate change. What was Ok?",
+      "answer": "A glacier",
+      "accept": [
+        "glacier",
+        "a glacier",
+        "okjokull",
+        "okjökull",
+        "ice cap"
+      ],
+      "explanation": "Ok, a glacier on a shield volcano in western Iceland, covered about 15 square kilometres in the early twentieth century and lost its glacier status in 2014; its memorial plaque was unveiled on 18 August 2019.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "A lake",
+        "A waterfall",
+        "A puffin colony"
+      ]
+    },
+    {
+      "id": "q1203y136",
+      "topic": "general",
+      "question": "In 2015, Oxford Dictionaries chose as its Word of the Year something that was not a word at all, but the most used emoji in the world that year. Which emoji was it?",
+      "answer": "Face with Tears of Joy",
+      "accept": [
+        "face with tears of joy",
+        "tears of joy",
+        "tears of joy emoji",
+        "laughing crying emoji",
+        "crying laughing emoji",
+        "laughing with tears",
+        "lol emoji",
+        "joy emoji"
+      ],
+      "explanation": "Oxford Dictionaries named the Face with Tears of Joy emoji its 2015 Word of the Year, the first pictograph to win; SwiftKey data showed it was the most used emoji worldwide that year.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Loudly Crying Face",
+        "Red Heart",
+        "Smiling Face with Heart Eyes"
+      ]
+    },
+    {
+      "id": "q1203y137",
+      "topic": "general",
+      "question": "Collins Dictionary's Word of the Year for 2025 was a two-word phrase that the AI researcher Andrej Karpathy coined in a post that February. It means building software by telling an AI in plain language what you want and simply trusting whatever it produces. What is the phrase?",
+      "answer": "Vibe coding",
+      "accept": [
+        "vibe coding",
+        "vibe code",
+        "vibecoding",
+        "vibe-coding"
+      ],
+      "explanation": "Andrej Karpathy coined vibe coding in February 2025, and Collins named it Word of the Year in November 2025.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Prompt engineering",
+        "Agentic coding",
+        "Pair programming"
+      ]
+    },
+    {
+      "id": "q1203y138",
+      "topic": "general",
+      "question": "Element 113, officially named in 2016, was the first element to be named by scientists from an Asian country. Its name comes from what the people of that country call their homeland. What is the element called?",
+      "answer": "Nihonium",
+      "accept": [
+        "nihonium",
+        "nh"
+      ],
+      "explanation": "Element 113 was named nihonium in November 2016 by Kosuke Morita's team at RIKEN, after Nihon, a Japanese name for Japan.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Moscovium",
+        "Tennessine",
+        "Oganesson"
+      ]
+    },
+    {
+      "id": "q1203y139",
+      "topic": "general",
+      "question": "In April 2021, a small helicopter made the first powered, controlled flight on another planet, hovering above a Martian crater with a tiny swatch of fabric from the Wright brothers' 1903 Flyer wrapped under its solar panel. Name the helicopter.",
+      "answer": "Ingenuity",
+      "accept": [
+        "ingenuity",
+        "ingenuity helicopter"
+      ],
+      "explanation": "NASA's Ingenuity first flew in Jezero Crater on 19 April 2021, carrying a small swatch of muslin from the Wright brothers' 1903 Flyer.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Perseverance",
+        "Curiosity",
+        "Dragonfly"
+      ]
+    },
+    {
+      "id": "q1203y140",
+      "topic": "history",
+      "question": "In March 2015, Leicester Cathedral held a royal reburial for an English king who lost his crown at the Battle of Bosworth in 1485, and whose skeleton archaeologists had found in 2012 under a council car park. Name him.",
+      "answer": "Richard III",
+      "accept": [
+        "richard iii",
+        "richard the third",
+        "richard 3",
+        "king richard iii"
+      ],
+      "explanation": "Richard III's remains, found under a Leicester car park in 2012 and confirmed by DNA, were reburied in Leicester Cathedral on 26 March 2015.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Henry VI",
+        "Edward IV",
+        "Richard II"
+      ]
+    },
+    {
+      "id": "q1203y141",
+      "topic": "history",
+      "question": "In March 2022, searchers found a wooden ship sitting upright and remarkably intact about 3,000 metres down in Antarctica's Weddell Sea, 107 years after pack ice crushed it. Its famous crew all made it home. Whose expedition ship was it?",
+      "answer": "Ernest Shackleton",
+      "accept": [
+        "shackleton",
+        "ernest shackleton",
+        "sir ernest shackleton"
+      ],
+      "explanation": "Shackleton's Endurance, crushed by ice in 1915, was found in March 2022 at a depth of 3,008 metres by the Endurance22 expedition.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Robert Falcon Scott",
+        "Roald Amundsen",
+        "Douglas Mawson"
+      ]
+    },
+    {
+      "id": "q1203y142",
+      "topic": "business",
+      "question": "On 20 April 2020, with the pandemic emptying roads and storage tanks filling up, the price of American crude oil for May delivery did something it had never done since futures trading began in 1983. What happened to it?",
+      "answer": "It went below zero",
+      "accept": [
+        "below zero",
+        "went below zero",
+        "fell below zero",
+        "negative",
+        "it went negative",
+        "went negative",
+        "less than zero",
+        "minus",
+        "sub-zero",
+        "it went below zero"
+      ],
+      "explanation": "West Texas Intermediate futures closed at about minus 37 dollars a barrel on 20 April 2020, as sellers paid buyers to take oil they had nowhere to store.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "It doubled in a single day",
+        "It hit an all-time high",
+        "Its trading was halted for a week"
+      ]
+    },
+    {
+      "id": "q1203y143",
+      "topic": "geography",
+      "question": "In 2024, about 89 per cent of all new cars sold in this country were fully electric, even though it grew rich on North Sea oil and gas. Name the country.",
+      "answer": "Norway",
+      "accept": [
+        "norway"
+      ],
+      "explanation": "Norway's road federation, OFV, reported that 88.9 per cent of new cars sold in 2024 were fully electric, up from 82.4 per cent in 2023.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Denmark",
+        "Sweden",
+        "Iceland"
+      ]
+    },
+    {
+      "id": "q1203y144",
+      "topic": "geography",
+      "question": "In April 2018, at celebrations for fifty years of independence, the king of Swaziland announced that his country would now be known by its name in the local language, partly because foreigners kept confusing it with Switzerland. What is the country called now?",
+      "answer": "Eswatini",
+      "accept": [
+        "eswatini",
+        "kingdom of eswatini",
+        "e swatini"
+      ],
+      "explanation": "King Mswati III renamed Swaziland the Kingdom of Eswatini, meaning place of the Swazi, on 19 April 2018.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Lesotho",
+        "Botswana",
+        "Zambia"
+      ]
+    },
+    {
+      "id": "q1203y145",
+      "topic": "geography",
+      "question": "In 2019, Kazakhstan renamed its capital after its first president, who had just stepped down. In 2022 the city went back to its earlier name, which is simply the Kazakh word for capital. What is that name?",
+      "answer": "Astana",
+      "accept": [
+        "astana"
+      ],
+      "explanation": "Kazakhstan's capital was named Astana in 1998, renamed Nur-Sultan in March 2019 after Nursultan Nazarbayev, and restored to Astana in September 2022.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Almaty",
+        "Bishkek",
+        "Shymkent"
+      ]
+    },
+    {
+      "id": "q1203y146",
+      "topic": "general",
+      "question": "In ChatGPT, the G stands for Generative and the P for Pre-trained. The T stands for a neural network design that Google researchers introduced in a 2017 paper titled Attention Is All You Need. What is the word?",
+      "answer": "Transformer",
+      "accept": [
+        "transformer",
+        "transformers"
+      ],
+      "explanation": "GPT stands for Generative Pre-trained Transformer; the Transformer architecture was introduced by eight Google researchers in the 2017 paper Attention Is All You Need.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Tensor",
+        "Token",
+        "Turing"
+      ]
+    },
+    {
+      "id": "q1203y147",
+      "topic": "general",
+      "question": "In July 2015, NASA's New Horizons probe made the first ever flyby of a distant world and sent home pictures of a vast pale plain shaped like a heart, which was later named after the man who discovered that world. Which world?",
+      "answer": "Pluto",
+      "accept": [
+        "pluto"
+      ],
+      "explanation": "New Horizons flew past Pluto on 14 July 2015; its heart-shaped region, Tombaugh Regio, is named after Clyde Tombaugh, who discovered Pluto in 1930.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Ceres",
+        "Neptune",
+        "Uranus"
+      ]
+    },
+    {
+      "id": "q1203y148",
+      "topic": "world",
+      "question": "In late October 2025, a Barcelona basilica under construction since 1882 became the tallest church in the world, overtaking Ulm Minster in Germany, when the first piece of the cross was placed on its central tower. Which architect took charge of the project in 1883 and led it until his death in 1926?",
+      "answer": "Antoni Gaudi",
+      "accept": [
+        "gaudi",
+        "gaudí",
+        "antoni gaudi",
+        "antoni gaudí",
+        "antonio gaudi"
+      ],
+      "explanation": "The Sagrada Familia passed Ulm Minster's 161.5 metres in late October 2025; Gaudi took charge of the project in 1883 and led it until his death in 1926.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Lluis Domenech i Montaner",
+        "Josep Puig i Cadafalch",
+        "Santiago Calatrava"
+      ]
+    },
+    {
+      "id": "q1203y149",
+      "topic": "general",
+      "question": "In March 2021, Christie's sold a purely digital collage by the artist Beeple, stitched together from 5,000 pictures he had posted daily for over 13 years, for about 69 million dollars. The buyer got no canvas, only a unique crypto token recorded on a blockchain. What three-letter name is given to such a token?",
+      "answer": "NFT",
+      "accept": [
+        "nft",
+        "an nft",
+        "non-fungible token",
+        "non fungible token"
+      ],
+      "explanation": "Beeple's Everydays: The First 5000 Days sold at Christie's on 11 March 2021 for about 69.3 million dollars, the auction house's first sale of a purely digital work as a non-fungible token.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "DAO",
+        "ICO",
+        "ETF"
+      ]
+    },
+    {
+      "id": "q1203y150",
+      "topic": "general",
+      "question": "In March 2016 in Seoul, the South Korean champion Lee Sedol lost four games to one against a computer program built by Google DeepMind, a result many experts had thought was years away. The game is played with black and white stones on a 19 by 19 grid. Name it.",
+      "answer": "Go",
+      "accept": [
+        "go",
+        "baduk",
+        "weiqi",
+        "wei qi",
+        "igo"
+      ],
+      "explanation": "DeepMind's AlphaGo beat Lee Sedol 4-1 at Go in Seoul in March 2016, a match remembered for its startling Move 37 in Game 2.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Othello",
+        "Shogi",
+        "Chess"
+      ]
+    },
+    {
+      "id": "q1203y151",
+      "topic": "general",
+      "question": "Half of the 2024 Nobel Prize in Chemistry went to Demis Hassabis and John Jumper of Google DeepMind for an AI system that predicts the three-dimensional shape of a protein from its chain of amino acids. Name the system.",
+      "answer": "AlphaFold",
+      "accept": [
+        "alphafold",
+        "alpha fold",
+        "alphafold2",
+        "alphafold 2"
+      ],
+      "explanation": "Hassabis and Jumper shared half of the 2024 Chemistry Nobel for AlphaFold2, which has predicted the structures of virtually all 200 million known proteins; David Baker won the other half for protein design.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "AlphaZero",
+        "AlphaStar",
+        "RoseTTAFold"
+      ]
+    },
+    {
+      "id": "q1203y152",
+      "topic": "general",
+      "question": "Until May 2019, the kilogram was defined by a single platinum-iridium cylinder kept in a vault near Paris. Since then it has been pinned instead to a fixed value of a fundamental constant of quantum physics, named after a German physicist. Which constant?",
+      "answer": "Planck constant",
+      "accept": [
+        "planck constant",
+        "planck's constant",
+        "plancks constant",
+        "planck",
+        "h"
+      ],
+      "explanation": "Since 20 May 2019 the kilogram has been defined by fixing the numerical value of the Planck constant, retiring the International Prototype Kilogram kept at Sevres.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Boltzmann constant",
+        "Avogadro constant",
+        "Gravitational constant"
+      ]
+    },
+    {
+      "id": "q1203y153",
+      "topic": "geography",
+      "question": "In 2017, a team of geologists argued that a slab of continental crust in the southwest Pacific, about 94 per cent of it underwater, deserves to be counted as Earth's eighth continent. What is it called?",
+      "answer": "Zealandia",
+      "accept": [
+        "zealandia",
+        "te riu-a-maui",
+        "te riu a maui"
+      ],
+      "explanation": "A February 2017 paper in GSA Today made the case for Zealandia, about 4.9 million square kilometres of mostly submerged continental crust whose highest parts form New Zealand.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Lemuria",
+        "Pacifica",
+        "Oceania"
+      ]
+    },
+    {
+      "id": "q1203y154",
+      "topic": "history",
+      "question": "From 1924 until 2016, one organisation had its very own budget, presented to the legislature every year separately from the main budget. In 2017 that 92-year-old practice ended and it was folded into the Union Budget. Which organisation?",
+      "answer": "Indian Railways",
+      "accept": [
+        "indian railways",
+        "railways",
+        "the railways",
+        "railway",
+        "indian railway"
+      ],
+      "explanation": "Railway finances were separated from general finances in 1924 after the Acworth Committee; the separate Rail Budget ended with the merged Union Budget of 1 February 2017.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Indian Army",
+        "Department of Posts",
+        "Air India"
+      ]
+    },
+    {
+      "id": "q1203y155",
+      "topic": "business",
+      "question": "In September 2021, a Central American country that already used the US dollar became the first in the world to make Bitcoin legal tender. Name it.",
+      "answer": "El Salvador",
+      "accept": [
+        "el salvador",
+        "salvador"
+      ],
+      "explanation": "El Salvador's Bitcoin Law made it legal tender in September 2021; in January 2025, to meet the terms of an IMF loan deal, accepting Bitcoin was made voluntary for businesses.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Panama",
+        "Honduras",
+        "Guatemala"
+      ]
+    },
+    {
+      "id": "q1203y156",
+      "topic": "geography",
+      "question": "Completed in 2023, Merdeka 118 rises about 679 metres and, as of 2026, is the second-tallest building in the world after the Burj Khalifa. In which capital city does it stand?",
+      "answer": "Kuala Lumpur",
+      "accept": [
+        "kuala lumpur",
+        "kl"
+      ],
+      "explanation": "Merdeka 118, 678.9 metres tall and completed in 2023, is second only to the Burj Khalifa; merdeka means independence in Malay.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Jakarta",
+        "Singapore",
+        "Bangkok"
+      ]
+    },
+    {
+      "id": "q1203y157",
+      "topic": "world",
+      "question": "In November 2025, the Grand Egyptian Museum opened in full near the Giza pyramids, displaying together for the first time the entire treasure that Howard Carter found in a tomb in the Valley of the Kings in 1922. Whose tomb?",
+      "answer": "Tutankhamun",
+      "accept": [
+        "tutankhamun",
+        "tutankhamen",
+        "tutankhamon",
+        "king tut",
+        "tut"
+      ],
+      "explanation": "The Grand Egyptian Museum's official opening on 1 November 2025 brought Tutankhamun's tomb collection, including his gold mask, together in one place for the first time.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Ramesses the Second",
+        "Akhenaten",
+        "Khufu"
+      ]
+    },
+    {
+      "id": "q1203y158",
+      "topic": "world",
+      "question": "For King Charles the Third's coronation at Westminster Abbey in May 2023, an ancient block of sandstone called the Stone of Destiny made a rare journey south and was set into the Coronation Chair. From which country did it travel?",
+      "answer": "Scotland",
+      "accept": [
+        "scotland",
+        "edinburgh",
+        "edinburgh castle"
+      ],
+      "explanation": "The Stone of Destiny, also called the Stone of Scone, left Edinburgh Castle in late April 2023 for the coronation and afterwards returned to Scotland.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Wales",
+        "Ireland",
+        "Northern Ireland"
+      ]
+    },
+    {
+      "id": "q1203y159",
+      "topic": "world",
+      "question": "On 1 January 2023, a country that had joined the European Union in 2013 adopted the euro and entered the passport-free Schengen area on the very same day, retiring its old currency, the kuna. Name the country.",
+      "answer": "Croatia",
+      "accept": [
+        "croatia",
+        "hrvatska"
+      ],
+      "explanation": "Croatia, an EU member since 2013, became the 20th member of the euro area and joined Schengen on 1 January 2023.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Slovenia",
+        "Bulgaria",
+        "Romania"
+      ]
+    },
+    {
+      "id": "q1203y160",
+      "topic": "business",
+      "question": "In 2023, a Harvard economic historian who spent decades studying why women's pay and careers lag behind men's became the first woman to win the economics Nobel on her own, without sharing it. Name her.",
+      "answer": "Claudia Goldin",
+      "accept": [
+        "claudia goldin",
+        "goldin"
+      ],
+      "explanation": "Claudia Goldin won the 2023 economics Nobel for advancing our understanding of women's labour market outcomes; the two women before her, Elinor Ostrom and Esther Duflo, shared their prizes.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Esther Duflo",
+        "Elinor Ostrom",
+        "Janet Yellen"
+      ]
+    },
+    {
+      "id": "q1203y161",
+      "topic": "business",
+      "question": "The 2024 economics Nobel went to Daron Acemoglu, Simon Johnson and James Robinson for showing how a country's institutions shape its prosperity. Acemoglu and Robinson had already made the case for general readers in a widely read 2012 book. Name the book.",
+      "answer": "Why Nations Fail",
+      "accept": [
+        "why nations fail"
+      ],
+      "explanation": "Acemoglu and Robinson's Why Nations Fail, published in March 2012, argues that inclusive institutions make countries rich and extractive ones keep them poor.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Poor Economics",
+        "Guns, Germs and Steel",
+        "Capital in the Twenty-First Century"
+      ]
+    },
+    {
+      "id": "q1203y162",
+      "topic": "business",
+      "question": "In 2022, a viral TikTok trend popularised a phrase for doing exactly what your job requires and not a minute more: no late-night emails, no unpaid extra projects, but no resignation either. What two-word phrase?",
+      "answer": "Quiet quitting",
+      "accept": [
+        "quiet quitting",
+        "quiet quit",
+        "quietly quitting"
+      ],
+      "explanation": "Quiet quitting went viral in mid-2022, largely through a July TikTok by Zaid Khan, though he did not coin the term.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Great Resignation",
+        "Coffee badging",
+        "Job hugging"
+      ]
+    },
+    {
+      "id": "q1203y163",
+      "topic": "geography",
+      "question": "On World Oceans Day in June 2021, National Geographic began marking a fifth ocean on its maps: the icy waters that ring Antarctica. Name it.",
+      "answer": "Southern Ocean",
+      "accept": [
+        "southern ocean",
+        "southern",
+        "antarctic ocean",
+        "austral ocean"
+      ],
+      "explanation": "National Geographic recognised the Southern Ocean on 8 June 2021, bounded by the 60th parallel south, alongside the Pacific, Atlantic, Indian and Arctic.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Arctic Ocean",
+        "Indian Ocean",
+        "Pacific Ocean"
+      ]
+    },
+    {
+      "id": "q1203y164",
+      "topic": "general",
+      "question": "On 10 April 2019, a network of radio telescopes spread across the globe released a picture of a glowing orange ring around a dark centre, 55 million light years away in the galaxy M87. It was the first ever image of what?",
+      "answer": "A black hole",
+      "accept": [
+        "black hole",
+        "a black hole",
+        "supermassive black hole",
+        "a supermassive black hole"
+      ],
+      "explanation": "The Event Horizon Telescope's image, released on 10 April 2019, showed the shadow of the supermassive black hole at the centre of the galaxy M87.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "A neutron star",
+        "A pulsar",
+        "A supernova"
+      ]
+    },
+    {
+      "id": "q1203y165",
+      "topic": "world",
+      "question": "The UN's yearly climate summits carry numbers, like COP21 in Paris in 2015, COP28 in Dubai in 2023 and COP30 in the Brazilian city of Belem in 2025. What do the letters C, O and P stand for?",
+      "answer": "Conference of the Parties",
+      "accept": [
+        "conference of the parties",
+        "conference of parties"
+      ],
+      "explanation": "COP is the Conference of the Parties, the annual meeting of the countries that have signed the UN Framework Convention on Climate Change.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Council on Pollution",
+        "Climate Oversight Panel",
+        "Committee of Presidents"
+      ]
+    },
+    {
+      "id": "q1203y166",
+      "topic": "world",
+      "question": "At the G20 summit in New Delhi in September 2023, the group admitted a new permanent member, only the second regional bloc to get a seat after the EU. Name it.",
+      "answer": "African Union",
+      "accept": [
+        "african union",
+        "the african union",
+        "au"
+      ],
+      "explanation": "The African Union joined the G20 as a permanent member at the New Delhi summit on 9 September 2023, the second regional body to do so after the European Union.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "ASEAN",
+        "Gulf Cooperation Council",
+        "SAARC"
+      ]
+    },
+    {
+      "id": "q1203y167",
+      "topic": "general",
+      "question": "At India's proposal, the United Nations declared 2023 an International Year celebrating hardy, climate-friendly grains such as ragi, jowar and bajra. It was the International Year of what?",
+      "answer": "Millets",
+      "accept": [
+        "millets",
+        "millet"
+      ],
+      "explanation": "In March 2021 the UN General Assembly adopted an India-sponsored resolution declaring 2023 the International Year of Millets.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Pulses",
+        "Rice",
+        "Quinoa"
+      ]
+    },
+    {
+      "id": "q1203y168",
+      "topic": "world",
+      "question": "At the Paris climate summit in December 2015, almost every country agreed to hold global warming well below 2 degrees Celsius above pre-industrial levels, and to pursue efforts to limit it to a lower figure. What figure?",
+      "answer": "1.5 degrees Celsius",
+      "accept": [
+        "1.5",
+        "1.5 degrees",
+        "1.5 degrees celsius",
+        "one point five",
+        "one point five degrees",
+        "one and a half degrees"
+      ],
+      "explanation": "The Paris Agreement, adopted at COP21 on 12 December 2015, aims to keep warming well below 2 degrees Celsius and to pursue efforts to limit it to 1.5 degrees.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "1 degree Celsius",
+        "1.2 degrees Celsius",
+        "1.8 degrees Celsius"
+      ]
+    },
+    {
+      "id": "q1203y169",
+      "topic": "business",
+      "question": "Since 2016, the Reserve Bank of India has worked under a legal mandate to keep consumer price inflation at a set target, with a tolerance band of 2 percentage points either side. What is the target?",
+      "answer": "4 per cent",
+      "accept": [
+        "4",
+        "four",
+        "4 per cent",
+        "four per cent",
+        "4 percent",
+        "four percent",
+        "4%"
+      ],
+      "explanation": "India's inflation targeting framework, notified in August 2016, sets a 4 per cent consumer price target within a 2 to 6 per cent band; it was renewed in 2021 and again in 2026.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "2 per cent",
+        "3 per cent",
+        "5 per cent"
+      ]
+    },
+    {
+      "id": "q1203y170",
+      "topic": "world",
+      "question": "In 2003 a singer sued for 50 million dollars to get an aerial photo of her Malibu home off a coastal archive website. It had been downloaded only six times, twice by her own lawyers; after the lawsuit, over 420,000 people looked within a month. Making something famous by trying to hide it now carries her name. Who is she?",
+      "answer": "Barbra Streisand",
+      "accept": [
+        "barbra streisand",
+        "streisand",
+        "barbara streisand"
+      ],
+      "explanation": "Barbra Streisand's 2003 suit over the California Coastal Records Project photo backfired, and Mike Masnick of Techdirt coined the term Streisand effect in 2005.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Bette Midler",
+        "Diana Ross",
+        "Dolly Parton"
+      ]
+    },
+    {
+      "id": "q1203y171",
+      "topic": "general",
+      "question": "Oxford's Word of the Year for 2024 was brain rot. But the phrase first turns up in 1854, in a book by an American who spent two years living beside a pond, and who asked why nobody tried to cure brain rot when so much effort went into curing potato rot. Who was he?",
+      "answer": "Henry David Thoreau",
+      "accept": [
+        "henry david thoreau",
+        "thoreau",
+        "henry thoreau"
+      ],
+      "explanation": "In Walden, 1854, Thoreau asked whether anyone would endeavour to cure the brain-rot that prevailed so widely; Oxford named brain rot its 2024 Word of the Year.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Ralph Waldo Emerson",
+        "Walt Whitman",
+        "Herman Melville"
+      ]
+    },
+    {
+      "id": "q1203y172",
+      "topic": "books",
+      "question": "Salman Khan's Bigg Boss is based on Big Brother, a reality format named after the all-seeing ruler in the novel Nineteen Eighty-Four. That novel's author was born in 1903 in Motihari, in present-day Bihar. Who was he?",
+      "answer": "George Orwell",
+      "accept": [
+        "george orwell",
+        "orwell",
+        "eric blair",
+        "eric arthur blair"
+      ],
+      "explanation": "Eric Arthur Blair, who wrote as George Orwell, was born in Motihari on 25 June 1903; Bigg Boss is based on the Dutch Big Brother format.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Aldous Huxley",
+        "Rudyard Kipling",
+        "E. M. Forster"
+      ]
+    },
+    {
+      "id": "q1203y173",
+      "topic": "world",
+      "question": "Anand Gandhi named his National Award-winning film after it, and in the WandaVision finale two Visions end their fight by debating it: if every plank of a Greek hero's ship is replaced one by one, is it still the same ship? Name this ancient puzzle.",
+      "answer": "Ship of Theseus",
+      "accept": [
+        "ship of theseus",
+        "the ship of theseus",
+        "theseus",
+        "theseus paradox",
+        "theseus's paradox"
+      ],
+      "explanation": "The Ship of Theseus asks whether an object with all its parts replaced remains the same object; Anand Gandhi's 2013 film won Best Feature Film at the 61st National Film Awards.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Zeno's Paradox",
+        "Sorites Paradox",
+        "Buridan's Ass"
+      ]
+    },
+    {
+      "id": "q1203y174",
+      "topic": "world",
+      "question": "In Interstellar, Matthew McConaughey's character explains to his daughter, whose name is a clue, that this adage doesn't mean something bad will happen; it means whatever can happen, will happen. The saying is named after an American Air Force engineer who worked on rocket sled tests in the late 1940s. Which adage?",
+      "answer": "Murphy's Law",
+      "accept": [
+        "murphy's law",
+        "murphys law",
+        "murphy"
+      ],
+      "explanation": "Cooper's daughter in Interstellar is Murph, and he explains the law to her; it is named after Edward A. Murphy Jr., an engineer on the 1948 to 1949 rocket sled tests at what became Edwards Air Force Base, though who first worded it is unclear.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Moore's Law",
+        "Parkinson's Law",
+        "Godwin's Law"
+      ]
+    },
+    {
+      "id": "q1203y175",
+      "topic": "books",
+      "question": "When Facebook renamed itself Meta in 2021, it was building on a word coined by Neal Stephenson for the virtual world in his 1992 cyberpunk novel, whose hero, a hacker and part-time delivery driver, is called Hiro Protagonist. Name the novel.",
+      "answer": "Snow Crash",
+      "accept": [
+        "snow crash"
+      ],
+      "explanation": "Neal Stephenson coined the word metaverse in Snow Crash, published in 1992.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Neuromancer",
+        "Cryptonomicon",
+        "Ready Player One"
+      ]
+    },
+    {
+      "id": "q1203y176",
+      "topic": "general",
+      "question": "Every viral image on your feed is called a meme, but the word was coined in 1976 by a British evolutionary biologist, in a bestseller about genes, for ideas and habits that copy themselves from mind to mind. He said it should rhyme with cream. Who is he?",
+      "answer": "Richard Dawkins",
+      "accept": [
+        "richard dawkins",
+        "dawkins"
+      ],
+      "explanation": "Richard Dawkins coined meme, from the Greek mimema, in The Selfish Gene in 1976.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Stephen Jay Gould",
+        "E. O. Wilson",
+        "Matt Ridley"
+      ]
+    },
+    {
+      "id": "q1203y177",
+      "topic": "history",
+      "question": "Long before London's curry houses, a man from Patna opened the Hindoostane Coffee House there in 1810, described as the first Indian restaurant in England. He later ran a bath house in Brighton, became shampooing surgeon to King George the Fourth, and got a Google Doodle in 2019. Who was he?",
+      "answer": "Sake Dean Mahomed",
+      "accept": [
+        "sake dean mahomed",
+        "dean mahomed",
+        "sake dean mahomet",
+        "dean mahomet",
+        "mahomed"
+      ],
+      "explanation": "Patna-born Sake Dean Mahomed opened the Hindoostane Coffee House on George Street in 1810, published The Travels of Dean Mahomet in 1794, and was shampooing surgeon to George IV and William IV.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Munshi Abdul Karim",
+        "Mirza Abu Taleb Khan",
+        "Maharaja Duleep Singh"
+      ]
+    },
+    {
+      "id": "q1203y178",
+      "topic": "general",
+      "question": "Long before it became the title of a John Cusack romcom, the word serendipity was coined by Horace Walpole in 1754, after a Persian fairy tale about three princes who keep stumbling on lucky discoveries. The princes came from Serendip, an old name for which present-day country?",
+      "answer": "Sri Lanka",
+      "accept": [
+        "sri lanka",
+        "ceylon",
+        "lanka"
+      ],
+      "explanation": "Serendip, from the Arabic Sarandib, was an old name for Sri Lanka; Walpole coined serendipity in a letter to Horace Mann on 28 January 1754.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Maldives",
+        "Myanmar",
+        "Iran"
+      ]
+    },
+    {
+      "id": "q1203y179",
+      "topic": "books",
+      "question": "Jerry Yang and David Filo renamed their 1994 Stanford web directory with a word they said they liked for its meaning: rude, unsophisticated, uncouth. That word was coined in a 1726 satire for a race of brutish creatures in human form. Which book?",
+      "answer": "Gulliver's Travels",
+      "accept": [
+        "gulliver's travels",
+        "gullivers travels",
+        "gulliver"
+      ],
+      "explanation": "Jonathan Swift coined yahoo for the brutish Yahoos of Gulliver's Travels, 1726; Yang and Filo said they chose the name for that slang meaning, and Yet Another Hierarchical Officious Oracle is a backronym.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Robinson Crusoe",
+        "Candide",
+        "Tom Jones"
+      ]
+    },
+    {
+      "id": "q1203y180",
+      "topic": "general",
+      "question": "Bib-and-brace trousers keep coming back into fashion. Their English name comes from an Indian word for a coarse cotton cloth, which may be named after Dongri, then a dockside village near Bombay. What are they called?",
+      "answer": "Dungarees",
+      "accept": [
+        "dungarees",
+        "dungaree"
+      ],
+      "explanation": "Dungaree, a coarse calico, comes from the Indian word dungri and is possibly named after Dongri near the Bombay docks; it has been used in English since the early 1600s.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Jodhpurs",
+        "Pyjamas",
+        "Chinos"
+      ]
+    },
+    {
+      "id": "q1203y181",
+      "topic": "geography",
+      "question": "The place in the ocean farthest from any land lies in the South Pacific, about 2,700 kilometres from the nearest island. Space agencies steer old spacecraft down there, and the nearest humans are sometimes astronauts on the space station passing overhead. It is named after a submarine captain from Jules Verne. What is it called?",
+      "answer": "Point Nemo",
+      "accept": [
+        "point nemo",
+        "nemo"
+      ],
+      "explanation": "Point Nemo, the oceanic pole of inaccessibility identified by Hrvoje Lukatela in 1992, is about 2,688 km from the nearest land and serves as a graveyard for retired spacecraft.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Challenger Deep",
+        "Bouvet Island",
+        "Tristan da Cunha"
+      ]
+    },
+    {
+      "id": "q1203y182",
+      "topic": "world",
+      "question": "Japan's new thousand yen note, issued in July 2024, carries on its back a woodblock print from about 1831 of a giant clawing wave dwarfing Mount Fuji, the print that Apple's wave emoji closely resembles. Which artist made it?",
+      "answer": "Hokusai",
+      "accept": [
+        "hokusai",
+        "katsushika hokusai"
+      ],
+      "explanation": "Katsushika Hokusai's The Great Wave off Kanagawa, the first print in his Thirty-six Views of Mount Fuji, is on the back of the thousand-yen note issued on 3 July 2024.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Hiroshige",
+        "Utamaro",
+        "Sharaku"
+      ]
+    },
+    {
+      "id": "q1203y183",
+      "topic": "history",
+      "question": "In 2024 the series Shogun won a record eighteen Emmys in a single season. Its English hero, the ship's pilot Blackthorne, is based on a real navigator who reached Japan in 1600, became a samurai in the service of Tokugawa Ieyasu and took the Japanese name Miura Anjin. Who was he?",
+      "answer": "William Adams",
+      "accept": [
+        "william adams",
+        "will adams",
+        "adams"
+      ],
+      "explanation": "William Adams reached Japan aboard the Dutch ship Liefde in April 1600, became a hatamoto of Tokugawa Ieyasu, and was the model for Blackthorne in James Clavell's Shogun.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Henry Hudson",
+        "Thomas Cavendish",
+        "James Lancaster"
+      ]
+    },
+    {
+      "id": "q1203y184",
+      "topic": "world",
+      "question": "In the 2015 film The Big Short, a Chicago economist appears as himself beside Selena Gomez to explain the hot hand fallacy. Two years later he won the Nobel in economics, and he co-wrote the bestseller Nudge. Who is he?",
+      "answer": "Richard Thaler",
+      "accept": [
+        "richard thaler",
+        "thaler"
+      ],
+      "explanation": "Richard Thaler of Chicago Booth made a cameo in The Big Short, won the 2017 economics Nobel and co-wrote Nudge with Cass Sunstein in 2008.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Daniel Kahneman",
+        "Robert Shiller",
+        "Steven Levitt"
+      ]
+    },
+    {
+      "id": "q1203y185",
+      "topic": "geography",
+      "question": "On New Year's Eve, while you are still counting down in Delhi, the new year is already eight and a half hours old in this Pacific nation's Line Islands, which sit in the world's earliest time zone since it shifted the International Date Line at the end of 1994. Name the country.",
+      "answer": "Kiribati",
+      "accept": [
+        "kiribati",
+        "kiribas"
+      ],
+      "explanation": "Kiribati shifted the date line at the end of 1994 so its Line Islands, including Kiritimati, are on UTC plus 14, the most advanced time zone in the world.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Tonga",
+        "Samoa",
+        "Fiji"
+      ]
+    },
+    {
+      "id": "q1203y186",
+      "topic": "history",
+      "question": "When Bitcoin first soared, a former head of the Dutch central bank called it worse than a craze his country had in the 1630s, when a single bulb of one flower could sell for more than ten years of a skilled craftsman's pay, before prices crashed in February 1637. Which flower?",
+      "answer": "Tulip",
+      "accept": [
+        "tulip",
+        "tulips",
+        "tulip mania",
+        "tulipmania"
+      ],
+      "explanation": "Tulip prices in the Dutch Republic peaked in the winter of 1636 to 1637 and collapsed in February 1637; in 2013 Nout Wellink called Bitcoin worse than the tulip mania.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Daffodil",
+        "Peony",
+        "Lily"
+      ]
+    },
+    {
+      "id": "q1203y187",
+      "topic": "books",
+      "question": "Amitabh Bachchan had a brief role as the shady gambler Meyer Wolfsheim, opposite Leonardo DiCaprio, in Baz Luhrmann's 2013 film of which 1925 Jazz Age novel?",
+      "answer": "The Great Gatsby",
+      "accept": [
+        "the great gatsby",
+        "great gatsby",
+        "gatsby"
+      ],
+      "explanation": "Bachchan played Meyer Wolfsheim in Luhrmann's adaptation of F. Scott Fitzgerald's The Great Gatsby, published in April 1925.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Tender Is the Night",
+        "The Sun Also Rises",
+        "This Side of Paradise"
+      ]
+    },
+    {
+      "id": "q1203y188",
+      "topic": "geography",
+      "question": "Deepika Padukone and Ranveer Singh married in November 2018 at Villa del Balbianello, the same lakeside villa where scenes of Casino Royale and Star Wars Attack of the Clones were shot. On which Italian lake?",
+      "answer": "Lake Como",
+      "accept": [
+        "lake como",
+        "como",
+        "lago di como"
+      ],
+      "explanation": "Villa del Balbianello stands on Lake Como in Lombardy; the couple's wedding ceremonies there were held on 14 and 15 November 2018.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Lake Garda",
+        "Lake Maggiore",
+        "Lake Iseo"
+      ]
+    },
+    {
+      "id": "q1203y189",
+      "topic": "history",
+      "question": "A big Dubai shopping mall is laid out in six themed courts, Andalusia, Tunisia, Egypt, Persia, India and China, tracing the journeys of a fourteenth-century traveller from Tangier who spent several years as a judge in Delhi under Muhammad bin Tughlaq. Who is the mall named after?",
+      "answer": "Ibn Battuta",
+      "accept": [
+        "ibn battuta",
+        "ibn batuta",
+        "battuta",
+        "ibn battutah"
+      ],
+      "explanation": "Ibn Battuta, born in Tangier in 1304, served as a qadi in Delhi for several years under Muhammad bin Tughlaq; Dubai's Ibn Battuta Mall, opened in 2005, is themed on his travels.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Al-Biruni",
+        "Ibn Khaldun",
+        "Al-Idrisi"
+      ]
+    },
+    {
+      "id": "q1203y190",
+      "topic": "history",
+      "question": "IIM Ahmedabad's red-brick campus was designed by an American architect based in Philadelphia, whose son made the Oscar-nominated 2003 documentary My Architect about him. He also designed Bangladesh's parliament building in Dhaka. Who was he?",
+      "answer": "Louis Kahn",
+      "accept": [
+        "louis kahn",
+        "kahn",
+        "louis i kahn",
+        "louis i. kahn"
+      ],
+      "explanation": "Louis Kahn designed the IIM Ahmedabad campus and the National Parliament House in Dhaka; his son Nathaniel Kahn made My Architect: A Son's Journey in 2003.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Frank Lloyd Wright",
+        "Le Corbusier",
+        "Charles Correa"
+      ]
+    },
+    {
+      "id": "q1203y191",
+      "topic": "books",
+      "question": "Robert Eggers's 2024 film Nosferatu, with Bill Skarsgård as Count Orlok, remakes a 1922 German silent film made without permission from an 1897 novel. The novelist's widow, Florence, sued, and a court ordered every copy destroyed. Who was the novelist?",
+      "answer": "Bram Stoker",
+      "accept": [
+        "bram stoker",
+        "stoker",
+        "abraham stoker"
+      ],
+      "explanation": "F. W. Murnau's 1922 Nosferatu was an unauthorised adaptation of Bram Stoker's Dracula; Florence Stoker won a copyright case ordering the prints destroyed, though some survived.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Sheridan Le Fanu",
+        "Robert Louis Stevenson",
+        "H. G. Wells"
+      ]
+    },
+    {
+      "id": "q1203y192",
+      "topic": "history",
+      "question": "George R. R. Martin says the Wall in Game of Thrones began with a 1981 visit to a real one, begun by the Romans in the year 122 and running about seventy-three miles across northern England, from the Tyne to the Solway. What is it called?",
+      "answer": "Hadrian's Wall",
+      "accept": [
+        "hadrian's wall",
+        "hadrians wall",
+        "hadrian wall"
+      ],
+      "explanation": "Hadrian's Wall, begun in AD 122, ran 73 miles from Wallsend on the Tyne to Bowness-on-Solway; Martin has said his 1981 visit inspired the Wall in A Song of Ice and Fire.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Antonine Wall",
+        "Offa's Dyke",
+        "Aurelian Wall"
+      ]
+    },
+    {
+      "id": "q1203y193",
+      "topic": "geography",
+      "question": "A red desert valley in this country played the planet Arrakis in Denis Villeneuve's Dune, stood in for Mars in The Martian, and appeared in Lawrence of Arabia back in 1962. Name the country.",
+      "answer": "Jordan",
+      "accept": [
+        "jordan",
+        "hashemite kingdom of jordan"
+      ],
+      "explanation": "Wadi Rum in southern Jordan was a location for Lawrence of Arabia in 1962, The Martian in 2015 and Dune in 2021.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Oman",
+        "Egypt",
+        "Tunisia"
+      ]
+    },
+    {
+      "id": "q1203y194",
+      "topic": "geography",
+      "question": "Luke Skywalker's hideaway island in The Force Awakens and The Last Jedi was filmed on a jagged Atlantic rock off County Kerry, crowned by the stone beehive huts of an early medieval monastery and a UNESCO World Heritage Site since 1996. Name the island.",
+      "answer": "Skellig Michael",
+      "accept": [
+        "skellig michael",
+        "skellig",
+        "great skellig",
+        "skellig mhichil"
+      ],
+      "explanation": "Skellig Michael, about 12 km west of the Iveragh Peninsula, has a monastery founded between the 6th and 8th centuries and stood in for the planet Ahch-To in the Star Wars sequels.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Inishmore",
+        "Great Blasket",
+        "Achill Island"
+      ]
+    },
+    {
+      "id": "q1203y195",
+      "topic": "geography",
+      "question": "The Bond film No Time to Die shot an Aston Martin chase through the streets of this southern Italian city, famous for its Sassi, ancient homes dug into the rock. It became a UNESCO World Heritage Site in 1993 and a European Capital of Culture in 2019. Name the city.",
+      "answer": "Matera",
+      "accept": [
+        "matera"
+      ],
+      "explanation": "Matera in Basilicata, known for the Sassi cave dwellings, was listed by UNESCO in 1993, was European Capital of Culture in 2019, and hosted an Aston Martin DB5 chase for No Time to Die.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Alberobello",
+        "Lecce",
+        "Positano"
+      ]
+    },
+    {
+      "id": "q1203y196",
+      "topic": "world",
+      "question": "Why can a luxury watch or handbag sell better after its price goes up? Economists call such status items goods named after the American who coined the phrase conspicuous consumption in his 1899 book The Theory of the Leisure Class. Who was he?",
+      "answer": "Thorstein Veblen",
+      "accept": [
+        "thorstein veblen",
+        "veblen"
+      ],
+      "explanation": "Thorstein Veblen introduced conspicuous consumption in The Theory of the Leisure Class in 1899; luxury goods whose demand rises with price are called Veblen goods.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Robert Giffen",
+        "John Kenneth Galbraith",
+        "Irving Fisher"
+      ]
+    },
+    {
+      "id": "q1203y197",
+      "topic": "general",
+      "question": "Adrien Brody won his second Best Actor Oscar playing a fictional Hungarian architect in a 2024 film whose title names a follower of an architectural style of raw, exposed concrete. The style took its cue from Le Corbusier's concrete buildings, such as the Capitol Complex in Chandigarh, and is seen in London's Barbican Estate. Name the style.",
+      "answer": "Brutalism",
+      "accept": [
+        "brutalism",
+        "brutalist",
+        "brutalist architecture",
+        "new brutalism"
+      ],
+      "explanation": "Brady Corbet's The Brutalist won Adrien Brody the Best Actor Oscar at the 97th Academy Awards; Brutalism, linked to beton brut or raw concrete, takes in the Barbican Estate and traces back to Le Corbusier's concrete work such as Chandigarh.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Bauhaus",
+        "Art Deco",
+        "Constructivism"
+      ]
+    },
+    {
+      "id": "q1203y198",
+      "topic": "history",
+      "question": "Nvidia named the chip design behind its RTX 40 graphics cards after her, and a programming language built for the US Department of Defense carries her first name. The only legitimate child of Lord Byron, she published notes in 1843 on Charles Babbage's Analytical Engine that are often called the first computer program. Who was she?",
+      "answer": "Ada Lovelace",
+      "accept": [
+        "ada lovelace",
+        "lovelace",
+        "augusta ada king",
+        "countess of lovelace",
+        "ada king"
+      ],
+      "explanation": "Ada Lovelace's Note G of 1843, a method for computing Bernoulli numbers on Babbage's Analytical Engine, is often called the first published computer program; Nvidia's Ada Lovelace architecture powers the RTX 40 series.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Grace Hopper",
+        "Mary Somerville",
+        "Hedy Lamarr"
+      ]
+    },
+    {
+      "id": "q1203y199",
+      "topic": "general",
+      "question": "Netflix's Wednesday is named after the Addams family's daughter, but the day itself honours a Germanic god who, in Norse myth, gave up one of his eyes in exchange for wisdom. Who is he?",
+      "answer": "Odin",
+      "accept": [
+        "odin",
+        "woden",
+        "wodan",
+        "wotan",
+        "odhinn"
+      ],
+      "explanation": "Wednesday comes from the Old English Wodnesdaeg, the day of Woden, the English counterpart of the Norse Odin.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Thor",
+        "Tyr",
+        "Loki"
+      ]
+    },
+    {
+      "id": "q1203y200",
+      "topic": "world",
+      "question": "In The Good Place, Michael makes Chidi act out a famous thought experiment that began in Philippa Foot's 1967 essay: a runaway tram is heading for five people, and it can be switched onto a side track where there is only one. What is it called?",
+      "answer": "Trolley Problem",
+      "accept": [
+        "trolley problem",
+        "the trolley problem",
+        "trolley dilemma",
+        "tram problem"
+      ],
+      "explanation": "The trolley problem began in Philippa Foot's 1967 essay, where a runaway tram can be steered onto a track with one person instead of five; Judith Jarvis Thomson named it in 1976, and The Good Place built a 2017 episode around it.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Prisoner's Dilemma",
+        "Newcomb's Problem",
+        "Monty Hall Problem"
+      ]
+    },
+    {
+      "id": "q1203y201",
+      "topic": "world",
+      "question": "Russell Crowe played him in A Beautiful Mind, which won the Oscar for Best Picture. In real life he shared the 1994 Nobel in economics for an idea about games in which no player can do better by changing strategy alone, an equilibrium that carries his name. Who was he?",
+      "answer": "John Nash",
+      "accept": [
+        "john nash",
+        "nash",
+        "john forbes nash",
+        "john f nash"
+      ],
+      "explanation": "John Nash shared the 1994 economics Nobel with John Harsanyi and Reinhard Selten for the Nash equilibrium; Ron Howard's 2001 film won four Oscars.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "John von Neumann",
+        "Kenneth Arrow",
+        "Paul Samuelson"
+      ]
+    },
+    {
+      "id": "q1203y202",
+      "topic": "books",
+      "question": "Guillermo del Toro's 2025 Netflix film cast Oscar Isaac as the scientist and Jacob Elordi as his Creature. The novel was born in the rainy summer of 1816 by Lake Geneva, when Lord Byron challenged his guests to write ghost stories, and its author was just eighteen. Who wrote it?",
+      "answer": "Mary Shelley",
+      "accept": [
+        "mary shelley",
+        "shelley",
+        "mary wollstonecraft shelley"
+      ],
+      "explanation": "Mary Shelley conceived Frankenstein at the Villa Diodati in 1816, aged 18; it was published anonymously on 1 January 1818.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Emily Brontë",
+        "Ann Radcliffe",
+        "Jane Austen"
+      ]
+    },
+    {
+      "id": "q1203y203",
+      "topic": "books",
+      "question": "Madeline Miller's The Song of Achilles, which won the Orange Prize in 2012 and became a BookTok sensation in 2021, retells the Greek hero's life through the eyes of his closest companion, who narrates the whole book. Who is the narrator?",
+      "answer": "Patroclus",
+      "accept": [
+        "patroclus",
+        "patroklos"
+      ],
+      "explanation": "The Song of Achilles is narrated by Patroclus; it won the 2012 Orange Prize and its sales surged in 2021 after it went viral on TikTok.",
+      "difficulty": 3,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Odysseus",
+        "Diomedes",
+        "Ajax"
+      ]
+    },
+    {
+      "id": "q1203y204",
+      "topic": "geography",
+      "question": "The pocket bestseller Ikigai, by two Spanish writers, is built around Ogimi, a village famous for its many centenarians in a southern Japanese island chain that is counted among the world's Blue Zones. Name the island prefecture.",
+      "answer": "Okinawa",
+      "accept": [
+        "okinawa"
+      ],
+      "explanation": "Ikigai, by Hector Garcia and Francesc Miralles, centres on the village of Ogimi in Okinawa, one of the original Blue Zones of exceptional longevity.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Hokkaido",
+        "Kagoshima",
+        "Nagasaki"
+      ]
+    },
+    {
+      "id": "q1203y205",
+      "topic": "history",
+      "question": "A well-known language-learning software brand took its name from an inscribed slab found by French soldiers in Egypt in 1799. It carries the same decree in hieroglyphs, Demotic and Greek, which helped Champollion crack hieroglyphs in 1822. What is the slab called?",
+      "answer": "Rosetta Stone",
+      "accept": [
+        "rosetta stone",
+        "the rosetta stone",
+        "rosetta"
+      ],
+      "explanation": "The Rosetta Stone, found near Rashid in 1799 and in the British Museum since 1802, carries a decree of Ptolemy V from 196 BC in three scripts.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Palermo Stone",
+        "Narmer Palette",
+        "Behistun Inscription"
+      ]
+    },
+    {
+      "id": "q1203y206",
+      "topic": "general",
+      "question": "It is the lush moon in James Cameron's Avatar films and a Danish jewellery brand known for charm bracelets. In Greek myth she was the first woman, who opened a jar, later mistranslated as a box, and let all the evils into the world. What is the name?",
+      "answer": "Pandora",
+      "accept": [
+        "pandora"
+      ],
+      "explanation": "In Hesiod, Pandora opens a pithos, a storage jar, which Erasmus rendered as a box in the 16th century; Avatar's Pandora is a moon of the gas giant Polyphemus.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Persephone",
+        "Andromeda",
+        "Calypso"
+      ]
+    },
+    {
+      "id": "q1203y207",
+      "topic": "books",
+      "question": "Podcast hosts and self-help shelves keep quoting a Stoic notebook that was never meant for publication: private notes written in Greek around the years 170 to 180 by a Roman emperor, known today as the Meditations. Who wrote it?",
+      "answer": "Marcus Aurelius",
+      "accept": [
+        "marcus aurelius",
+        "aurelius"
+      ],
+      "explanation": "Marcus Aurelius, emperor from 161 to 180, wrote the Meditations in Koine Greek as notes to himself.",
+      "difficulty": 2,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Seneca",
+        "Epictetus",
+        "Trajan"
+      ]
+    },
+    {
+      "id": "q1203y208",
+      "topic": "geography",
+      "question": "In April 2024, this lagoon city of more than a hundred small islands began charging day-trippers a five euro access fee on peak days, in a bid to tame the crowds along its canals. Name the city.",
+      "answer": "Venice",
+      "accept": [
+        "venice",
+        "venezia"
+      ],
+      "explanation": "Venice began charging visitors who do not stay overnight a 5 euro access fee on peak days from 25 April 2024; from 2025 late bookers pay 10 euros.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Amsterdam",
+        "Bruges",
+        "Dubrovnik"
+      ]
+    },
+    {
+      "id": "q1203y209",
+      "topic": "general",
+      "question": "A sportswear company from Oregon, founded as Blue Ribbon Sports in 1964, takes its present name from the Greek goddess of victory. What was her name?",
+      "answer": "Nike",
+      "accept": [
+        "nike"
+      ],
+      "explanation": "Blue Ribbon Sports, founded by Bill Bowerman and Phil Knight, took the name Nike from the Greek goddess of victory; the name is credited to the runner Jeff Johnson.",
+      "difficulty": 1,
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ],
+      "distractors": [
+        "Nemesis",
+        "Iris",
+        "Hebe"
+      ]
+    },
+    {
+      "id": "q1203yc01",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This song's title is a Punjabi word for trouble or difficulty, and it plays in a Karachi episode of Marvel's 2022 series Ms. Marvel.",
+        "In 2023 it was remade in Hindi, sung by Arijit Singh, for Kartik Aaryan's film Satyaprem Ki Katha, and many fans of the original were not impressed.",
+        "Ali Sethi and Shae Gill sang this 2022 Coke Studio Pakistan hit, which in 2026 became the first Pakistani music video to cross a billion views on YouTube."
+      ],
+      "answer": "Pasoori",
+      "accept": [
+        "pasoori",
+        "pasuri",
+        "pasori",
+        "pasoori nu"
+      ],
+      "explanation": "Pasoori, Ali Sethi and Shae Gill's 2022 Coke Studio Pakistan song, featured in Ms. Marvel, was remade for Satyaprem Ki Katha, and in September 2026 became the first Pakistani music video with a billion YouTube views.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc02",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This 2018 Hindi film grew out of a French short called The Piano Tuner, and it earned far more in China, as Piano Player, than in India.",
+        "Its hero is a pianist who pretends to be blind, and it won National Awards for best Hindi film and for its lead actor.",
+        "Sriram Raghavan's dark comedy was shot in Pune and stars Ayushmann Khurrana as the pianist Akash and Tabu as Simi."
+      ],
+      "answer": "Andhadhun",
+      "accept": [
+        "andhadhun",
+        "andhadhundh",
+        "andha dhun",
+        "andhadhoon",
+        "andhadun"
+      ],
+      "explanation": "Andhadhun, Sriram Raghavan's 2018 film based on the French short The Piano Tuner, stars Ayushmann Khurrana as a pianist faking blindness, won three National Awards and earned about 335 crore rupees in China.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc03",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In this 2019 film the English subtitles turned a dish mixing two kinds of Korean instant noodles into ram-don, a blend of ramen and udon.",
+        "A poor family living in a semi-basement flat in Seoul worm their way, one by one, into jobs with a rich family, the Parks.",
+        "Bong Joon-ho's film, starring Song Kang-ho as the Kim father, became the first Korean film to win the Palme d'Or and later won four Oscars."
+      ],
+      "answer": "Parasite",
+      "accept": [
+        "parasite",
+        "gisaengchung",
+        "parasite 2019"
+      ],
+      "explanation": "Parasite, Bong Joon-ho's 2019 film about the Kims of a Seoul semi-basement and the rich Parks, gave subtitles the word ram-don, won the Palme d'Or and took four Oscars including best picture.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc04",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This 2004 novel, its author's first, carried the subtitle What not to do at IIT, and the theatre company Evam later turned it into a play.",
+        "Narrated by Hari, it follows three friends at IIT Delhi who struggle with the rigid grading, while Hari falls for Neha, daughter of the strict Professor Cherian.",
+        "Chetan Bhagat's debut novel became Rajkumar Hirani's film 3 Idiots, and its author later complained that his credit came only in the closing titles."
+      ],
+      "answer": "Five Point Someone",
+      "accept": [
+        "five point someone",
+        "5 point someone",
+        "five point someone what not to do at iit"
+      ],
+      "explanation": "Five Point Someone, Chetan Bhagat's 2004 debut about Hari, Ryan and Alok at IIT Delhi, was adapted as 3 Idiots, with Bhagat objecting to his end-credit placement.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc05",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This wireless technology took its stopgap 1996 code name from a tenth-century Danish king, and the name stuck when RadioWire and PAN fell through.",
+        "Its logo is a bind rune that joins the Nordic runes for H and B, the king's initials.",
+        "This short-range wireless link lets you pair your phone with earbuds, speakers or a car stereo."
+      ],
+      "answer": "Bluetooth",
+      "accept": [
+        "bluetooth",
+        "blue tooth"
+      ],
+      "explanation": "Bluetooth is named after the tenth-century Danish king Harald Bluetooth, and its logo joins his runic initials H and B.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc06",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "The first half of this website's name comes from a Hawaiian word for quick, which a programmer borrowed from a shuttle bus at Honolulu airport.",
+        "Launched on 15 January 2001 by Jimmy Wales and Larry Sanger, it began as a side project to an expert-written online encyclopedia called Nupedia.",
+        "This free online encyclopedia, which anyone can edit, tags unsupported claims with the words citation needed."
+      ],
+      "answer": "Wikipedia",
+      "accept": [
+        "wikipedia",
+        "wikipedia.org"
+      ],
+      "explanation": "Wikipedia, launched by Jimmy Wales and Larry Sanger in 2001 out of Nupedia, takes the wiki in its name from the Hawaiian for quick, via Honolulu airport's Wiki Wiki Shuttle.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc07",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This footballer's father named him after Ronald Reagan, the American president he admired, and the airport on his home island now carries his name.",
+        "With a penalty against Ghana at the 2022 World Cup, he became the first man to score at five World Cups.",
+        "This Portuguese forward, who starred for Manchester United, Real Madrid and Juventus, celebrates goals with a leaping spin and a shout of Siu."
+      ],
+      "answer": "Cristiano Ronaldo",
+      "accept": [
+        "cristiano ronaldo",
+        "ronaldo",
+        "cristiano",
+        "cr7",
+        "cristiano ronaldo dos santos aveiro"
+      ],
+      "explanation": "Cristiano Ronaldo, named after Ronald Reagan, has Madeira's airport named after him and became the first man to score at five World Cups with a penalty against Ghana in 2022.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc08",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "The outside of a famous London address in this series was filmed in North Gower Street, above a real sandwich shop called Speedy's.",
+        "Each of its four series had just three feature-length episodes, and Mark Gatiss, one of its two creators, also plays the hero's elder brother Mycroft.",
+        "Benedict Cumberbatch plays the detective and Martin Freeman plays Dr John Watson in this BBC update of Arthur Conan Doyle's stories, which began in 2010."
+      ],
+      "answer": "Sherlock",
+      "accept": [
+        "sherlock",
+        "bbc sherlock",
+        "sherlock bbc",
+        "sherlock holmes"
+      ],
+      "explanation": "Sherlock, Steven Moffat and Mark Gatiss's BBC show of 2010 to 2017, filmed 221B Baker Street in North Gower Street above Speedy's, with Cumberbatch as Holmes, Freeman as Watson and Gatiss as Mycroft.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc09",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "Guinness World Records lists this music video as the first on YouTube to need a 64-bit view counter, once its views passed about 2.1 billion in December 2014.",
+        "On 21 December 2012 it became the first YouTube video to reach a billion views, and UN Secretary-General Ban Ki-moon called it a force for world peace.",
+        "PSY's 2012 K-pop hit, with its horse-riding dance, pokes fun at the flashy lifestyle of a wealthy district of Seoul."
+      ],
+      "answer": "Gangnam Style",
+      "accept": [
+        "gangnam style",
+        "gangnam",
+        "oppa gangnam style",
+        "gangnam style song"
+      ],
+      "explanation": "PSY's Gangnam Style was the first YouTube video to reach a billion views in 2012 and, in 2014, the first to need a 64-bit view counter.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc10",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "Two tea houses have each claimed to have invented this drink in the 1980s, and in 2019 a court in its home country ruled that it could not be patented.",
+        "It usually comes in a cup sealed with a plastic film, which you stab open with an extra-wide straw so that the chewy bits can pass through.",
+        "Tapioca pearls sit at the bottom of this sweet, milky drink from Taiwan."
+      ],
+      "answer": "Bubble tea",
+      "accept": [
+        "bubble tea",
+        "boba",
+        "boba tea",
+        "pearl milk tea",
+        "bubble milk tea",
+        "tapioca milk tea",
+        "boba milk tea"
+      ],
+      "explanation": "Bubble tea, claimed by tea houses in Taichung and Tainan and ruled unpatentable by a Taiwanese court in 2019, is drunk through a wide straw that lets the tapioca pearls through.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc11",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This cricket tie-breaker replaced the bowl-out, and its first use in an international match came at Auckland in December 2008, when the West Indies beat New Zealand in it.",
+        "In the 2019 World Cup final it also finished level, and England beat New Zealand on boundary count, a rule the ICC scrapped a few months later.",
+        "Tied T20 and one-day matches are often settled by this one-over shootout, in which each side bats six more balls."
+      ],
+      "answer": "Super Over",
+      "accept": [
+        "super over",
+        "superover",
+        "the super over",
+        "one over eliminator",
+        "one-over eliminator"
+      ],
+      "explanation": "The Super Over replaced the bowl-out, was first used internationally at Auckland in 2008, and in the 2019 World Cup final was itself tied, with England winning on boundary count.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc12",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This company began in 2007 when two San Francisco roommates rented out air mattresses in their living room to visitors at a design conference.",
+        "It launched in 2008 under a longer name, then shortened it in 2009 so that people would stop thinking it only offered air mattresses.",
+        "This home-sharing app lets you book a stranger's spare room or whole flat for your holiday instead of a hotel."
+      ],
+      "answer": "Airbnb",
+      "accept": [
+        "airbnb",
+        "air bnb",
+        "air b and b",
+        "airbed and breakfast",
+        "airbedandbreakfast"
+      ],
+      "explanation": "Airbnb began with air mattresses rented out during a 2007 San Francisco design conference, launched as Airbed and Breakfast in 2008, and shortened its name in 2009.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc13",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In 2009 Facebook turned down a former Yahoo engineer for a job, and that same year he and an old Yahoo colleague co-founded this app.",
+        "Facebook bought it in 2014 for about 19 billion dollars, then its biggest ever purchase, and one founder later put 50 million dollars into the rival app Signal.",
+        "India is the biggest market for this messaging app, whose name was chosen to sound like a casual what's up."
+      ],
+      "answer": "WhatsApp",
+      "accept": [
+        "whatsapp",
+        "whats app",
+        "what's app",
+        "whatsapp messenger"
+      ],
+      "explanation": "Brian Acton, turned down for a job by Facebook in 2009, co-founded WhatsApp that year with fellow ex-Yahoo engineer Jan Koum; Facebook bought it for 19 billion dollars in 2014, and India is its biggest market.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc14",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This company began in 1932 when Ole Kirk Christiansen, a carpenter in Billund, Denmark, started making wooden toys.",
+        "Its name comes from the Danish words for play well, and it opened its first theme park, in Billund, in 1968.",
+        "As of 2025 the world's largest toy maker by sales, it is famous for interlocking plastic bricks and minifigures, which first appeared in 1978."
+      ],
+      "answer": "Lego",
+      "accept": [
+        "lego",
+        "legos",
+        "the lego group",
+        "lego group",
+        "lego bricks"
+      ],
+      "explanation": "Lego, from the Danish leg godt or play well, grew from Ole Kirk Christiansen's wooden toys in Billund and was the world's largest toy maker by sales as of 2025.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc15",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "A legend credits a seventh-century Nepali princess, Bhrikuti, with taking this food to Tibet, and its name may come from a Chinese word for steamed buns.",
+        "Nepal's versions include kothey, which is pan-fried, and jhol, which is served in a thin, spiced broth.",
+        "Tibetans who settled in India from 1959 brought recipes for these steamed dumplings, usually eaten with a hot chilli and garlic sauce."
+      ],
+      "answer": "Momos",
+      "accept": [
+        "momos",
+        "momo",
+        "mo mo",
+        "momo dumplings"
+      ],
+      "explanation": "Momos, legendarily taken to Tibet by Princess Bhrikuti, come pan-fried as kothey or in broth as jhol, and reached India with Tibetans after 1959.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc16",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This sport began in 1965 as a backyard game for children on Bainbridge Island in Washington state, and is played with paddles and a plastic ball full of holes.",
+        "The zone on either side of its net is called the kitchen, and in 2022 it became the official state sport of Washington.",
+        "Named America's fastest-growing sport four years running from 2021, this paddle game resembles tennis and table tennis played on a doubles badminton court."
+      ],
+      "answer": "Pickleball",
+      "accept": [
+        "pickleball",
+        "pickle ball",
+        "pickle-ball"
+      ],
+      "explanation": "Pickleball, invented on Bainbridge Island in 1965 and played on a badminton-sized court with a kitchen at the net, was named the fastest-growing sport in the United States from 2021 to 2024.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc17",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In 2021 this singer-songwriter became shirt sponsor of Ipswich Town, the football club he grew up supporting, and in 2024 he bought a small stake in it.",
+        "In 2025 Arijit Singh gave him a scooter ride around Jiaganj, Arijit's hometown in West Bengal, and Arijit sings on his single Sapphire.",
+        "The British star of Shape of You and Perfect named five of his albums after mathematical symbols, from plus to subtract."
+      ],
+      "answer": "Ed Sheeran",
+      "accept": [
+        "ed sheeran",
+        "sheeran",
+        "edward sheeran"
+      ],
+      "explanation": "Ed Sheeran became Ipswich Town's shirt sponsor in 2021 and bought a 1.4 per cent stake in 2024, rode a scooter with Arijit Singh in Jiaganj in 2025, and named five albums after maths symbols.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc18",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This book grew out of lectures its author gave at the Hebrew University of Jerusalem, and it first appeared in Hebrew in 2011, three years before its English edition.",
+        "It argues that farming made most people's lives worse, and that our species came to dominate by cooperating in huge numbers through shared stories like money and nations.",
+        "Yuval Noah Harari's bestseller tells the history of our own species, and its one-word title is the second half of our scientific name."
+      ],
+      "answer": "Sapiens",
+      "accept": [
+        "sapiens",
+        "sapiens a brief history of humankind"
+      ],
+      "explanation": "Sapiens, Yuval Noah Harari's history of humankind, began as Hebrew University lectures, came out in Hebrew in 2011 and in English in 2014.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc19",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This country's forests soak up more carbon dioxide than it gives off, and its currency is pegged to the Indian rupee, which is also legal tender there.",
+        "As of 2024, Indian tourists pay a sustainable development fee of 1,200 rupees a day here, and its international airport is at Paro.",
+        "This Himalayan kingdom, whose capital is Thimphu and whose national animal is the takin, is famous for its idea of Gross National Happiness."
+      ],
+      "answer": "Bhutan",
+      "accept": [
+        "bhutan",
+        "kingdom of bhutan",
+        "druk yul"
+      ],
+      "explanation": "Bhutan is carbon negative, pegs its ngultrum to the rupee, charges Indian visitors 1,200 rupees a day, flies in through Paro, and is known for Gross National Happiness.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc20",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "Oxford Dictionaries made this its word of the year in 2013, and its earliest known use is a 2002 post on an Australian science forum.",
+        "Robert Cornelius made an early one in 1839, and Ellen DeGeneres's one at the 2014 Oscars became the most retweeted tweet of its time.",
+        "This is the word for a photo you take of yourself, usually at arm's length with a phone."
+      ],
+      "answer": "Selfie",
+      "accept": [
+        "selfie",
+        "selfies",
+        "a selfie"
+      ],
+      "explanation": "Selfie, Oxford's 2013 word of the year, was first recorded on an Australian forum in 2002; Robert Cornelius took an early one in 1839 and Ellen DeGeneres took the famous Oscars one in 2014.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
+    },
+    {
+      "id": "q1203yc21",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This operating system began in 2003 as a plan to run digital cameras, before its makers switched to phones and Google bought their company in 2005.",
+        "Its versions once had sweet names running from Cupcake and Donut through KitKat and Oreo to Pie, until Google switched to plain numbers in 2019.",
+        "Google's mobile operating system, whose logo is a little green robot, has been the world's most used smartphone system since 2011."
+      ],
+      "answer": "Android",
+      "accept": [
+        "android",
+        "android os",
+        "google android"
+      ],
+      "explanation": "Android began in 2003 as a camera operating system, was bought by Google in 2005, and named its versions after desserts from Cupcake to Pie before switching to numbers with Android 10.",
+      "created": "2026-12-03",
+      "themes": [
+        "young_mode"
+      ]
     }
   ]
 };
