@@ -69501,6 +69501,1841 @@
    "themes": [
     "young_mode"
    ]
+  },
+  {
+   "id": "q1207e001",
+   "topic": "cinema",
+   "question": "She made her debut opposite Shammi Kapoor in Junglee in 1961, and five years later she married Dilip Kumar. Name this actress.",
+   "answer": "Saira Banu",
+   "accept": [
+    "saira banu",
+    "saira",
+    "banu",
+    "saira bano"
+   ],
+   "explanation": "Saira Banu debuted in Junglee in 1961 and married Dilip Kumar on 11 October 1966.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Asha Parekh",
+    "Sadhana",
+    "Mumtaz"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e002",
+   "topic": "cinema",
+   "question": "The Mahabharat serial that emptied city streets when national television aired it from 1988 was produced by the veteran filmmaker who directed Naya Daur and Nikaah. Name him.",
+   "answer": "BR Chopra",
+   "accept": [
+    "br chopra",
+    "b r chopra",
+    "b.r. chopra",
+    "baldev raj chopra",
+    "chopra"
+   ],
+   "explanation": "BR Chopra directed Naya Daur in 1957 and Nikaah in 1982, and produced the Mahabharat serial that began on national television on 2 October 1988.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Ramanand Sagar",
+    "V Shantaram",
+    "K Asif"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e003",
+   "topic": "cinema",
+   "question": "In her first Hindi film, Guddi, she played a schoolgirl smitten with Dharmendra, and two years later she married Amitabh. Name her.",
+   "answer": "Jaya Bachchan",
+   "accept": [
+    "jaya bachchan",
+    "jaya bhaduri",
+    "jaya",
+    "bhaduri",
+    "bachchan",
+    "jaya bhaduri bachchan"
+   ],
+   "explanation": "Jaya Bhaduri played the star-struck schoolgirl in Hrishikesh Mukherjee's Guddi in 1971 and married Amitabh Bachchan on 3 June 1973.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Rakhee Gulzar",
+    "Moushumi Chatterjee",
+    "Sharmila Tagore"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e004",
+   "topic": "cinema",
+   "question": "She played Dev Anand's runaway hippie sister in Hare Rama Hare Krishna, and Dum Maaro Dum made her a star. Name this actress.",
+   "answer": "Zeenat Aman",
+   "accept": [
+    "zeenat aman",
+    "zeenat",
+    "aman"
+   ],
+   "explanation": "Zeenat Aman won a Filmfare award for playing Jasbir, alias Janice, in Hare Rama Hare Krishna in 1971.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Parveen Babi",
+    "Neetu Singh",
+    "Rekha"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e005",
+   "topic": "cinema",
+   "question": "Raj Kapoor cast her as a teenager in the title role of Bobby, and her daughter Twinkle is married to Akshay Kumar. Name her.",
+   "answer": "Dimple Kapadia",
+   "accept": [
+    "dimple kapadia",
+    "dimple",
+    "kapadia"
+   ],
+   "explanation": "Dimple Kapadia was about sixteen when Bobby released in 1973, and her elder daughter Twinkle Khanna is married to Akshay Kumar.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Neetu Singh",
+    "Padmini Kolhapure",
+    "Rati Agnihotri"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e006",
+   "topic": "cinema",
+   "question": "In Sholay, which comedian played the strutting jailer who announces, Hum angrezon ke zamane ke jailer hain?",
+   "answer": "Asrani",
+   "accept": [
+    "asrani",
+    "govardhan asrani"
+   ],
+   "explanation": "Govardhan Asrani modelled the Sholay jailer on Hitler, and the line became one of the most quoted in the 1975 film.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Jagdeep",
+    "Keshto Mukherjee",
+    "Deven Verma"
+   ],
+   "themes": [
+    "personalities"
+   ],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e007",
+   "topic": "cinema",
+   "question": "Yash Chopra's 1981 love triangle cast Amitabh with Rekha and his real-life wife, and gave us the Holi favourite Rang Barse. Name the film.",
+   "answer": "Silsila",
+   "accept": [
+    "silsila",
+    "silsilah"
+   ],
+   "explanation": "Silsila, released in 1981, starred Amitabh Bachchan opposite Rekha and his own wife, and Amitabh himself sang Rang Barse, written by his father Harivansh Rai Bachchan.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Do Anjaane",
+    "Muqaddar Ka Sikandar",
+    "Kaala Patthar"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e008",
+   "topic": "cinema",
+   "question": "Amitabh Bachchan's 1990 film takes its title from a poem by his father, Harivansh Rai Bachchan, and Hrithik Roshan starred in its 2012 remake. Name the film.",
+   "answer": "Agneepath",
+   "accept": [
+    "agneepath",
+    "agnipath"
+   ],
+   "explanation": "Agneepath, directed by Mukul Anand in 1990, opens with Harivansh Rai Bachchan's poem of the same name, and was remade in 2012 with Hrithik Roshan as Vijay Deenanath Chauhan.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Hum",
+    "Toofan",
+    "Aaj Ka Arjun"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e009",
+   "topic": "cinema",
+   "question": "Which star made Jhakaas his catchphrase, played Lakhan in Ram Lakhan, and was the scheming quiz show host in Slumdog Millionaire?",
+   "answer": "Anil Kapoor",
+   "accept": [
+    "anil kapoor",
+    "anil",
+    "kapoor"
+   ],
+   "explanation": "Anil Kapoor's Jhakaas dates from the 1985 film Yudh, and he played the host Prem Kumar in Slumdog Millionaire.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Jackie Shroff",
+    "Sanjay Dutt",
+    "Govinda"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e010",
+   "topic": "cinema",
+   "question": "A former Miss India, she starred opposite Aamir Khan in Qayamat Se Qayamat Tak and now co-owns the Kolkata Knight Riders with Shah Rukh Khan. Name her.",
+   "answer": "Juhi Chawla",
+   "accept": [
+    "juhi chawla",
+    "juhi",
+    "chawla"
+   ],
+   "explanation": "Juhi Chawla was Miss India 1984, broke through in Qayamat Se Qayamat Tak in 1988, and bought the Kolkata Knight Riders in 2008 with Shah Rukh Khan and her husband Jay Mehta.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Madhuri Dixit",
+    "Meenakshi Seshadri",
+    "Preity Zinta"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e011",
+   "topic": "cinema",
+   "question": "He was Crime Master Gogo in Andaz Apna Apna and a villain in dozens of 1980s hits, and his daughter Shraddha is a star today. Name him.",
+   "answer": "Shakti Kapoor",
+   "accept": [
+    "shakti kapoor",
+    "shakti",
+    "kapoor"
+   ],
+   "explanation": "Shakti Kapoor played villains in films like Qurbani and Hero before his comic turn as Crime Master Gogo; Shraddha Kapoor is his daughter.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Gulshan Grover",
+    "Kader Khan",
+    "Ranjeet"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e012",
+   "topic": "cinema",
+   "question": "Sooraj Barjatya's 1994 wedding film, with Madhuri Dixit, Salman Khan, a dog called Tuffy and fourteen songs, was the biggest hit of its time. Name it.",
+   "answer": "Hum Aapke Hain Koun",
+   "accept": [
+    "hum aapke hain koun",
+    "hum aapke hain kaun",
+    "hum aap ke hain koun",
+    "hum aap ke hain kaun",
+    "hahk"
+   ],
+   "explanation": "Hum Aapke Hain Koun..! released in August 1994 with fourteen songs and became the highest-grossing Indian film up to then.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Hum Saath Saath Hain",
+    "Maine Pyar Kiya",
+    "Saajan"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e013",
+   "topic": "cinema",
+   "question": "Haar kar jeetne wale ko kya kehte hain? Shah Rukh Khan's answer in this 1993 thriller is also the film's title. Name it.",
+   "answer": "Baazigar",
+   "accept": [
+    "baazigar",
+    "bazigar",
+    "baazigaar",
+    "bazigaar"
+   ],
+   "explanation": "In Abbas-Mustan's Baazigar, released in November 1993, Shah Rukh Khan says haar kar jeetne wale ko Baazigar kehte hain.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Sikandar",
+    "Khiladi",
+    "Badshah"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e014",
+   "topic": "cinema",
+   "question": "Tu Cheez Badi Hai Mast Mast in Mohra made her the Mast Mast girl, and in the same film she danced to Tip Tip Barsa Paani. Name her.",
+   "answer": "Raveena Tandon",
+   "accept": [
+    "raveena tandon",
+    "raveena",
+    "tandon"
+   ],
+   "explanation": "Both songs are from Mohra, released in 1994, and Tu Cheez Badi Hai Mast Mast earned Raveena Tandon the nickname the Mast Mast girl.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Karisma Kapoor",
+    "Shilpa Shetty",
+    "Mamta Kulkarni"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e015",
+   "topic": "cinema",
+   "question": "JP Dutta's 1997 war film, with Sunny Deol as Major Kuldip Singh Chandpuri, retells the Battle of Longewala. Name the film.",
+   "answer": "Border",
+   "accept": [
+    "border"
+   ],
+   "explanation": "Border, released in June 1997, dramatises the Battle of Longewala of the 1971 war.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Haqeeqat",
+    "Hindustan Ki Kasam",
+    "Lakshya"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e016",
+   "topic": "cinema",
+   "question": "Salman Khan's hero in Maine Pyar Kiya, Biwi Number One and Hum Saath Saath Hain has the same first name. What is it?",
+   "answer": "Prem",
+   "accept": [
+    "prem"
+   ],
+   "explanation": "Salman Khan first played a Prem in Maine Pyar Kiya in 1989, and by most counts he has played a Prem in about fifteen films.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Raj",
+    "Rahul",
+    "Vicky"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e017",
+   "topic": "cinema",
+   "question": "Karan Johar's 2001 family drama put Amitabh, Shah Rukh, Kajol, Hrithik and Kareena under one Raichand roof. Name the film.",
+   "answer": "Kabhi Khushi Kabhie Gham",
+   "accept": [
+    "kabhi khushi kabhie gham",
+    "kabhi khushi kabhi gham",
+    "k3g"
+   ],
+   "explanation": "Kabhi Khushi Kabhie Gham, released in December 2001, carried the tagline It's all about loving your parents.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Kabhi Alvida Naa Kehna",
+    "Mohabbatein",
+    "Baghban"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e018",
+   "topic": "cinema",
+   "question": "In this 2006 sequel to Koi Mil Gaya, Hrithik Roshan puts on a black mask to become a superhero. Name the film, which is also the hero's name.",
+   "answer": "Krrish",
+   "accept": [
+    "krrish",
+    "krish",
+    "krishh"
+   ],
+   "explanation": "In Krrish, released in June 2006, Hrithik Roshan plays Krishna Mehra, who fights crime in a black mask as Krrish.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Ra One",
+    "Drona",
+    "A Flying Jatt"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e019",
+   "topic": "cinema",
+   "question": "Aamir Khan plays a man whose memory wipes clean every fifteen minutes, so he relies on photos, notes and tattoos on his own body. Name this 2008 film.",
+   "answer": "Ghajini",
+   "accept": [
+    "ghajini",
+    "gajini"
+   ],
+   "explanation": "In Ghajini, released on Christmas Day 2008, Aamir Khan plays Sanjay Singhania, who has anterograde amnesia.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Talaash",
+    "Fanaa",
+    "Lagaan"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e020",
+   "topic": "cinema",
+   "question": "In this 2004 film, Abhishek Bachchan's cop and Uday Chopra's bike-crazy sidekick chase John Abraham's gang of superbike robbers across Mumbai. Name the film.",
+   "answer": "Dhoom",
+   "accept": [
+    "dhoom"
+   ],
+   "explanation": "Dhoom, directed by Sanjay Gadhvi in 2004, launched a franchise with Abhishek Bachchan as the police officer Jai Dixit.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Race",
+    "Kaante",
+    "Musafir"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e021",
+   "topic": "cinema",
+   "question": "Picture abhi baaki hai mere dost, says Shah Rukh Khan in Farah Khan's 2007 reincarnation drama, which launched Deepika Padukone. Name the film.",
+   "answer": "Om Shanti Om",
+   "accept": [
+    "om shanti om",
+    "oso"
+   ],
+   "explanation": "Om Shanti Om, released in 2007, was Deepika Padukone's Hindi film debut opposite Shah Rukh Khan.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Main Hoon Na",
+    "Happy New Year",
+    "Billu"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e022",
+   "topic": "cinema",
+   "question": "Farhan Akhtar ran his heart out as the Flying Sikh in Rakeysh Omprakash Mehra's 2013 biopic. Name the film.",
+   "answer": "Bhaag Milkha Bhaag",
+   "accept": [
+    "bhaag milkha bhaag",
+    "bhag milkha bhag"
+   ],
+   "explanation": "Bhaag Milkha Bhaag, released in July 2013, starred Farhan Akhtar as the sprinter Milkha Singh.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Paan Singh Tomar",
+    "Soorma",
+    "Gold"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e023",
+   "topic": "cinema",
+   "question": "Dumped days before her wedding, Kangana Ranaut's shy Delhi girl goes on her honeymoon alone to Paris and Amsterdam in this 2014 hit. Name the film.",
+   "answer": "Queen",
+   "accept": [
+    "queen"
+   ],
+   "explanation": "In Queen, released in March 2014, Kangana Ranaut plays Rani Mehra, who takes her pre-booked honeymoon on her own.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Tanu Weds Manu",
+    "Fashion",
+    "Simran"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e024",
+   "topic": "cinema",
+   "question": "As the honest cop Bajirao Singham, which actor roared Aata majhi satakli in Rohit Shetty's 2011 hit?",
+   "answer": "Ajay Devgn",
+   "accept": [
+    "ajay devgn",
+    "ajay devgan",
+    "ajay",
+    "devgn",
+    "devgan"
+   ],
+   "explanation": "Ajay Devgn's Aata majhi satakli from Singham, released in 2011, became one of the best-known catchphrases of the decade.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Akshay Kumar",
+    "Suniel Shetty",
+    "Sanjay Dutt"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e025",
+   "topic": "cinema",
+   "question": "In this 1997 Hindi comedy, a remake of his Tamil hit Avvai Shanmughi, Kamal Haasan disguises himself as an elderly Marathi nanny to stay close to his daughter. Name the film.",
+   "answer": "Chachi 420",
+   "accept": [
+    "chachi 420",
+    "chachi four twenty",
+    "chachi char sau bees",
+    "chachi"
+   ],
+   "explanation": "Chachi 420, directed by Kamal Haasan in 1997, remade Avvai Shanmughi, which was itself inspired by Mrs. Doubtfire.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Aunty Number 1",
+    "Appu Raja",
+    "Sadma"
+   ],
+   "themes": [
+    "south_india"
+   ]
+  },
+  {
+   "id": "q1207e026",
+   "topic": "cinema",
+   "question": "His picture smiles from autorickshaws across Karnataka, a tribute to his film Auto Raja, and he directed the television series Malgudi Days. Name this Kannada star.",
+   "answer": "Shankar Nag",
+   "accept": [
+    "shankar nag",
+    "shankar",
+    "nag"
+   ],
+   "explanation": "Shankar Nag directed Malgudi Days for national television in 1987, and auto drivers honour him for playing the autorickshaw-driver hero of Auto Raja in 1980.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Vishnuvardhan",
+    "Ambareesh",
+    "Ramesh Aravind"
+   ],
+   "themes": [
+    "south_india",
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e027",
+   "topic": "cinema",
+   "question": "For years, crowds have gathered every 2 November outside this Bandra bungalow, hoping Shah Rukh Khan will wave from the balcony. What is the house called?",
+   "answer": "Mannat",
+   "accept": [
+    "mannat",
+    "mannath"
+   ],
+   "explanation": "Shah Rukh Khan's birthday is 2 November, and fans traditionally throng his home Mannat in Bandra, Mumbai.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Jalsa",
+    "Galaxy",
+    "Prateeksha"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e028",
+   "topic": "cinema",
+   "question": "He rescued Nargis from a fire on the set of Mother India and married her, and their son Sanjay also became a star. Name him.",
+   "answer": "Sunil Dutt",
+   "accept": [
+    "sunil dutt",
+    "sunil",
+    "dutt",
+    "balraj dutt"
+   ],
+   "explanation": "Sunil Dutt married Nargis on 11 March 1958, and in his last film, Munna Bhai MBBS, he played father to their son Sanjay Dutt.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Rajendra Kumar",
+    "Raaj Kumar",
+    "Dev Anand"
+   ],
+   "themes": [
+    "personalities"
+   ]
+  },
+  {
+   "id": "q1207e029",
+   "topic": "business",
+   "question": "Dabangg's item song Munni Badnaam Hui name-checks this pain balm, and its maker sent the film's producers a legal notice over it. Name the balm.",
+   "answer": "Zandu Balm",
+   "accept": [
+    "zandu balm",
+    "zandu",
+    "zandubalm"
+   ],
+   "explanation": "The 2010 Dabangg song name-checks Emami's Zandu Balm; Emami objected that its brand name had been used without consent, and the dispute was soon settled.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Tiger Balm",
+    "Amrutanjan Balm",
+    "Iodex Balm"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e030",
+   "topic": "business",
+   "question": "After the 1983 World Cup win, Kapil Dev lathered up his thick beard on television and declared that this shaving cream da jawab nahin. Name the brand.",
+   "answer": "Palmolive",
+   "accept": [
+    "palmolive",
+    "palmolive shaving cream"
+   ],
+   "explanation": "Kapil Dev's Palmolive shaving cream ad made the line Palmolive da jawab nahin almost as famous as his cricket.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Old Spice",
+    "Gillette",
+    "Godrej"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e031",
+   "topic": "business",
+   "question": "In the ads for this Wipro soap, a young woman is mistaken for a college girl until a child runs up calling her Mummy. Name the soap.",
+   "answer": "Santoor",
+   "accept": [
+    "santoor",
+    "santoor soap"
+   ],
+   "explanation": "Wipro launched Santoor in 1985, and its Santoor mummy ads have played on the same surprise for decades.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Cinthol",
+    "Medimix",
+    "Hamam"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e032",
+   "topic": "business",
+   "question": "Long before they became film stars, a young Shahid Kapoor and Ayesha Takia appeared in an ad for this health drink, proudly calling themselves its boy and its girl. Name the drink.",
+   "answer": "Complan",
+   "accept": [
+    "complan"
+   ],
+   "explanation": "The Complan ad with Shahid Kapoor and Ayesha Takia popularised the line I'm a Complan boy, I'm a Complan girl.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Bournvita",
+    "Horlicks",
+    "Boost"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e033",
+   "topic": "business",
+   "question": "A reporter with a microphone pops up and asks startled people whether their toothpaste has salt in it. Which toothpaste brand runs these ads?",
+   "answer": "Colgate",
+   "accept": [
+    "colgate",
+    "colgate active salt"
+   ],
+   "explanation": "Colgate Active Salt's line Kya aapke toothpaste mein namak hai became one of India's most recalled taglines, with stars such as Lara Dutta playing the reporter.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Pepsodent",
+    "Close-Up",
+    "Babool"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e034",
+   "topic": "business",
+   "question": "Wah Ustad, wah, says a voice as Zakir Hussain plays the tabla, and the maestro replies that you should praise this tea instead. Which tea brand?",
+   "answer": "Taj Mahal Tea",
+   "accept": [
+    "taj mahal tea",
+    "taj mahal",
+    "brooke bond taj mahal",
+    "taj"
+   ],
+   "explanation": "In Brooke Bond's Taj Mahal tea ad, Zakir Hussain answers the praise with Arre huzoor, Wah Taj boliye.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Red Label Tea",
+    "Tata Tea",
+    "Society Tea"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e035",
+   "topic": "business",
+   "question": "Why is it so chocolatey? Eat one and find out for yourself, the ads for this toffee have teased for decades. Name the toffee.",
+   "answer": "Melody",
+   "accept": [
+    "melody",
+    "parle melody"
+   ],
+   "explanation": "Parle launched Melody in 1983, and its ads ask Melody itni chocolatey kyun hai, answering Melody khao, khud jaan jao.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Eclairs",
+    "Mango Bite",
+    "Poppins"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e036",
+   "topic": "business",
+   "question": "Crooked, crunchy and full of masala, this snack's 2008 slogan was Tedha hai par mera hai, it may be twisted but it is mine. Name the snack.",
+   "answer": "Kurkure",
+   "accept": [
+    "kurkure"
+   ],
+   "explanation": "Frito-Lay India launched Kurkure's tagline Tedha hai par mera hai in 2008, making a virtue of the snack's twisted shape.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Bingo",
+    "Uncle Chipps",
+    "Cheetos"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e037",
+   "topic": "business",
+   "question": "Abhishek Bachchan starred in a run of ads for this mobile network, once playing a village sarpanch, and the campaign's famous line ended with the word Sirji. Name the network.",
+   "answer": "Idea",
+   "accept": [
+    "idea",
+    "idea cellular"
+   ],
+   "explanation": "Idea Cellular's What an Idea, Sirji campaign with Abhishek Bachchan ran in the late 2000s.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Airtel",
+    "Aircel",
+    "Tata Docomo"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e038",
+   "topic": "business",
+   "question": "Sachin Tendulkar and Shah Rukh Khan starred in ads for this cola, whose 1998 Hinglish slogan was Yeh Dil Maange More. Name the drink.",
+   "answer": "Pepsi",
+   "accept": [
+    "pepsi",
+    "pepsi cola"
+   ],
+   "explanation": "Anuja Chauhan coined Yeh Dil Maange More for Pepsi at the agency JWT in 1998.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Thums Up",
+    "Coca-Cola",
+    "Campa Cola"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e039",
+   "topic": "business",
+   "question": "For decades a chubby little girl smiled out from the wrapper of this glucose biscuit, dunked in cups of tea all over India. Name the biscuit.",
+   "answer": "Parle-G",
+   "accept": [
+    "parle-g",
+    "parle g",
+    "parle glucose",
+    "parle gluco",
+    "parle"
+   ],
+   "explanation": "Parle says the Parle-G girl is an illustration drawn in the 1960s by Maganlal Daiya of Everest Creative, not a photograph of a real child.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Tiger",
+    "Marie Gold",
+    "Krackjack"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e040",
+   "topic": "business",
+   "question": "For more than eighty years Indian heroines have endorsed this beauty soap, and in 2005 Shah Rukh Khan joined them, lounging in a bathtub full of rose petals. Name the soap.",
+   "answer": "Lux",
+   "accept": [
+    "lux",
+    "lux soap"
+   ],
+   "explanation": "Leela Chitnis became the first Indian film star to endorse Lux in the early 1940s, and Shah Rukh Khan's 2005 bathtub ad was part of the brand's 75th anniversary campaign.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Pears",
+    "Rexona",
+    "Margo"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e041",
+   "topic": "business",
+   "question": "Hungry kya? asked the ads in the 2000s for this pizza chain, which promised to bring your order to the door. Name it.",
+   "answer": "Domino's",
+   "accept": [
+    "domino's",
+    "dominos",
+    "domino's pizza",
+    "dominoes",
+    "domino"
+   ],
+   "explanation": "Domino's India used the tagline Hungry Kya from around 2000 until 2008, when it switched to Khushiyon ki Home Delivery.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Pizza Hut",
+    "Papa John's",
+    "Sbarro"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e042",
+   "topic": "business",
+   "question": "Sold in a green tube with an elephant on it, this antiseptic cream from Kolkata has been rubbed on cracked lips and small cuts since 1929. Name it.",
+   "answer": "Boroline",
+   "accept": [
+    "boroline"
+   ],
+   "explanation": "Gour Mohan Dutta's G. D. Pharmaceuticals launched Boroline in Kolkata in 1929, and at Independence in 1947 it gave away over a lakh free tubes.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Savlon",
+    "Burnol",
+    "Vaseline"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e043",
+   "topic": "business",
+   "question": "Red with black stripes, this pencil from Hindustan Pencils has sat in Indian school bags for generations. Name the brand.",
+   "answer": "Nataraj",
+   "accept": [
+    "nataraj",
+    "natraj",
+    "nataraj pencil",
+    "natraj pencil"
+   ],
+   "explanation": "Hindustan Pencils, founded in Bombay in 1958, makes the Nataraj and Apsara brands; the Nataraj 621 HB is red with black stripes.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Faber-Castell",
+    "Camlin",
+    "Doms"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e044",
+   "topic": "business",
+   "question": "Indians rarely ask for a photocopy of their documents. Instead they use the name of an American company that made copying machines. What word do they use?",
+   "answer": "Xerox",
+   "accept": [
+    "xerox",
+    "xerox copy"
+   ],
+   "explanation": "Xerox became so common a word for photocopying in India that the company has had to defend its trademark against being treated as a generic word.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Canon",
+    "Ricoh",
+    "Kodak"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e045",
+   "topic": "business",
+   "question": "In 1998 Shah Rukh Khan became the face of Hyundai's first car in India, a boxy tall-boy hatchback. Name the car.",
+   "answer": "Santro",
+   "accept": [
+    "santro",
+    "hyundai santro"
+   ],
+   "explanation": "Hyundai launched the Santro in September 1998, with Shah Rukh Khan as its first brand ambassador in India.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Zen",
+    "Indica",
+    "Matiz"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e046",
+   "topic": "business",
+   "question": "This American burger chain opened in Delhi in 1996 with no beef at all on its menu, and Indians soon fell for its potato and pea burger, the Aloo Tikki. Name the chain.",
+   "answer": "McDonald's",
+   "accept": [
+    "mcdonald's",
+    "mcdonalds",
+    "mcdonald",
+    "mcd",
+    "mcdonald's india"
+   ],
+   "explanation": "McDonald's opened its first Indian outlet at Basant Lok in south Delhi in October 1996, serving no beef or pork, and the McAloo Tikki became its Indian signature.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Burger King",
+    "KFC",
+    "Wendy's"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e047",
+   "topic": "business",
+   "question": "Dhirubhai Ambani named his famous suiting and sari brand after his nephew, and its ads simply said Only, followed by that name. Name the brand.",
+   "answer": "Vimal",
+   "accept": [
+    "vimal",
+    "only vimal"
+   ],
+   "explanation": "Reliance's textile brand was named after Vimal Ambani, son of Dhirubhai's elder brother Ramniklal, and sold under the slogan Only Vimal.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Garden",
+    "Mafatlal",
+    "Digjam"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e048",
+   "topic": "business",
+   "question": "Suriya's Soorarai Pottru and Akshay Kumar's Sarfira were inspired by Captain Gopinath, who founded this low-cost airline and sold some seats for one rupee. Name the airline.",
+   "answer": "Air Deccan",
+   "accept": [
+    "air deccan",
+    "deccan",
+    "simplifly deccan",
+    "deccan aviation"
+   ],
+   "explanation": "Captain G. R. Gopinath's Air Deccan offered one-rupee fares to its earliest bookers in 2005, and his memoir Simply Fly inspired both films.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "SpiceJet",
+    "GoAir",
+    "Paramount Airways"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e049",
+   "topic": "business",
+   "question": "The 25 paise coin stopped being legal tender in 2011, but its old one-word Hindi nickname lives on as a taunt for anything cheap. What was the coin called?",
+   "answer": "Chavanni",
+   "accept": [
+    "chavanni",
+    "chawanni",
+    "chavani",
+    "chawani",
+    "chavanni coin"
+   ],
+   "explanation": "The 25 paise coin was the chavanni, and coins of 25 paise and below ceased to be legal tender on 30 June 2011.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Athanni",
+    "Ekanni",
+    "Duanni"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e050",
+   "topic": "business",
+   "question": "Before India went decimal in 1957, a rupee was not a hundred paise but sixteen of these. Name the old unit.",
+   "answer": "Anna",
+   "accept": [
+    "anna",
+    "annas",
+    "aana",
+    "aanas",
+    "ana"
+   ],
+   "explanation": "The rupee was divided into 16 annas until the decimal system took effect on 1 April 1957, which is why solah aane, sixteen annas, still means completely.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Pice",
+    "Pie",
+    "Damri"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e051",
+   "topic": "business",
+   "question": "Indian children drop their spare coins into this clay pot with a slit on top, and the only way to get the savings out is to smash it. What is it called?",
+   "answer": "Gullak",
+   "accept": [
+    "gullak",
+    "gulak",
+    "golak",
+    "piggy bank"
+   ],
+   "explanation": "The traditional clay gullak has no opening except the slot, so breaking it open is part of the joy of saving.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Matka",
+    "Kulhad",
+    "Surahi"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e052",
+   "topic": "business",
+   "question": "Two days before Diwali, jewellers and utensil shops are packed, because buying gold, silver or a new vessel that day is thought to bring wealth. Name the day.",
+   "answer": "Dhanteras",
+   "accept": [
+    "dhanteras",
+    "dhan teras",
+    "dhantrayodashi",
+    "dhanatrayodashi"
+   ],
+   "explanation": "Dhanteras falls on the thirteenth lunar day of the dark fortnight before Diwali and opens the five days of the festival.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Akshaya Tritiya",
+    "Bhai Dooj",
+    "Narak Chaturdashi"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e053",
+   "topic": "business",
+   "question": "Buy a car, a fridge or a flat on a loan, and you repay it in fixed monthly amounts known by three letters. What are they?",
+   "answer": "EMI",
+   "accept": [
+    "emi",
+    "emis",
+    "equated monthly instalment",
+    "equated monthly installment",
+    "equated monthly instalments"
+   ],
+   "explanation": "EMI stands for equated monthly instalment, a fixed payment that covers both interest and principal.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "SIP",
+    "EPF",
+    "NAV"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e054",
+   "topic": "business",
+   "question": "At Diwali, traders write two words on the first page of their new account books, wishing for auspiciousness and profit. Which two words?",
+   "answer": "Shubh Labh",
+   "accept": [
+    "shubh labh",
+    "shubh-labh",
+    "shubh laabh",
+    "subh labh",
+    "shub labh"
+   ],
+   "explanation": "Shubh means auspicious and Labh means profit or gain; the pair is written in the new ledger at the Diwali puja of account books, known in Gujarat as Chopda Pujan.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Hari Om",
+    "Satyam Shivam",
+    "Sukh Shanti"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e055",
+   "topic": "business",
+   "question": "By law, every packet sold in an Indian shop must print the highest price it can be sold for, inclusive of all taxes. What three letters mark that price?",
+   "answer": "MRP",
+   "accept": [
+    "mrp",
+    "maximum retail price"
+   ],
+   "explanation": "Since a 1990 amendment, the maximum retail price on packaged goods must include all taxes, and no shop may charge more than it.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "GST",
+    "ISI",
+    "BIS"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e056",
+   "topic": "business",
+   "question": "The corner grocery shop, where the owner knows your family and notes what you owe in a little book until the end of the month, is called this. What?",
+   "answer": "Kirana",
+   "accept": [
+    "kirana",
+    "kirana store",
+    "kirana shop",
+    "kiryana",
+    "kirana dukaan"
+   ],
+   "explanation": "India's millions of kirana stores often run monthly credit for regular customers, written down in a khata.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Mandi",
+    "Haat",
+    "Dhaba"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e057",
+   "topic": "business",
+   "question": "He comes round the colony to buy your old newspapers by the kilo, weighing them on his scale before he pays. What is he called?",
+   "answer": "Raddiwala",
+   "accept": [
+    "raddiwala",
+    "raddiwallah",
+    "raddi wala",
+    "raddi",
+    "kabadiwala",
+    "kabadiwallah",
+    "kabadi wala",
+    "kabadi",
+    "kabari"
+   ],
+   "explanation": "Raddi means waste paper; the raddiwala, or kabadiwala, buys it by weight and sells it on for recycling.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Dhobi",
+    "Doodhwala",
+    "Istriwala"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e058",
+   "topic": "business",
+   "question": "When the news says this Mumbai street had a good day, it means share prices rose, because the Bombay Stock Exchange stands there. Name the street.",
+   "answer": "Dalal Street",
+   "accept": [
+    "dalal street",
+    "dalal"
+   ],
+   "explanation": "The BSE's Phiroze Jeejeebhoy Towers stand on Dalal Street, a name used as shorthand for India's stock markets.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Marine Drive",
+    "Linking Road",
+    "Colaba Causeway"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e059",
+   "topic": "cricket",
+   "question": "Kapil Dev lifted the 1983 World Cup on the balcony of this London ground, known everywhere as the Home of Cricket. Name it.",
+   "answer": "Lord's",
+   "accept": [
+    "lord's",
+    "lords",
+    "lord's cricket ground",
+    "lords cricket ground"
+   ],
+   "explanation": "India beat West Indies by 43 runs in the 1983 final at Lord's, and Kapil Dev held up the trophy on the pavilion balcony.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "The Oval",
+    "Edgbaston",
+    "Old Trafford"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e060",
+   "topic": "cricket",
+   "question": "They are the two little pieces resting on top of the stumps, and in big matches today they flash with lights when knocked off. What are they called?",
+   "answer": "Bails",
+   "accept": [
+    "bails",
+    "bail",
+    "zing bails",
+    "led bails"
+   ],
+   "explanation": "A wicket is broken when a bail is knocked off, and LED Zing bails, first used in Australia's Big Bash in 2012, were approved by the ICC in 2013.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Seams",
+    "Guards",
+    "Grips"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e061",
+   "topic": "cricket",
+   "question": "In one-day and T20 cricket, after a no-ball the batter gets a delivery on which he cannot be bowled or caught, so he can swing with no fear. What is that delivery called?",
+   "answer": "Free hit",
+   "accept": [
+    "free hit",
+    "freehit",
+    "a free hit"
+   ],
+   "explanation": "Since 2015 every no-ball in one-day and T20 internationals brings a free hit, on which the batter can be run out but cannot be bowled, caught or stumped.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Dead ball",
+    "Wide ball",
+    "Powerplay"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e062",
+   "topic": "cricket",
+   "question": "The perfect last-over ball is full and fast and lands right at the batter's toes. What is this delivery called?",
+   "answer": "Yorker",
+   "accept": [
+    "yorker",
+    "yorkers",
+    "toe crusher",
+    "toe-crusher"
+   ],
+   "explanation": "A yorker pitches at the batter's feet, near the popping crease; Zaheer Khan and Jasprit Bumrah are among India's great exponents.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Bouncer",
+    "Beamer",
+    "Googly"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e063",
+   "topic": "cricket",
+   "question": "A tight bowler's pride: a complete over in which not a single run is scored off him. What is such an over called?",
+   "answer": "Maiden over",
+   "accept": [
+    "maiden over",
+    "maiden",
+    "a maiden"
+   ],
+   "explanation": "A maiden over is one in which no runs are charged to the bowler.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Super over",
+    "Death over",
+    "Powerplay over"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e064",
+   "topic": "cricket",
+   "question": "He is not in the playing eleven, but he runs out with drinks and towels and can field for an injured teammate. What is this extra player traditionally called?",
+   "answer": "Twelfth man",
+   "accept": [
+    "twelfth man",
+    "12th man",
+    "the twelfth man",
+    "substitute",
+    "substitute fielder"
+   ],
+   "explanation": "The twelfth man is the reserve who carries out drinks and can field as a substitute, though under the Laws a substitute fielder may not bowl.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Nightwatchman",
+    "Runner",
+    "Wicketkeeper"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e065",
+   "topic": "cricket",
+   "question": "The ball would have hit the stumps, but it struck the batter's pad instead, and up goes the umpire's finger. What is this dismissal called?",
+   "answer": "Leg before wicket",
+   "accept": [
+    "leg before wicket",
+    "lbw",
+    "leg before",
+    "l b w"
+   ],
+   "explanation": "A batter is out leg before wicket when the ball strikes the body instead of the bat and would otherwise have hit the stumps.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Hit wicket",
+    "Caught behind",
+    "Obstructing the field"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e066",
+   "topic": "general",
+   "question": "Devotees fast all day, then at midnight place the baby god born in a Mathura prison in a cradle and sing his praises. Which festival is this?",
+   "answer": "Janmashtami",
+   "accept": [
+    "janmashtami",
+    "janmashtmi",
+    "janamashtami",
+    "krishna janmashtami",
+    "gokulashtami",
+    "gokul ashtami",
+    "krishnashtami",
+    "krishna jayanti"
+   ],
+   "explanation": "Janmashtami celebrates the birth of Krishna, traditionally at midnight, and Dahi Handi follows the next day.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Ram Navami",
+    "Maha Shivratri",
+    "Ganesh Chaturthi"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e067",
+   "topic": "general",
+   "question": "After a month of fasting from dawn to dusk, families sight the new moon and celebrate with sheer khurma and sevaiyan. Which festival is this?",
+   "answer": "Eid ul-Fitr",
+   "accept": [
+    "eid ul-fitr",
+    "eid ul fitr",
+    "eid-ul-fitr",
+    "eid al-fitr",
+    "eid al fitr",
+    "eid",
+    "id",
+    "id ul fitr",
+    "ramzan eid",
+    "ramadan eid",
+    "meethi eid"
+   ],
+   "explanation": "Eid ul-Fitr marks the end of the Ramzan fast, and sheer khurma, a vermicelli pudding, is its signature dish.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Muharram",
+    "Shab-e-Barat",
+    "Milad-un-Nabi"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e068",
+   "topic": "general",
+   "question": "At Diwali, women draw bright patterns of coloured powder, rice flour and flower petals at the doorstep to welcome the goddess Lakshmi. What is this floor art called?",
+   "answer": "Rangoli",
+   "accept": [
+    "rangoli",
+    "kolam",
+    "muggu",
+    "alpana",
+    "alpona"
+   ],
+   "explanation": "Rangoli is drawn near the entrance, especially at Diwali, and is called kolam in Tamil homes and alpana in Bengal.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Kalamkari",
+    "Pattachitra",
+    "Mehendi"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e069",
+   "topic": "general",
+   "question": "A thin, crisp crepe of fermented rice and lentil batter is folded around a spiced potato filling and served with sambar and coconut chutney. Name the dish.",
+   "answer": "Masala dosa",
+   "accept": [
+    "masala dosa",
+    "masala dosai",
+    "masale dose",
+    "masaal dosa"
+   ],
+   "explanation": "Masala dosa is a crisp dosa stuffed with a spiced potato filling and served with sambar and chutney.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Onion uttapam",
+    "Kerala appam",
+    "Rava idli"
+   ],
+   "themes": [
+    "south_india"
+   ],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e070",
+   "topic": "general",
+   "question": "Punjab's favourite summer cooler is thick yoghurt churned with sugar or salt and served in a clay kulhad. Name the drink.",
+   "answer": "Lassi",
+   "accept": [
+    "lassi",
+    "meethi lassi",
+    "sweet lassi",
+    "namkeen lassi",
+    "punjabi lassi"
+   ],
+   "explanation": "Lassi, a yoghurt drink that comes sweet or salted, originated in Punjab and is traditionally served in a clay kulhad.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Thandai",
+    "Jaljeera",
+    "Aam panna"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e071",
+   "topic": "general",
+   "question": "A heart-shaped betel leaf folded with gulkand, fennel and coconut is the after-dinner treat celebrated in Amitabh Bachchan's famous song from Don. Name it.",
+   "answer": "Paan",
+   "accept": [
+    "paan",
+    "pan",
+    "meetha paan",
+    "meetha pan",
+    "banarasi paan",
+    "beeda",
+    "bida",
+    "beeda paan"
+   ],
+   "explanation": "Khaike Paan Banaraswala, sung by Kishore Kumar and picturised on Amitabh Bachchan in Don in 1978, is a song in praise of Banarasi paan.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Mukhwas",
+    "Supari",
+    "Chooran"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e072",
+   "topic": "general",
+   "question": "This diamond-shaped Diwali sweet is made from ground cashew nuts, sugar and ghee, and usually wears a thin coat of silver foil. Name it.",
+   "answer": "Kaju katli",
+   "accept": [
+    "kaju katli",
+    "kaju katri",
+    "kaju kathli",
+    "kaju barfi",
+    "katli"
+   ],
+   "explanation": "Kaju katli is cashew paste cut into rhombus-shaped pieces and topped with edible silver vark.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Soan papdi",
+    "Besan barfi",
+    "Milk cake"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e073",
+   "topic": "general",
+   "question": "For a generation of Indian homes, this national broadcaster brought the film songs of Chitrahaar and, on Sunday mornings, Ramanand Sagar's Ramayan. Name it.",
+   "answer": "Doordarshan",
+   "accept": [
+    "doordarshan",
+    "dd",
+    "dd national",
+    "dd1",
+    "dd one"
+   ],
+   "explanation": "Doordarshan aired Chitrahaar from 1982 and Ramayan on Sunday mornings from January 1987 to July 1988.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Akashvani",
+    "Zee TV",
+    "Star Plus"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e074",
+   "topic": "history",
+   "question": "In April 1853, India's very first passenger train chugged out of Bombay and ran about 34 kilometres to which town, now a big city next door to Mumbai?",
+   "answer": "Thane",
+   "accept": [
+    "thane",
+    "thana",
+    "tanna"
+   ],
+   "explanation": "The Great Indian Peninsula Railway's first passenger train ran about 34 km from Bori Bunder to Thane on 16 April 1853.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Kalyan",
+    "Kurla",
+    "Panvel"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e075",
+   "topic": "history",
+   "question": "Gandhi chose this word, meaning holding firmly to truth, for his method of non-violent resistance, first tried out in South Africa. What is it?",
+   "answer": "Satyagraha",
+   "accept": [
+    "satyagraha",
+    "satyagrah",
+    "satyagrah andolan"
+   ],
+   "explanation": "Satyagraha, from satya for truth and agraha for firm insistence, was adopted by Gandhi in South Africa in 1906.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Ahimsa",
+    "Swadeshi",
+    "Sarvodaya"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e076",
+   "topic": "history",
+   "question": "Goan surnames like D'Souza, Fernandes and Pereira, and the Basilica of Bom Jesus in Old Goa, are legacies of long colonial rule by which European country?",
+   "answer": "Portugal",
+   "accept": [
+    "portugal",
+    "portuguese",
+    "the portuguese"
+   ],
+   "explanation": "Portugal ruled Goa from 1510 until December 1961; Portuguese surnames spread with the conversions of that era, and Bom Jesus, consecrated in 1605, holds the body of St Francis Xavier.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "France",
+    "Netherlands",
+    "Denmark"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e077",
+   "topic": "history",
+   "question": "Visiting world leaders lay wreaths at this black marble platform in Delhi, which marks the spot where Mahatma Gandhi was cremated. Name it.",
+   "answer": "Raj Ghat",
+   "accept": [
+    "raj ghat",
+    "rajghat",
+    "raj ghat memorial"
+   ],
+   "explanation": "Raj Ghat's black marble platform marks the place where Gandhi was cremated on 31 January 1948, and visiting leaders lay wreaths there.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Shanti Van",
+    "Vijay Ghat",
+    "Shakti Sthal"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e078",
+   "topic": "history",
+   "question": "Shah Jahan built this great mosque of red sandstone and white marble in Old Delhi, right across from the Red Fort. Name it.",
+   "answer": "Jama Masjid",
+   "accept": [
+    "jama masjid",
+    "jama masjid delhi",
+    "jami masjid",
+    "jama masjid of delhi"
+   ],
+   "explanation": "Shah Jahan's Jama Masjid, completed in 1656, stands in Old Delhi across from the Red Fort and is one of India's largest mosques.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Moti Masjid",
+    "Mecca Masjid",
+    "Taj-ul-Masajid"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e079",
+   "topic": "geography",
+   "question": "Mumbai's Marine Drive and the beaches of Goa both look out over which sea?",
+   "answer": "Arabian Sea",
+   "accept": [
+    "arabian sea",
+    "the arabian sea"
+   ],
+   "explanation": "India's west coast, from Gujarat through Mumbai and Goa, faces the Arabian Sea.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Bay of Bengal",
+    "Andaman Sea",
+    "Red Sea"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e080",
+   "topic": "geography",
+   "question": "Gautama Buddha was born at Lumbini. In which neighbouring country is Lumbini today?",
+   "answer": "Nepal",
+   "accept": [
+    "nepal"
+   ],
+   "explanation": "Lumbini, the Buddha's birthplace, is in the Rupandehi district of Nepal's Lumbini Province.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Bhutan",
+    "Bangladesh",
+    "Sri Lanka"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e081",
+   "topic": "geography",
+   "question": "Shimla is its summer capital, Dharamshala its winter capital, and Manali and the apple orchards draw the tourists. Which state is it?",
+   "answer": "Himachal Pradesh",
+   "accept": [
+    "himachal pradesh",
+    "himachal",
+    "hp"
+   ],
+   "explanation": "Himachal Pradesh has Shimla as its summer capital and Dharamshala as its winter capital, and is one of India's biggest apple growers.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Uttarakhand",
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e082",
+   "topic": "geography",
+   "question": "In 2017 UNESCO named the old walled quarter of Gujarat's most populous city India's first World Heritage City. Name the city.",
+   "answer": "Ahmedabad",
+   "accept": [
+    "ahmedabad",
+    "amdavad",
+    "ahmadabad"
+   ],
+   "explanation": "Ahmedabad, Gujarat's most populous city, was declared India's first World Heritage City by UNESCO in July 2017.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Surat",
+    "Vadodara",
+    "Rajkot"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e083",
+   "topic": "geography",
+   "question": "Chennai's Marina Beach, Madurai's Meenakshi Temple and the sunrise at Kanyakumari are all found in which state?",
+   "answer": "Tamil Nadu",
+   "accept": [
+    "tamil nadu",
+    "tamilnadu",
+    "tn"
+   ],
+   "explanation": "Chennai, Madurai and Kanyakumari, the southern tip of mainland India, are all in Tamil Nadu.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Kerala",
+    "Karnataka",
+    "Andhra Pradesh"
+   ],
+   "themes": [
+    "south_india"
+   ]
+  },
+  {
+   "id": "q1207e084",
+   "topic": "mythology",
+   "question": "On the eve of the festival of colours, bonfires recall the demoness who sat in the fire with young Prahlad on her lap, and burned while he survived. Name her.",
+   "answer": "Holika",
+   "accept": [
+    "holika",
+    "holika devi"
+   ],
+   "explanation": "Holika, sister of the demon king Hiranyakashipu, burned while Prahlad survived, and the bonfire of Holika Dahan marks it.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Putana",
+    "Tataka",
+    "Surpanakha"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e085",
+   "topic": "mythology",
+   "question": "In countless Hindi film courtroom scenes, a witness puts a hand on this holy book and swears to tell the truth. Which book?",
+   "answer": "Bhagavad Gita",
+   "accept": [
+    "bhagavad gita",
+    "bhagwad gita",
+    "bhagavad geeta",
+    "bhagwat geeta",
+    "shrimad bhagavad gita",
+    "gita",
+    "geeta"
+   ],
+   "explanation": "Swearing on the Bhagavad Gita, the 700-verse Song of God, is a Hindi film staple, though Indian courts today take oaths under the Oaths Act of 1969.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Ramcharitmanas",
+    "Vishnu Sahasranama",
+    "Hanuman Chalisa"
+   ],
+   "themes": []
+  },
+  {
+   "id": "q1207e086",
+   "topic": "mythology",
+   "question": "Duryodhana and his ninety-nine brothers, the sons of the blind king Dhritarashtra and Gandhari, are known by what collective name?",
+   "answer": "Kauravas",
+   "accept": [
+    "kauravas",
+    "kaurava",
+    "kauravs",
+    "kaurav",
+    "the kauravas"
+   ],
+   "explanation": "The hundred sons of Dhritarashtra and Gandhari are the Kauravas, descendants of Kuru, who fought the Pandavas at Kurukshetra.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Pandavas",
+    "Yadavas",
+    "Raghuvanshis"
+   ],
+   "themes": [],
+   "bid_eligible": true
+  },
+  {
+   "id": "q1207e087",
+   "topic": "mythology",
+   "question": "Lord Shiva is usually shown holding a little damru drum and which three-pronged weapon?",
+   "answer": "Trishul",
+   "accept": [
+    "trishul",
+    "trishula",
+    "trishool",
+    "trident"
+   ],
+   "explanation": "The trishul, a trident, is the symbol most associated with Shiva, often shown with his damru.",
+   "difficulty": 1,
+   "created": "2026-12-07",
+   "distractors": [
+    "Vajra",
+    "Gada",
+    "Chakra"
+   ],
+   "themes": []
   }
  ]
 }
