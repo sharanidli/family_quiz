@@ -1170,11 +1170,11 @@ async function startRound() {
   const pounceNote = (r.pounce ? ' Pounce & Bounce is on — anyone can pounce, but a wrong pounce costs double.' : '') + jodiNote;
   let intro, spokenIntro;
   if (r.type === 'long') {
-    intro = `Long Question round. ${r.count} question${r.count > 1 ? 's' : ''} per player. Get it right and the next question moves to the next person.` + pounceNote;
+    intro = `Long Question round. ${r.count} question${r.count > 1 ? 's' : ''} per player. Get it right and the next question moves to the next person. Pick up a passed question and you still get your own turn.` + pounceNote;
     spokenIntro = 'Long Question round.' + (r.pounce ? ' Pounce and bounce is on.' : '') + (jodiOn ? ' A jodi round.' : '');
   } else if (r.type === 'theme') {
     const t = [...THEME_OPTIONS, ...IRANIAN_THEME_OPTIONS, ...STL_THEME_OPTIONS, ...YOUNG_THEME_OPTIONS].find(t => t.id === r.theme);
-    intro = `Theme round: ${t ? t.label : r.theme}. ${r.count} questions, control follows the correct answer.` + pounceNote;
+    intro = `Theme round: ${t ? t.label : r.theme}. ${r.count} questions, control follows the correct answer. Pick up a passed question and you still get your own turn.` + pounceNote;
     spokenIntro = `Theme round. ${t ? t.label : r.theme}.` + (r.pounce ? ' Pounce and bounce is on.' : '') + (jodiOn ? ' A jodi round.' : '');
   } else if (r.type === 'connect') {
     intro = `Connect round. ${r.count} connection${r.count > 1 ? 's' : ''}. You get clue 1 — guess for 15, or pass to see clue 2 (10), then clue 3 (5). A wrong guess passes it on to the next person.`;
@@ -1710,14 +1710,12 @@ function markRight() {
     logEntry(state.players[i], 'right', pts);
   }
   if (r.type === 'hotseat') state.hotseatTally += pts;
-  // Infinite bounce: control now follows this player — next question starts to their left.
-  // A bounced MCQ is a bonus: catching it with the options showing doesn't take your
-  // turn, so the order carries on from the original asker (next question goes to the
-  // seat after them), as if their question had been an ordinary turn.
+  // Infinite bounce: a right answer to your own question moves control to you, so the next
+  // question starts to your left. Catching a question passed on to you (with or without the
+  // options showing) is a bonus and doesn't use up your turn: the order carries on from the
+  // player it was first asked to, so the next question goes to the seat after them.
   if (!isWagerRound(r)) {
-    state.anchorIdx = (state.options && state.phase === 'pass-attempt')
-      ? state.originalPlayerIdx
-      : state.currentPlayerIdx;
+    state.anchorIdx = state.phase === 'pass-attempt' ? state.originalPlayerIdx : state.currentPlayerIdx;
   }
   reveal('right');
 }
