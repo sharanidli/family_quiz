@@ -19581,7 +19581,7 @@ window.QUESTIONS_DATA = {
     {
       "id": "f089",
       "topic": "cinema",
-      "question": "Mumbai-born actress (1989-); daughter of Sridevi; debut 'Dhadak' (2018); 'The Archies' (2023).",
+      "question": "Mumbai-born actress (1997-); daughter of Sridevi; debut 'Dhadak' (2018); 'Gunjan Saxena' (2020).",
       "answer": "Janhvi Kapoor",
       "accept": [
         "janhvi kapoor",
@@ -71336,6 +71336,3225 @@ window.QUESTIONS_DATA = {
         "Chakra"
       ],
       "themes": []
+    },
+    {
+      "id": "q1208a001",
+      "topic": "business",
+      "question": "In a GST overhaul from 22 September 2025, most goods and services were moved into just two main rates, 5 and 18 per cent. A special higher rate was set for luxury and sin goods such as fizzy drinks, bigger cars and motorbikes above 350 cc. What is that special rate?",
+      "answer": "40 per cent",
+      "accept": [
+        "40 per cent",
+        "40",
+        "forty",
+        "forty per cent",
+        "40 percent",
+        "40%"
+      ],
+      "explanation": "Under the GST overhaul that took effect on 22 September 2025, most items moved to 5 or 18 per cent, with a special 40 per cent rate for luxury and sin goods such as aerated drinks, larger cars and motorcycles above 350 cc.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "30 per cent",
+        "35 per cent",
+        "50 per cent"
+      ]
+    },
+    {
+      "id": "q1208a002",
+      "topic": "business",
+      "question": "In April 2025, just ahead of Akshaya Tritiya, the price of ten grams of 24-carat gold in India crossed a big round-number mark for the first time, to gasps in jewellery shops across the country. What was that mark?",
+      "answer": "1 lakh rupees",
+      "accept": [
+        "1 lakh rupees",
+        "1 lakh",
+        "one lakh",
+        "one lakh rupees",
+        "a lakh",
+        "a lakh rupees",
+        "100000",
+        "1,00,000",
+        "rs 1 lakh"
+      ],
+      "explanation": "On 22 April 2025, 24-carat gold touched 1 lakh rupees per 10 grams in India for the first time, driven by record global prices.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "50,000 rupees",
+        "75,000 rupees",
+        "2 lakh rupees"
+      ]
+    },
+    {
+      "id": "q1208a003",
+      "topic": "general",
+      "question": "From Independence Day 2025, private car owners could buy an annual pass for 3,000 rupees, good for a year or 200 crossings of national highway toll plazas. The pass is loaded onto which electronic toll-payment sticker on the windscreen, compulsory at toll plazas since February 2021?",
+      "answer": "FASTag",
+      "accept": [
+        "fastag",
+        "fast tag",
+        "fas tag"
+      ],
+      "explanation": "The FASTag Annual Pass, launched on 15 August 2025, costs 3,000 rupees for one year or 200 toll crossings on national highways; FASTag itself became mandatory in February 2021.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "National Common Mobility Card",
+        "RuPay",
+        "UPI Lite"
+      ]
+    },
+    {
+      "id": "q1208a004",
+      "topic": "general",
+      "question": "The long-awaited second airport for India's financial capital began passenger flights on Christmas Day 2025. Its terminal, designed by the firm of the late architect Zaha Hadid, is shaped to evoke a lotus in bloom. In which planned city, across the harbour from the old city, does it stand?",
+      "answer": "Navi Mumbai",
+      "accept": [
+        "navi mumbai",
+        "new bombay",
+        "new mumbai",
+        "ulwe",
+        "panvel"
+      ],
+      "explanation": "Navi Mumbai International Airport, with its lotus-inspired terminal by Zaha Hadid Architects, was inaugurated on 8 October 2025 and began commercial flights on 25 December 2025.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Thane",
+        "Kalyan-Dombivli",
+        "Vasai-Virar"
+      ]
+    },
+    {
+      "id": "q1208a005",
+      "topic": "general",
+      "question": "On 2 November 2025 ISRO launched the naval communication satellite CMS-03, at about 4,400 kilograms then the heaviest communication satellite sent up from Indian soil. Its rocket, the LVM3, is popularly nicknamed after the mighty hero of a blockbuster film franchise. What is that nickname?",
+      "answer": "Bahubali",
+      "accept": [
+        "bahubali",
+        "baahubali",
+        "bahubali rocket"
+      ],
+      "explanation": "On 2 November 2025 the LVM3-M5 rocket, nicknamed Bahubali, put the 4,410 kg CMS-03 into orbit from Sriharikota; in December 2025 the same rocket lifted the even heavier 6,100 kg BlueBird Block-2.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Bheem",
+        "Krrish",
+        "Shaktimaan"
+      ]
+    },
+    {
+      "id": "q1208a006",
+      "topic": "general",
+      "question": "Launched from Sriharikota on 30 July 2025 aboard a GSLV rocket, the radar satellite NISAR watches Earth's land and ice for earthquakes, landslides and melting glaciers. It is the first Earth-observation satellite built jointly by ISRO and which foreign space agency?",
+      "answer": "NASA",
+      "accept": [
+        "nasa",
+        "national aeronautics and space administration",
+        "the us space agency",
+        "american space agency"
+      ],
+      "explanation": "NISAR, the NASA-ISRO Synthetic Aperture Radar satellite, was launched on GSLV-F16 on 30 July 2025, the two agencies' first jointly built Earth-observation satellite.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "ESA",
+        "JAXA",
+        "Roscosmos"
+      ]
+    },
+    {
+      "id": "q1208a007",
+      "topic": "business",
+      "question": "Formally opened on 2 May 2025 near Thiruvananthapuram, this is India's first deep-water container transshipment port, built to cut India's dependence on Colombo. In June that year it welcomed MSC Irina, then the world's largest container ship. Name the port.",
+      "answer": "Vizhinjam",
+      "accept": [
+        "vizhinjam",
+        "vizhinjam port",
+        "vizhinjam international seaport",
+        "vizhinjam seaport"
+      ],
+      "explanation": "Vizhinjam International Seaport in Kerala, India's first deep-water container transshipment port, was formally inaugurated on 2 May 2025 and hosted the giant MSC Irina on 9 June 2025.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Vadhavan",
+        "Colachel",
+        "Azhikkal"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a008",
+      "topic": "general",
+      "question": "On International Yoga Day in June 2025, more than three lakh people rolled out their mats along a long stretch of seafront with the Prime Minister, setting a Guinness world record for the largest yoga lesson. In which Andhra Pradesh city?",
+      "answer": "Visakhapatnam",
+      "accept": [
+        "visakhapatnam",
+        "vizag",
+        "vishakhapatnam",
+        "visakapatnam",
+        "waltair"
+      ],
+      "explanation": "On 21 June 2025, 300,105 people took part in the Yoga Day session at Visakhapatnam, a Guinness world record for the largest yoga lesson.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Kakinada",
+        "Machilipatnam",
+        "Nellore"
+      ]
+    },
+    {
+      "id": "q1208a009",
+      "topic": "general",
+      "question": "In July 2025 UNESCO added twelve forts to its World Heritage list as the Maratha Military Landscapes of India. Eleven of them, including Raigad, Shivneri and Sindhudurg, are in Maharashtra. The twelfth is a hill fortress in Tamil Nadu's Villupuram district. Name it.",
+      "answer": "Gingee",
+      "accept": [
+        "gingee",
+        "gingee fort",
+        "jinji",
+        "jinji fort",
+        "senji",
+        "senji fort",
+        "chenji"
+      ],
+      "explanation": "The Maratha Military Landscapes of India, inscribed by UNESCO in July 2025 as India's 44th World Heritage Site, comprise eleven forts in Maharashtra and Gingee Fort in Tamil Nadu.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Vellore",
+        "Dindigul",
+        "Thanjavur"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a010",
+      "topic": "business",
+      "question": "On 1 April 2026 a new Income-tax Act came into force, replacing the old pair of previous year and assessment year with a single tax year. It took over from a law that had governed income tax in India for more than six decades. In which year was that old Act passed?",
+      "answer": "1961",
+      "accept": [
+        "1961",
+        "nineteen sixty one",
+        "nineteen sixty-one",
+        "income tax act 1961"
+      ],
+      "explanation": "The Income-tax Act, 2025, which introduced the single tax year, came into force on 1 April 2026, replacing the Income-tax Act of 1961.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "1947",
+        "1956",
+        "1972"
+      ]
+    },
+    {
+      "id": "q1208a011",
+      "topic": "business",
+      "question": "On 27 January 2026, a day after its two top leaders were the joint chief guests at the Republic Day parade, India concluded a free trade agreement with this partner after almost two decades of on-off talks. Leaders on both sides hailed it as the mother of all deals. Name the partner.",
+      "answer": "European Union",
+      "accept": [
+        "european union",
+        "eu",
+        "the eu",
+        "the european union"
+      ],
+      "explanation": "European Commission President Ursula von der Leyen and European Council President Antonio Costa were the Republic Day 2026 chief guests, and the India-EU free trade agreement was concluded at their summit in New Delhi on 27 January 2026, after talks first launched in 2007.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "ASEAN",
+        "Gulf Cooperation Council",
+        "African Union"
+      ]
+    },
+    {
+      "id": "q1208a012",
+      "topic": "general",
+      "question": "In January 2026 the Prime Minister flagged off India's first Vande Bharat sleeper train, an overnight service of about fourteen hours with Third AC, Second AC and First AC berths. It runs from Howrah to which northeastern city?",
+      "answer": "Guwahati",
+      "accept": [
+        "guwahati",
+        "gauhati",
+        "kamakhya",
+        "guwahati kamakhya"
+      ],
+      "explanation": "India's first Vande Bharat sleeper train, flagged off on 17 January 2026, runs between Howrah and Kamakhya station in Guwahati, about 958 km in roughly 14 hours.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Agartala",
+        "Dibrugarh",
+        "Silchar"
+      ]
+    },
+    {
+      "id": "q1208a013",
+      "topic": "general",
+      "question": "In June 2026 the new Noida International Airport, the second international airport for the Delhi region, began commercial flights. Its first departing flight carried about 170 local farmers who had given up their land for the project. Most people know the airport by the name of the small town in Gautam Buddh Nagar district where it stands. Name the town.",
+      "answer": "Jewar",
+      "accept": [
+        "jewar",
+        "jewar airport"
+      ],
+      "explanation": "Noida International Airport at Jewar was inaugurated on 28 March 2026 and began commercial operations on 15 June 2026, when its first departing flight flew about 170 farmers who had given land for it to Lucknow.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Hindon",
+        "Dadri",
+        "Dankaur"
+      ]
+    },
+    {
+      "id": "q1208a014",
+      "topic": "business",
+      "question": "In October 2026 Jio Platforms, the digital arm of Reliance, raised about 30,000 crore rupees in India's biggest ever IPO. It broke a record set just two years earlier by the Indian arm of which foreign carmaker, whose share sale had raised nearly 28,000 crore?",
+      "answer": "Hyundai",
+      "accept": [
+        "hyundai",
+        "hyundai motor",
+        "hyundai motor india",
+        "hyundai india"
+      ],
+      "explanation": "Jio Platforms' 30,213 crore rupee IPO, which listed on 28 October 2026, overtook Hyundai Motor India's 27,870 crore rupee issue of October 2024 as India's largest.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Suzuki",
+        "Kia",
+        "Toyota"
+      ]
+    },
+    {
+      "id": "q1208a015",
+      "topic": "polity",
+      "question": "On 1 February 2026 Nirmala Sitharaman presented her ninth Union Budget in a row, the longest unbroken run by any finance minister. Which former finance minister, who later became Prime Minister, still holds the record for the most budgets in all, with ten?",
+      "answer": "Morarji Desai",
+      "accept": [
+        "morarji desai",
+        "morarji",
+        "desai"
+      ],
+      "explanation": "Sitharaman's budget of 1 February 2026 was her ninth consecutive one; Morarji Desai presented ten budgets across two spells as finance minister between 1959 and 1969.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Indira Gandhi",
+        "Manmohan Singh",
+        "Charan Singh"
+      ]
+    },
+    {
+      "id": "q1208a016",
+      "topic": "general",
+      "question": "On 2 September 2022 the Prime Minister commissioned India's first home-built aircraft carrier at Kochi, and unveiled a new naval ensign the same day. The ship took the name of India's first carrier, which had served in the 1971 war. Name it.",
+      "answer": "INS Vikrant",
+      "accept": [
+        "ins vikrant",
+        "vikrant"
+      ],
+      "explanation": "INS Vikrant, India's first indigenous aircraft carrier, built by Cochin Shipyard, was commissioned at Kochi on 2 September 2022 and named after the carrier that served in the 1971 war.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "INS Vikramaditya",
+        "INS Viraat",
+        "INS Vishal"
+      ]
+    },
+    {
+      "id": "q1208a017",
+      "topic": "geography",
+      "question": "In September 2024 the government renamed the capital of the Andaman and Nicobar Islands, which had been named after an eighteenth-century British naval surveyor, saying the new name marked the victory of the freedom struggle. What is the city now called?",
+      "answer": "Sri Vijaya Puram",
+      "accept": [
+        "sri vijaya puram",
+        "shri vijaya puram",
+        "sri vijayapuram",
+        "vijaya puram",
+        "vijayapuram",
+        "srivijayapuram"
+      ],
+      "explanation": "On 13 September 2024 the government announced that Port Blair, named after the naval surveyor Archibald Blair, would be renamed Sri Vijaya Puram.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Swaraj Nagar",
+        "Shaheed Puram",
+        "Netaji Nagar"
+      ]
+    },
+    {
+      "id": "q1208a018",
+      "topic": "general",
+      "question": "In April 2023 India's first water metro began running, its battery-powered electric hybrid boats linking the islands around which Kerala port city to the mainland?",
+      "answer": "Kochi",
+      "accept": [
+        "kochi",
+        "cochin",
+        "ernakulam"
+      ],
+      "explanation": "The Kochi Water Metro, India's first, was inaugurated on 25 April 2023 and runs electric hybrid boats built by Cochin Shipyard between Kochi's islands and the mainland.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Alappuzha",
+        "Kollam",
+        "Kozhikode"
+      ]
+    },
+    {
+      "id": "q1208a019",
+      "topic": "general",
+      "question": "In July 2021 a thirteenth-century Kakatiya temple at Palampet in Telangana became India's thirty-ninth World Heritage Site. Unusually, it is known not by its presiding deity but by the name of the sculptor said to have worked on it for forty years. Name the temple.",
+      "answer": "Ramappa Temple",
+      "accept": [
+        "ramappa",
+        "ramappa temple",
+        "rudreswara temple",
+        "rudreshwara temple",
+        "kakatiya rudreshwara temple",
+        "rudreswara"
+      ],
+      "explanation": "The Kakatiya Rudreshwara or Ramappa Temple, built around 1213, was inscribed as a UNESCO World Heritage Site on 25 July 2021, India's 39th.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Thousand Pillar Temple",
+        "Bhadrachalam Temple",
+        "Yadagirigutta Temple"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a020",
+      "topic": "general",
+      "question": "At the Padma awards ceremony in November 2021, an elderly tribal woman from Karnataka's Uttara Kannada district walked up barefoot, in her traditional dress, to receive the Padma Shri. Known as the encyclopedia of the forest, she had planted tens of thousands of saplings. Name her.",
+      "answer": "Tulasi Gowda",
+      "accept": [
+        "tulasi gowda",
+        "tulsi gowda",
+        "tulasi",
+        "tulsi",
+        "thulasi gowda"
+      ],
+      "explanation": "Tulasi Gowda of the Halakki community received her Padma Shri barefoot from President Ram Nath Kovind on 8 November 2021, a photograph that went viral.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Saalumarada Thimmakka",
+        "Rahibai Popere",
+        "Lakshmikutty"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a021",
+      "topic": "business",
+      "question": "In July 2024, months after a pre-wedding bash at Jamnagar where Rihanna performed, Mukesh Ambani's younger son Anant married at Mumbai's Jio World Convention Centre, with guests ranging from Tony Blair to John Cena. Name his bride.",
+      "answer": "Radhika Merchant",
+      "accept": [
+        "radhika merchant",
+        "radhika",
+        "radhika ambani"
+      ],
+      "explanation": "Anant Ambani married Radhika Merchant, daughter of the pharma businessman Viren Merchant, on 12 July 2024; Rihanna had sung at their pre-wedding celebrations in Jamnagar on 1 March 2024.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Shloka Mehta",
+        "Ananya Birla",
+        "Nisa Godrej"
+      ]
+    },
+    {
+      "id": "q1208a022",
+      "topic": "business",
+      "question": "On 1 October 2022, at the India Mobile Congress in Delhi's Pragati Maidan, the Prime Minister formally launched which new generation of mobile phone service, with Airtel announcing it for eight cities that very day?",
+      "answer": "5G",
+      "accept": [
+        "5g",
+        "five g",
+        "fifth generation",
+        "5g services"
+      ],
+      "explanation": "5G services were formally launched in India by the Prime Minister on 1 October 2022 at the India Mobile Congress in New Delhi, where Airtel announced 5G for eight cities including Delhi, Mumbai and Varanasi.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "3G",
+        "4G",
+        "6G"
+      ]
+    },
+    {
+      "id": "q1208a023",
+      "topic": "cricket",
+      "question": "She was not even in India's squad when the 2025 Women's World Cup began, and was called up only for the semi-final after Pratika Rawal hurt her ankle. In the final at the DY Patil Stadium she smashed 87 and took two wickets to be named Player of the Match. Name this Haryana opener.",
+      "answer": "Shafali Verma",
+      "accept": [
+        "shafali verma",
+        "shafali",
+        "verma",
+        "shefali verma"
+      ],
+      "explanation": "Shafali Verma, an injury replacement for Pratika Rawal, scored 87 and took 2 for 36 as India won the final by 52 runs on 2 November 2025.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Smriti Mandhana",
+        "Deepti Sharma",
+        "Richa Ghosh"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a024",
+      "topic": "cricket",
+      "question": "In June 2025 at Lord's, this country beat Australia by five wickets in the World Test Championship final, ending a wait of twenty-seven years for a major ICC men's trophy. Its only earlier one was the 1998 KnockOut tournament. Name the country.",
+      "answer": "South Africa",
+      "accept": [
+        "south africa",
+        "proteas"
+      ],
+      "explanation": "South Africa, captained by Temba Bavuma, beat Australia at Lord's in June 2025, with Aiden Markram making 136, for their first ICC title since 1998.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "New Zealand",
+        "England",
+        "Sri Lanka"
+      ]
+    },
+    {
+      "id": "q1208a025",
+      "topic": "cricket",
+      "question": "Leading India in a Test series for the first time, in England in 2025, this batter piled up 754 runs, including 269 and 161 in the same match at Edgbaston, where India had never won before. Name him.",
+      "answer": "Shubman Gill",
+      "accept": [
+        "shubman gill",
+        "gill",
+        "shubman"
+      ],
+      "explanation": "Shubman Gill, India's new Test captain, made 754 runs in the 2-2 series in England in 2025, with 269 and 161 in India's first-ever win at Edgbaston.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Yashasvi Jaiswal",
+        "KL Rahul",
+        "Rishabh Pant"
+      ]
+    },
+    {
+      "id": "q1208a026",
+      "topic": "cinema",
+      "question": "In September 2025 the President presented the Dadasaheb Phalke Award to this Malayalam superstar, only the second Malayali to receive it after the director Adoor Gopalakrishnan. Name the star of Drishyam and Lucifer.",
+      "answer": "Mohanlal",
+      "accept": [
+        "mohanlal",
+        "mohan lal",
+        "lalettan"
+      ],
+      "explanation": "Mohanlal received the Dadasaheb Phalke Award for 2023 at the 71st National Film Awards in New Delhi on 23 September 2025.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Mammootty",
+        "Kamal Haasan",
+        "Rajinikanth"
+      ]
+    },
+    {
+      "id": "q1208a027",
+      "topic": "general",
+      "question": "In November 2025 Commonwealth Sport confirmed that the centenary Commonwealth Games of 2030, a hundred years after the first Games at Hamilton in Canada, will be held in India, the country's first since Delhi in 2010. Which city will host them?",
+      "answer": "Ahmedabad",
+      "accept": [
+        "ahmedabad",
+        "amdavad"
+      ],
+      "explanation": "On 26 November 2025, Commonwealth Sport's General Assembly formally awarded the 2030 centenary Commonwealth Games to Ahmedabad.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Bhubaneswar",
+        "Hyderabad",
+        "Bengaluru"
+      ]
+    },
+    {
+      "id": "q1208a028",
+      "topic": "cricket",
+      "question": "In 2026 one franchise pulled off a historic double. In February its women won the Women's Premier League, beating Delhi Capitals in the final at Vadodara, and in May its men retained their IPL title by beating Gujarat Titans. Name the franchise.",
+      "answer": "Royal Challengers Bengaluru",
+      "accept": [
+        "royal challengers bengaluru",
+        "royal challengers bangalore",
+        "rcb",
+        "royal challengers"
+      ],
+      "explanation": "Royal Challengers Bengaluru won the WPL on 5 February 2026 and a second straight IPL title on 31 May 2026, the first franchise to win both in the same year.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Mumbai Indians",
+        "Chennai Super Kings",
+        "Kolkata Knight Riders"
+      ]
+    },
+    {
+      "id": "q1208a029",
+      "topic": "general",
+      "question": "On the first of February 2026 in Melbourne, a 22-year-old Spaniard came from a set down to beat Novak Djokovic in the Australian Open final, becoming the youngest man ever to complete a career Grand Slam. Name him.",
+      "answer": "Carlos Alcaraz",
+      "accept": [
+        "carlos alcaraz",
+        "alcaraz"
+      ],
+      "explanation": "Carlos Alcaraz beat Novak Djokovic 2-6, 6-2, 6-3, 7-5 on 1 February 2026 to win his first Australian Open and complete the career Grand Slam at 22.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Jannik Sinner",
+        "Rafael Nadal",
+        "Alexander Zverev"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a030",
+      "topic": "general",
+      "question": "In December 2025 at Abu Dhabi, a 26-year-old British driver finished third in the season's last race, enough to beat Max Verstappen to the Formula One world title by just two points and give McLaren its first drivers' crown since 2008. Name him.",
+      "answer": "Lando Norris",
+      "accept": [
+        "lando norris",
+        "norris",
+        "lando"
+      ],
+      "explanation": "Lando Norris clinched the 2025 Formula One world championship by two points over Max Verstappen at the Abu Dhabi Grand Prix on 7 December 2025.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Oscar Piastri",
+        "George Russell",
+        "Lewis Hamilton"
+      ]
+    },
+    {
+      "id": "q1208a031",
+      "topic": "music",
+      "question": "On 27 January 2026, the voice behind Channa Mereya and Kesariya stunned his fans by announcing on social media that he would take no new playback assignments in films, though he would keep making music of his own. Name this singer.",
+      "answer": "Arijit Singh",
+      "accept": [
+        "arijit singh",
+        "arijit"
+      ],
+      "explanation": "Arijit Singh announced on 27 January 2026 that he was retiring from film playback singing, saying he would continue to make music independently.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Sonu Nigam",
+        "Jubin Nautiyal",
+        "Atif Aslam"
+      ]
+    },
+    {
+      "id": "q1208a032",
+      "topic": "cinema",
+      "question": "Aditya Dhar, director of Uri, made this two-part spy saga starring Ranveer Singh as an Indian agent who infiltrates the gangs of Karachi's Lyari. Part one opened in December 2025 and the sequel, subtitled The Revenge, in March 2026, and both became giant box-office hits. Name the saga.",
+      "answer": "Dhurandhar",
+      "accept": [
+        "dhurandhar",
+        "dhurandar"
+      ],
+      "explanation": "Dhurandhar, released on 5 December 2025, and its sequel Dhurandhar: The Revenge, released on 19 March 2026, are among the highest-grossing Indian films ever.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "War 2",
+        "Sky Force",
+        "Raid 2"
+      ]
+    },
+    {
+      "id": "q1208a033",
+      "topic": "general",
+      "question": "In January 2025 New Delhi hosted the first-ever World Cup of this traditional Indian team sport, with teams from 23 countries. India won both the men's and the women's titles, beating Nepal in each final. Name the sport.",
+      "answer": "Kho Kho",
+      "accept": [
+        "kho kho",
+        "kho-kho",
+        "khokho"
+      ],
+      "explanation": "India won both titles at the first Kho Kho World Cup, held in New Delhi from 13 to 19 January 2025, beating Nepal in the men's and women's finals.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Kabaddi",
+        "Mallakhamb",
+        "Silambam"
+      ]
+    },
+    {
+      "id": "q1208a034",
+      "topic": "general",
+      "question": "In March 2025 at Christie's in New York, a fourteen-foot painting from 1954 called Gram Yatra, meaning village pilgrimage, which had spent decades in a corridor of an Oslo hospital, sold for nearly 14 million dollars, then a record for modern Indian art. Which artist painted it?",
+      "answer": "M F Husain",
+      "accept": [
+        "m f husain",
+        "mf husain",
+        "husain",
+        "hussain",
+        "maqbool fida husain",
+        "mf hussain",
+        "m f hussain"
+      ],
+      "explanation": "MF Husain's Untitled (Gram Yatra) sold for about 13.75 million dollars at Christie's New York on 19 March 2025, then the highest auction price for any Indian painting, a record broken by Raja Ravi Varma's Yashoda and Krishna in April 2026.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "S H Raza",
+        "Tyeb Mehta",
+        "F N Souza"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a035",
+      "topic": "cinema",
+      "question": "Released in July 2025 and presented by Hombale Films, this animated film tells how Vishnu took the form of a man-lion to save the boy-devotee Prahlad from his demon father. Made on a modest budget, it became the highest-grossing Indian animated film ever. Name the film.",
+      "answer": "Mahavatar Narsimha",
+      "accept": [
+        "mahavatar narsimha",
+        "mahavatar narasimha",
+        "mahavatar"
+      ],
+      "explanation": "Mahavatar Narsimha, directed by Ashwin Kumar and released on 25 July 2025, grossed around 300 crore rupees worldwide to become the highest-grossing Indian animated film.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Mahavatar Parshuram",
+        "Hanu-Man",
+        "Adipurush"
+      ]
+    },
+    {
+      "id": "q1208a036",
+      "topic": "general",
+      "question": "In May 2025 at the Doha Diamond League, this Indian finally crossed the 90-metre mark that had eluded him for years, with a national-record throw of 90.23 metres, and yet he still finished second, to Germany's Julian Weber. Name him.",
+      "answer": "Neeraj Chopra",
+      "accept": [
+        "neeraj chopra",
+        "neeraj",
+        "chopra"
+      ],
+      "explanation": "Neeraj Chopra threw 90.23 metres at the Doha Diamond League on 16 May 2025, his first throw beyond 90 metres, but Julian Weber won with 91.06 metres.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Kishore Jena",
+        "Sachin Yadav",
+        "Rohit Yadav"
+      ]
+    },
+    {
+      "id": "q1208a037",
+      "topic": "music",
+      "question": "In July 2024 Vicky Kaushal's hook step in this Karan Aujla song from the film Bad Newz set off countless copycat reels, and that December even Asha Bhosle, then 91, sang it on stage and tried the step. Its title is a phrase for heaven forbid. Name the song.",
+      "answer": "Tauba Tauba",
+      "accept": [
+        "tauba tauba",
+        "touba touba",
+        "tauba"
+      ],
+      "explanation": "Tauba Tauba, written and sung by Karan Aujla, was released on 2 July 2024 as the first single from Bad Newz, and Vicky Kaushal's hook step became a social media craze.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Aaj Ki Raat",
+        "Mere Mehboob Mere Sanam",
+        "Softly"
+      ]
+    },
+    {
+      "id": "q1208a038",
+      "topic": "music",
+      "question": "Between March 2023 and December 2024 this American singer played 149 stadium shows across five continents on a tour built around the different eras of her career. It became the first concert tour ever to gross more than two billion dollars. Name her.",
+      "answer": "Taylor Swift",
+      "accept": [
+        "taylor swift",
+        "swift",
+        "taylor"
+      ],
+      "explanation": "Taylor Swift's Eras Tour ended in Vancouver on 8 December 2024 after 149 shows, with a gross estimated at over 2 billion dollars, the highest of any tour.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Beyonce",
+        "Adele",
+        "Lady Gaga"
+      ]
+    },
+    {
+      "id": "q1208a039",
+      "topic": "cinema",
+      "question": "In January 2023, after more than four years without a lead role, Shah Rukh Khan roared back as a RAW agent in this Siddharth Anand spy thriller, with John Abraham as the villain Jim and Salman Khan in a cameo as Tiger. Name the film.",
+      "answer": "Pathaan",
+      "accept": [
+        "pathaan",
+        "pathan"
+      ],
+      "explanation": "Pathaan, released on 25 January 2023, grossed over 1,000 crore rupees worldwide and was part of Yash Raj Films' Spy Universe.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Tiger 3",
+        "War",
+        "Dunki"
+      ]
+    },
+    {
+      "id": "q1208a040",
+      "topic": "cricket",
+      "question": "In December 2021 at the Wankhede, in the city where he was born, this New Zealand left-arm spinner took all ten Indian wickets in an innings, only the third bowler to do so in a Test, after Jim Laker and Anil Kumble. Name him.",
+      "answer": "Ajaz Patel",
+      "accept": [
+        "ajaz patel",
+        "ajaz",
+        "patel",
+        "aejaz patel"
+      ],
+      "explanation": "Mumbai-born Ajaz Patel took 10 for 119 against India at the Wankhede on 4 December 2021, the third bowler to take all ten wickets in a Test innings.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Mitchell Santner",
+        "Ish Sodhi",
+        "Rachin Ravindra"
+      ]
+    },
+    {
+      "id": "q1208a041",
+      "topic": "cricket",
+      "question": "In the 2023 World Cup at the Wankhede, Australia were 91 for 7 chasing 292 against Afghanistan when this all-rounder, barely able to stand because of cramps, smashed 201 not out to win the match. Name him.",
+      "answer": "Glenn Maxwell",
+      "accept": [
+        "glenn maxwell",
+        "maxwell",
+        "maxi"
+      ],
+      "explanation": "Glenn Maxwell's unbeaten 201 off 128 balls beat Afghanistan by three wickets on 7 November 2023, the first ODI double century by an Australian.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Pat Cummins",
+        "Mitchell Marsh",
+        "David Warner"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a042",
+      "topic": "general",
+      "question": "In November 2023 in New York, this Indian stand-up comedian shared the International Emmy for Comedy with the British series Derry Girls, for his Netflix special Landing. Name him.",
+      "answer": "Vir Das",
+      "accept": [
+        "vir das",
+        "das"
+      ],
+      "explanation": "Vir Das: Landing tied with Derry Girls for the International Emmy for Comedy on 20 November 2023, Vir Das's first Emmy win.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Zakir Khan",
+        "Kapil Sharma",
+        "Biswa Kalyan Rath"
+      ]
+    },
+    {
+      "id": "q1208a043",
+      "topic": "music",
+      "question": "In July 2024 a Kerala-born rapper released Big Dawgs, its video shot inside a well of death at Ponnani with stunt riders racing round the walls. It climbed to number 23 on America's Billboard Hot 100. He performs under a stage name that begins with the name of the monkey god. What is it?",
+      "answer": "Hanumankind",
+      "accept": [
+        "hanumankind",
+        "hanuman kind",
+        "sooraj cherukat"
+      ],
+      "explanation": "Hanumankind, born Sooraj Cherukat, released Big Dawgs, produced by Kalmi, on 9 July 2024; it peaked at number 23 on the Billboard Hot 100.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Divine",
+        "Raftaar",
+        "Badshah"
+      ]
+    },
+    {
+      "id": "q1208a044",
+      "topic": "general",
+      "question": "In July 2025, five weeks after losing an epic French Open final, this player turned the tables on his great Spanish rival, the two-time defending champion, on Wimbledon's Centre Court to become the first Italian ever to win the Wimbledon singles title. Name him.",
+      "answer": "Jannik Sinner",
+      "accept": [
+        "jannik sinner",
+        "sinner"
+      ],
+      "explanation": "Jannik Sinner won the final 4-6, 6-4, 6-4, 6-4 on 13 July 2025 to become Italy's first Wimbledon singles champion.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Matteo Berrettini",
+        "Lorenzo Musetti",
+        "Fabio Fognini"
+      ]
+    },
+    {
+      "id": "q1208a045",
+      "topic": "world",
+      "question": "In March 2025 a two-time Olympic swimming champion was elected president of the International Olympic Committee, succeeding Thomas Bach and becoming the first woman and the first African to lead it. Which country does she come from?",
+      "answer": "Zimbabwe",
+      "accept": [
+        "zimbabwe"
+      ],
+      "explanation": "Zimbabwe's Kirsty Coventry was elected IOC president on 20 March 2025 and took office in June 2025, the first woman and first African in the post.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "South Africa",
+        "Kenya",
+        "Nigeria"
+      ]
+    },
+    {
+      "id": "q1208a046",
+      "topic": "world",
+      "question": "In November 2025, two years after the African Union was made a permanent member of the G20 at India's New Delhi summit, the group's leaders met on African soil for the first time. In which city?",
+      "answer": "Johannesburg",
+      "accept": [
+        "johannesburg",
+        "joburg",
+        "jo'burg"
+      ],
+      "explanation": "The first G20 leaders' summit in Africa was held at Johannesburg's Nasrec Expo Centre on 22 and 23 November 2025, under the host nation's presidency.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Cape Town",
+        "Pretoria",
+        "Nairobi"
+      ]
+    },
+    {
+      "id": "q1208a047",
+      "topic": "general",
+      "question": "In May 2025 in Munich, a Qatari-owned club coached by Luis Enrique thrashed Inter Milan five-nil, the biggest winning margin ever in a European Cup final, to win the Champions League for the first time. Name the club.",
+      "answer": "Paris Saint-Germain",
+      "accept": [
+        "paris saint-germain",
+        "paris saint germain",
+        "psg",
+        "paris sg"
+      ],
+      "explanation": "Paris Saint-Germain beat Inter 5-0 in Munich on 31 May 2025 for their first Champions League title, the biggest margin ever in a European Cup final.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Real Madrid",
+        "Manchester City",
+        "Arsenal"
+      ]
+    },
+    {
+      "id": "q1208a048",
+      "topic": "business",
+      "question": "On the first of October 2025, Forbes reported that a 54-year-old businessman had become the first person ever worth half a trillion dollars, about 150 billion dollars ahead of Oracle's Larry Ellison in second place. Name him.",
+      "answer": "Elon Musk",
+      "accept": [
+        "elon musk",
+        "musk"
+      ],
+      "explanation": "Forbes reported on 1 October 2025 that Elon Musk's fortune had touched 500 billion dollars, the first person ever to reach that mark, driven mainly by Tesla shares.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Jeff Bezos",
+        "Mark Zuckerberg",
+        "Larry Page"
+      ]
+    },
+    {
+      "id": "q1208a049",
+      "topic": "world",
+      "question": "In October 2025, a politician who played drums in a heavy-metal band at university, and who greatly admires Margaret Thatcher, was elected Japan's first woman Prime Minister. Name her.",
+      "answer": "Sanae Takaichi",
+      "accept": [
+        "sanae takaichi",
+        "takaichi"
+      ],
+      "explanation": "Sanae Takaichi was elected by Japan's parliament on 21 October 2025 as the country's first woman Prime Minister.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Yuriko Koike",
+        "Seiko Noda",
+        "Yoko Kamikawa"
+      ]
+    },
+    {
+      "id": "q1208a050",
+      "topic": "music",
+      "question": "At the Grammys in February 2025, a Chennai-born businesswoman and singer won the award for Best New Age, Ambient or Chant Album for Triveni, named after a confluence of three rivers. Her younger sister ran a giant American food and soft-drinks company for twelve years. Name the sister.",
+      "answer": "Indra Nooyi",
+      "accept": [
+        "indra nooyi",
+        "nooyi"
+      ],
+      "explanation": "Chandrika Tandon won the 2025 Grammy for Triveni; her younger sister Indra Nooyi was chief executive of PepsiCo from 2006 to 2018.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Kiran Mazumdar-Shaw",
+        "Leena Nair",
+        "Falguni Nayar"
+      ]
+    },
+    {
+      "id": "q1208a051",
+      "topic": "general",
+      "question": "At the Met Gala in New York in May 2025, Shah Rukh Khan made his debut in an all-black outfit with layered gold chains and a large letter K pendant, a nod to King Khan. Which Kolkata-born designer created the look?",
+      "answer": "Sabyasachi Mukherjee",
+      "accept": [
+        "sabyasachi",
+        "sabyasachi mukherjee"
+      ],
+      "explanation": "Shah Rukh Khan made his Met Gala debut on 5 May 2025 in a custom Sabyasachi ensemble with a K pendant.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Manish Malhotra",
+        "Tarun Tahiliani",
+        "Gaurav Gupta"
+      ]
+    },
+    {
+      "id": "q1208a052",
+      "topic": "cricket",
+      "question": "On 25 July 2025 at Old Trafford, during a big hundred against India, this England batter went past Rahul Dravid, Jacques Kallis and Ricky Ponting in a single day, leaving only Sachin Tendulkar ahead of him on the list of Test run-scorers. Name him.",
+      "answer": "Joe Root",
+      "accept": [
+        "joe root",
+        "root"
+      ],
+      "explanation": "Joe Root passed Dravid, Kallis and Ponting on day three of the Old Trafford Test on 25 July 2025 to become Test cricket's second-highest run-scorer.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Ben Stokes",
+        "Alastair Cook",
+        "Harry Brook"
+      ]
+    },
+    {
+      "id": "q1208a053",
+      "topic": "general",
+      "question": "In June 2025 at Norway Chess in Stavanger, India's world champion Gukesh beat this world number one in a classical game for the first time, and the loser banged his fist on the table in frustration before apologising. Name him.",
+      "answer": "Magnus Carlsen",
+      "accept": [
+        "magnus carlsen",
+        "carlsen"
+      ],
+      "explanation": "Gukesh beat Magnus Carlsen in round six of Norway Chess on 1 June 2025, his first classical win over him; Carlsen still won the tournament.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Fabiano Caruana",
+        "Hikaru Nakamura",
+        "Ding Liren"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a054",
+      "topic": "business",
+      "question": "On the first day of 2026, Warren Buffett, the 95-year-old Oracle of Omaha, handed the chief executive's job to Greg Abel, sixty years after taking control of a struggling textile company that he built into one of the world's biggest conglomerates. Name the company.",
+      "answer": "Berkshire Hathaway",
+      "accept": [
+        "berkshire hathaway",
+        "berkshire"
+      ],
+      "explanation": "Warren Buffett stepped down as chief executive of Berkshire Hathaway on 1 January 2026, handing over to Greg Abel after six decades in charge.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "BlackRock",
+        "General Electric",
+        "Bank of America"
+      ]
+    },
+    {
+      "id": "q1208a055",
+      "topic": "business",
+      "question": "In December 2024, a digital currency launched in 2009 by a mysterious creator calling himself Satoshi Nakamoto crossed a hundred thousand dollars a coin for the first time. Name it.",
+      "answer": "Bitcoin",
+      "accept": [
+        "bitcoin",
+        "btc"
+      ],
+      "explanation": "Bitcoin crossed 100,000 dollars for the first time on 4 and 5 December 2024, depending on the time zone, taking its total market value past 2 trillion dollars.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Ethereum",
+        "Dogecoin",
+        "Solana"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a056",
+      "topic": "general",
+      "question": "In July and August 2026, a slimmed-down Commonwealth Games with just ten sports, and no hockey, cricket, badminton or wrestling, was held in which Scottish city, which had last hosted the Games only twelve years earlier?",
+      "answer": "Glasgow",
+      "accept": [
+        "glasgow"
+      ],
+      "explanation": "Glasgow hosted the 2026 Commonwealth Games from 23 July to 2 August 2026 with a reduced ten-sport programme; India finished fourth with 39 medals.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Edinburgh",
+        "Aberdeen",
+        "Dundee"
+      ]
+    },
+    {
+      "id": "q1208a057",
+      "topic": "cinema",
+      "question": "At the Oscars in March 2026, Netflix's most-watched film ever, an animated musical about a three-girl singing group based in Seoul who secretly battle evil spirits with their voices, won Best Animated Feature, and its song Golden won Best Original Song. Name the film.",
+      "answer": "KPop Demon Hunters",
+      "accept": [
+        "kpop demon hunters",
+        "k-pop demon hunters",
+        "k pop demon hunters"
+      ],
+      "explanation": "KPop Demon Hunters won Best Animated Feature and Best Original Song for Golden at the 98th Academy Awards on 15 March 2026.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Zootopia 2",
+        "Elio",
+        "Arco"
+      ]
+    },
+    {
+      "id": "q1208a058",
+      "topic": "general",
+      "question": "In October 2023, at its session held in Mumbai, the International Olympic Committee voted to bring cricket back to the Olympics for the first time since 1900, as a T20 event for men and women. At which city's Games will it return?",
+      "answer": "Los Angeles",
+      "accept": [
+        "los angeles",
+        "la",
+        "l a",
+        "la 2028"
+      ],
+      "explanation": "The IOC approved cricket for the Los Angeles 2028 Olympics at its Mumbai session on 16 October 2023; cricket's only previous Olympic appearance was in Paris in 1900.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Brisbane",
+        "Paris",
+        "London"
+      ]
+    },
+    {
+      "id": "q1208a059",
+      "topic": "business",
+      "question": "In June 2024, an American YouTuber, Jimmy Donaldson, better known as MrBeast and famous for lavish stunts and giveaways, overtook an Indian company to become the most-subscribed channel on YouTube, ending its five-year reign at the top. Name the Indian company.",
+      "answer": "T-Series",
+      "accept": [
+        "t-series",
+        "t series",
+        "tseries"
+      ],
+      "explanation": "MrBeast passed T-Series at the start of June 2024 to become YouTube's most-subscribed channel; T-Series had held the top spot since 2019.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Zee Music Company",
+        "Saregama",
+        "Sony Music India"
+      ]
+    },
+    {
+      "id": "q1208a060",
+      "topic": "general",
+      "question": "In May 2024, a pilot from Vijayawada named Gopi Thotakura became the first Indian to fly to space as a paying tourist, aboard a New Shepard rocket built by the space company of which billionaire?",
+      "answer": "Jeff Bezos",
+      "accept": [
+        "jeff bezos",
+        "bezos"
+      ],
+      "explanation": "Gopi Thotakura flew on Blue Origin's NS-25 mission from West Texas on 19 May 2024, becoming the first Indian space tourist; Blue Origin was founded by Jeff Bezos.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Elon Musk",
+        "Richard Branson",
+        "Bill Gates"
+      ]
+    },
+    {
+      "id": "q1208a061",
+      "topic": "general",
+      "question": "Before the FIFA World Cup final in Qatar in December 2022, a Bollywood actress who is a brand ambassador for Louis Vuitton walked out at the Lusail Stadium with Spain's World Cup-winning goalkeeper Iker Casillas to unveil the trophy. Name her.",
+      "answer": "Deepika Padukone",
+      "accept": [
+        "deepika padukone",
+        "deepika"
+      ],
+      "explanation": "Deepika Padukone unveiled the World Cup trophy with Iker Casillas before the Argentina-France final at Lusail on 18 December 2022.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Priyanka Chopra",
+        "Alia Bhatt",
+        "Kareena Kapoor"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a062",
+      "topic": "cinema",
+      "question": "In this 2021 South Korean Netflix series, cash-strapped contestants compete in children's playground challenges such as Red Light, Green Light for a giant cash prize, and the Delhi-born actor Anupam Tripathi won hearts as player 199, a Pakistani migrant worker named Ali. Name the series.",
+      "answer": "Squid Game",
+      "accept": [
+        "squid game"
+      ],
+      "explanation": "Squid Game, released on Netflix in September 2021, became a global hit; Anupam Tripathi played Ali Abdul, player 199.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Crash Landing on You",
+        "Kingdom",
+        "Sweet Home"
+      ]
+    },
+    {
+      "id": "q1208a063",
+      "topic": "general",
+      "question": "At the closing ceremony of the Paris Olympics in August 2024, a Hollywood star dropped on a cable from the roof of the Stade de France, took the Olympic flag from Simone Biles and rode off with it on a motorbike, bound for the next host city. Name him.",
+      "answer": "Tom Cruise",
+      "accept": [
+        "tom cruise",
+        "cruise"
+      ],
+      "explanation": "Tom Cruise descended from the Stade de France roof at the Paris 2024 closing ceremony on 11 August 2024 and carried the Olympic flag towards the 2028 Games.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs",
+        "personalities"
+      ],
+      "distractors": [
+        "Brad Pitt",
+        "Keanu Reeves",
+        "Dwayne Johnson"
+      ],
+      "bid_eligible": true
+    },
+    {
+      "id": "q1208a064",
+      "topic": "general",
+      "question": "In February 2021, the Bengaluru-born NASA engineer Swati Mohan calmly announced Touchdown confirmed as a new rover landed in Jezero Crater on Mars, carrying a small helicopter that would make the first powered flight on another planet. Name the rover.",
+      "answer": "Perseverance",
+      "accept": [
+        "perseverance",
+        "percy"
+      ],
+      "explanation": "NASA's Perseverance rover landed in Jezero Crater on 18 February 2021, with Swati Mohan calling the touchdown; its Ingenuity helicopter first flew on 19 April 2021.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Curiosity",
+        "Opportunity",
+        "Spirit"
+      ]
+    },
+    {
+      "id": "q1208a065",
+      "topic": "business",
+      "question": "On 19 July 2024, a faulty software update crashed about eight and a half million Windows computers around the world, and airlines at Indian airports were reduced to handing out handwritten boarding passes. Which American cybersecurity company had sent out the update?",
+      "answer": "CrowdStrike",
+      "accept": [
+        "crowdstrike",
+        "crowd strike"
+      ],
+      "explanation": "A defective CrowdStrike update on 19 July 2024 crashed about 8.5 million Windows devices, disrupting airlines and businesses worldwide.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "themes": [
+        "current_affairs"
+      ],
+      "distractors": [
+        "Palo Alto Networks",
+        "McAfee",
+        "Symantec"
+      ]
+    },
+    {
+      "id": "q1208l001",
+      "topic": "music",
+      "question": "Translated word for word: \"Tiny little child, in your fist what is there? In the fist is our fate\". Name the song.",
+      "answer": "Nanhe Munne Bachche",
+      "accept": [
+        "nanhe munne bachche",
+        "nanhe munne bachche teri mutthi mein kya hai",
+        "nanhe munne bacche",
+        "nanhe munne bachche teri muthi mein kya hai",
+        "teri mutthi mein kya hai",
+        "mutthi mein hai taqdeer hamari"
+      ],
+      "explanation": "Sung by Mohammed Rafi and Asha Bhosle, music by Shankar-Jaikishan, lyrics by Shailendra, from Boot Polish, 1954.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Aao Bachchon Tumhe Dikhayen",
+        "Bachche Man Ke Sachche",
+        "Hum Bhi Agar Bachche Hote"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l002",
+      "topic": "music",
+      "question": "Translated word for word: \"When, when your tresses fly, the heart of the unmarried girls gets restless, my life\". Name the song.",
+      "answer": "Ude Jab Jab Zulfein Teri",
+      "accept": [
+        "ude jab jab zulfein teri",
+        "uden jab jab zulfen teri",
+        "ude jab jab zulfen teri",
+        "udein jab jab zulfein teri",
+        "ude jab jab zulfein",
+        "ude jab jab",
+        "uden jab jab zulfen teri kunwariyon ka dil machle"
+      ],
+      "explanation": "Sung by Mohammed Rafi and Asha Bhosle, music by O.P. Nayyar, lyrics by Sahir Ludhianvi, from Naya Daur, 1957.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Yeh Reshmi Zulfein",
+        "Leke Pehla Pehla Pyar",
+        "Aaiye Meherbaan"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l003",
+      "topic": "music",
+      "question": "Translated word for word: \"Come on, fly away, O bird, for now this land has become alien\". Name the song.",
+      "answer": "Chal Ud Ja Re Panchhi",
+      "accept": [
+        "chal ud ja re panchhi",
+        "chal ud jaa re panchhi",
+        "chal ud ja re panchi",
+        "chal udja re panchhi",
+        "chal ud ja re panchhi ab yeh desh hua begana",
+        "chal ud ja re panchhi ki ab ye desh hua begana"
+      ],
+      "explanation": "Sung by Mohammed Rafi, music by Chitragupta, lyrics by Rajendra Krishan, from Bhabhi, 1957.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "distractors": [
+        "Panchhi Banoon Udti Phiroon",
+        "Hum Bekhudi Mein Tumko Pukare",
+        "Suhani Raat Dhal Chuki"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l004",
+      "topic": "music",
+      "question": "Translated word for word: \"Just come in front, O deceiver; in deceiving while hiding and hiding, what secret is there\". Name the song.",
+      "answer": "Zara Saamne To Aao Chhaliye",
+      "accept": [
+        "zara saamne to aao chhaliye",
+        "zara samne to aao chhaliye",
+        "zara saamne toh aao chhaliye",
+        "zara samne to aao chhaliya",
+        "zara saamne to aao",
+        "zara samne to aao chaliye"
+      ],
+      "explanation": "Sung by Lata Mangeshkar and Mohammed Rafi, music by S.N. Tripathi, lyrics by Bharat Vyas, from Janam Janam Ke Phere, 1957.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "distractors": [
+        "Jyoti Kalash Chhalke",
+        "Ae Malik Tere Bande Hum",
+        "O Duniya Ke Rakhwale"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l005",
+      "topic": "music",
+      "question": "Translated word for word: \"These nights, this weather, the bank of the river, this restless wind\". Name the song.",
+      "answer": "Yeh Raaten Yeh Mausam",
+      "accept": [
+        "yeh raaten yeh mausam",
+        "ye raaten ye mausam",
+        "yeh raatein yeh mausam",
+        "ye raatein ye mausam",
+        "yeh raaten yeh mausam nadi ka kinara",
+        "ye raaten ye mausam nadi ka kinara ye chanchal hawa"
+      ],
+      "explanation": "Sung by Kishore Kumar and Asha Bhosle, music by Ravi, from Dilli Ka Thug, 1958.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Ye Raat Bheegi Bheegi",
+        "Aaja Sanam Madhur Chandni Mein",
+        "Haal Kaisa Hai Janab Ka"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l006",
+      "topic": "music",
+      "question": "Translated word for word: \"Whole life long it will not be forgotten, that night of rain; the night of meeting with an unknown beauty\". Name the song.",
+      "answer": "Zindagi Bhar Nahin Bhoolegi",
+      "accept": [
+        "zindagi bhar nahin bhoolegi",
+        "zindagi bhar nahi bhoolegi",
+        "zindagi bhar nahin bhulegi",
+        "zindagi bhar nahin bhoolegi woh barsaat ki raat",
+        "zindagi bhar nahi bhulegi wo barsaat ki raat",
+        "zindagi bhar"
+      ],
+      "explanation": "Sung by Mohammed Rafi, also as a duet with Lata Mangeshkar, music by Roshan, lyrics by Sahir Ludhianvi, from Barsaat Ki Raat, 1960.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Na To Karvan Ki Talaash Hai",
+        "Ye Raat Ye Chandni Phir Kahan",
+        "Rimjhim Gire Sawan"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l007",
+      "topic": "music",
+      "question": "Translated word for word: \"Somewhere a lamp burns, somewhere a heart; just come and see, O moth, which one is your destination\". Name the song.",
+      "answer": "Kahin Deep Jale Kahin Dil",
+      "accept": [
+        "kahin deep jale kahin dil",
+        "kahin deep jale kahi dil",
+        "kahin deep jale",
+        "kahin deep jale kahin dil zara dekh le aakar parwane"
+      ],
+      "explanation": "Sung by Lata Mangeshkar, music by Hemant Kumar, lyrics by Shakeel Badayuni, from Bees Saal Baad, 1962.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Diye Jalte Hain",
+        "Naina Barse Rim Jhim",
+        "Gumnaam Hai Koi"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l008",
+      "topic": "music",
+      "question": "Translated word for word: \"The heart searches, again, those same leisure nights and days\". Name the song.",
+      "answer": "Dil Dhoondta Hai",
+      "accept": [
+        "dil dhoondta hai",
+        "dil dhundta hai",
+        "dil dhoondhta hai",
+        "dil dhoondta hai phir wohi",
+        "dil dhoondta hai phir wahi fursat ke raat din",
+        "dil dhundhta hai phir wohi fursat ke raat din"
+      ],
+      "explanation": "Sung by Bhupinder Singh, also as a duet with Lata Mangeshkar, music by Madan Mohan, lyrics by Gulzar, from Mausam, 1975.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tere Bina Zindagi Se",
+        "Is Mod Se Jaate Hain",
+        "Musafir Hoon Yaaron"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l009",
+      "topic": "music",
+      "question": "Translated word for word: \"Of the Ganges of my mind and of the Yamuna of your mind, speak, speak, will the confluence happen or not\". Name the song.",
+      "answer": "Mere Man Ki Ganga",
+      "accept": [
+        "mere man ki ganga",
+        "mere mann ki ganga",
+        "bol radha bol",
+        "mere man ki ganga aur tere man ki jamuna",
+        "mere man ki ganga aur tere man ki jamuna ka",
+        "bol radha bol sangam hoga ki nahin"
+      ],
+      "explanation": "Sung by Mukesh, with Vyjayanthimala, music by Shankar-Jaikishan, lyrics by Shailendra, from Sangam, 1964.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Hothon Pe Sachai Rehti Hai",
+        "Dost Dost Na Raha",
+        "Har Dil Jo Pyar Karega"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l010",
+      "topic": "music",
+      "question": "Translated word for word: \"Keeps singing my heart, you alone are my destination; may these nights never pass, may these days never pass\". Name the song.",
+      "answer": "Gaata Rahe Mera Dil",
+      "accept": [
+        "gaata rahe mera dil",
+        "gata rahe mera dil",
+        "gaata rahe mera dil tu hi meri manzil",
+        "gata rahe mera dil tu hi meri manzil",
+        "gaata rahe"
+      ],
+      "explanation": "Sung by Kishore Kumar and Lata Mangeshkar, music by S.D. Burman, lyrics by Shailendra, from Guide, 1965.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tere Mere Sapne",
+        "Din Dhal Jaye",
+        "Khoya Khoya Chand"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l011",
+      "topic": "music",
+      "question": "Translated word for word: \"Should I call you the sun or the moon, should I call you a lamp or a star\". Name the song.",
+      "answer": "Tujhe Suraj Kahun Ya Chanda",
+      "accept": [
+        "tujhe suraj kahun ya chanda",
+        "tujhe suraj kahoon ya chanda",
+        "tujhe sooraj kahun ya chanda",
+        "tujhe suraj kahu ya chanda",
+        "tujhe suraj kahun",
+        "tujhe suraj kahoon"
+      ],
+      "explanation": "Sung by Manna Dey, music by Ravi, lyrics by Prem Dhawan, from Ek Phool Do Mali, 1969.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Chanda Hai Tu Mera Suraj Hai Tu",
+        "Tu Kitni Achhi Hai",
+        "Mere Ghar Aayi Ek Nanhi Pari"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l012",
+      "topic": "music",
+      "question": "Translated word for word: \"Apart from your eyes, in the world, what is kept\". Name the song.",
+      "answer": "Teri Aankhon Ke Siwa",
+      "accept": [
+        "teri aankhon ke siwa",
+        "teri aankhon ke siva",
+        "teri ankhon ke siwa",
+        "teri aankhon ke siwa duniya mein rakha kya hai",
+        "teri aankhon ke siva duniya mein rakkha kya hai"
+      ],
+      "explanation": "Sung by Mohammed Rafi, and in a separate version by Lata Mangeshkar, music by Madan Mohan, lyrics by Majrooh Sultanpuri, from Chirag, 1969.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Aap Ki Aankhon Mein Kuch",
+        "In Aankhon Ki Masti Ke",
+        "Teri Pyari Pyari Surat Ko"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l013",
+      "topic": "music",
+      "question": "Translated word for word: \"Without you where should I go, for having come into the world, I never wanted anything again, beloved, having wanted you\". Name the song.",
+      "answer": "Tum Bin Jaoon Kahan",
+      "accept": [
+        "tum bin jaoon kahan",
+        "tum bin jaun kahan",
+        "tum bin jaaun kahan",
+        "tum bin jaoon kahaan",
+        "tum bin jaoon kahan ke duniya mein aake"
+      ],
+      "explanation": "Sung by Kishore Kumar, and in a separate version by Mohammed Rafi, music by R.D. Burman, lyrics by Majrooh Sultanpuri, from Pyar Ka Mausam, 1969.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tum Bin Jeevan Kaisa Jeevan",
+        "Pukarta Chala Hoon Main",
+        "Tum Agar Saath Dene Ka Wada Karo"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l014",
+      "topic": "music",
+      "question": "Translated word for word: \"Okay, so we are walking. Then when will you meet? When you will say\". Name the song.",
+      "answer": "Achha To Hum Chalte Hain",
+      "accept": [
+        "achha to hum chalte hain",
+        "accha to hum chalte hain",
+        "achha toh hum chalte hain",
+        "acha to hum chalte hain",
+        "achchha to hum chalte hain",
+        "achha to hum chalte hai",
+        "achha to hum chalte hain phir kab miloge"
+      ],
+      "explanation": "Sung by Kishore Kumar and Lata Mangeshkar, music by Laxmikant-Pyarelal, lyrics by Anand Bakshi, from Aan Milo Sajna, 1970.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Chala Jaata Hoon",
+        "Kora Kagaz Tha Yeh Man Mera",
+        "Aaj Kal Tere Mere Pyar Ke Charche"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l015",
+      "topic": "music",
+      "question": "Translated word for word: \"Whatever is liked by you, only that talk we will do; if you call the day night, night we will say\". Name the song.",
+      "answer": "Jo Tumko Ho Pasand",
+      "accept": [
+        "jo tumko ho pasand",
+        "jo tumko ho pasand wahi baat karenge",
+        "jo tumko ho pasand wohi baat karenge",
+        "jo tumko ho pasand vahi baat karenge",
+        "jo tumko ho pasand wohi baat kahenge",
+        "jo tum ko ho pasand"
+      ],
+      "explanation": "Sung by Mukesh, music by Kalyanji-Anandji, lyrics by Indeevar, from Safar, 1970.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Jeevan Se Bhari Teri Aankhen",
+        "Main Na Bhoolunga",
+        "Jaane Kahan Gaye Woh Din"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l016",
+      "topic": "music",
+      "question": "Translated word for word: \"With the colour of flowers, with the pen of the heart, to you I wrote a letter every day\". Name the song.",
+      "answer": "Phoolon Ke Rang Se",
+      "accept": [
+        "phoolon ke rang se",
+        "phulon ke rang se",
+        "phoolon ke rang se dil ki kalam se",
+        "phulon ke rang se dil ki qalam se",
+        "phoolon ke rang se dil ki qalam se"
+      ],
+      "explanation": "Sung by Kishore Kumar, music by S.D. Burman, lyrics by Neeraj, from Prem Pujari, 1970.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Likhe Jo Khat Tujhe",
+        "Phool Tumhe Bheja Hai Khat Mein",
+        "Rangeela Re"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l017",
+      "topic": "music",
+      "question": "Translated word for word: \"Today the weather is very dishonest, very dishonest, today the weather; some storm is about to come\". Name the song.",
+      "answer": "Aaj Mausam Bada Beimaan Hai",
+      "accept": [
+        "aaj mausam bada beimaan hai",
+        "aaj mausam bada beiman hai",
+        "aaj mausam bada baimaan hai",
+        "aaj mausam bada beimaan",
+        "aaj mausam bada beimaan hai bada beimaan hai",
+        "aaj mausam"
+      ],
+      "explanation": "Sung by Mohammed Rafi, music by Laxmikant-Pyarelal, lyrics by Anand Bakshi, from Loafer, 1973.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Mausam Hai Aashiqana",
+        "Aaj Na Chhodenge",
+        "Mere Naina Sawan Bhadon"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l018",
+      "topic": "music",
+      "question": "Translated word for word: \"Oh, alas, alas, this helplessness, this weather and this distance; it torments me every moment\". Name the song.",
+      "answer": "Hai Hai Yeh Majboori",
+      "accept": [
+        "hai hai yeh majboori",
+        "hai hai ye majboori",
+        "haye haye yeh majboori",
+        "hay hay yeh majboori",
+        "hai hai yeh majburi",
+        "haaye haaye ye majboori",
+        "are hai hai yeh majboori",
+        "yeh majboori"
+      ],
+      "explanation": "Sung by Lata Mangeshkar, music by Laxmikant-Pyarelal, lyrics by Verma Malik, from Roti Kapda Aur Makaan, 1974.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Mehngai Maar Gayi",
+        "Piya Tu Ab To Aaja",
+        "Hothon Mein Aisi Baat"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l019",
+      "topic": "music",
+      "question": "Translated word for word: \"One day it will be sold at the price of clay; in the world will remain, dear, your words\". Name the song.",
+      "answer": "Ek Din Bik Jayega",
+      "accept": [
+        "ek din bik jayega",
+        "ik din bik jayega",
+        "ek din bik jaayega",
+        "ek din bik jayega maati ke mol",
+        "ek din bik jayega mati ke mol",
+        "ik din bik jaayega maati ke mol"
+      ],
+      "explanation": "Sung by Mukesh, music by R.D. Burman, lyrics by Majrooh Sultanpuri, from Dharam Karam, 1975.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Jeena Yahan Marna Yahan",
+        "Duniya Banane Wale",
+        "Main Pal Do Pal Ka Shayar Hoon"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l020",
+      "topic": "music",
+      "question": "Translated word for word: \"What should the heart do, when with someone, someone falls in love\". Name the song.",
+      "answer": "Dil Kya Kare",
+      "accept": [
+        "dil kya kare",
+        "dil kya kare jab kisi se",
+        "dil kya kare jab kisi se kisi ko pyar ho jaye",
+        "dil kya kare jab kisise kisiko pyaar ho jaaye"
+      ],
+      "explanation": "Sung by Kishore Kumar, music by Rajesh Roshan, lyrics by Anand Bakshi, from Julie, 1975.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Dil To Hai Dil",
+        "Dil Ke Jharokhe Mein",
+        "Yeh Dil Na Hota Bechara"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l021",
+      "topic": "music",
+      "question": "Translated word for word: \"Fair one, your village is very lovely; I simply got killed, coming here\". Name the song.",
+      "answer": "Gori Tera Gaon Bada Pyara",
+      "accept": [
+        "gori tera gaon bada pyara",
+        "gori tera gaon bada pyaara",
+        "gori tera gaanv bada pyara",
+        "gori tera gaon",
+        "gori tera gaon bada pyara main to gaya mara"
+      ],
+      "explanation": "Sung by K.J. Yesudas, music and lyrics by Ravindra Jain, from Chitchor, 1976.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Jab Deep Jale Aana",
+        "Ankhiyon Ke Jharokhon Se",
+        "Tu Jo Mere Sur Mein"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l022",
+      "topic": "music",
+      "question": "Translated word for word: \"One lonely one in this city, in the night and in the noon, searches for water and grain, searches for a nest\". Name the song.",
+      "answer": "Ek Akela Is Shehar Mein",
+      "accept": [
+        "ek akela is shehar mein",
+        "ek akela is shahar mein",
+        "ek akela iss shehar mein",
+        "ek akela is shehar me",
+        "ek akela",
+        "ek akela is shehar mein raat mein aur dopahar mein"
+      ],
+      "explanation": "Sung by Bhupinder Singh, music by Jaidev, lyrics by Gulzar, from Gharaonda, 1977.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "distractors": [
+        "Do Deewane Shahar Mein",
+        "Kai Baar Yunhi Dekha Hai",
+        "Yeh Kya Jagah Hai Doston"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l023",
+      "topic": "music",
+      "question": "Translated word for word: \"Pain of the heart, pain of the liver, you have awakened in my heart. Before, I was a poet, you made me a lover\". Name the song.",
+      "answer": "Dard-e-Dil Dard-e-Jigar",
+      "accept": [
+        "dard-e-dil dard-e-jigar",
+        "dard e dil dard e jigar",
+        "darde dil darde jigar",
+        "dard-e-dil",
+        "dard e dil",
+        "darde dil",
+        "dard-e-dil dard-e-jigar dil mein jagaya aapne"
+      ],
+      "explanation": "Sung by Mohammed Rafi, music by Laxmikant-Pyarelal, lyrics by Anand Bakshi, from Karz, 1980.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Ek Haseena Thi",
+        "Main Shayar To Nahin",
+        "Om Shanti Om"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l024",
+      "topic": "music",
+      "question": "Translated word for word: \"Someone like you into my life should come, then the matter would be made\". Name the song.",
+      "answer": "Aap Jaisa Koi",
+      "accept": [
+        "aap jaisa koi",
+        "aap jaisa koi meri zindagi mein aaye",
+        "aap jaisa koi meri zindagi mein",
+        "aap jaisa"
+      ],
+      "explanation": "Sung by Nazia Hassan, music by Biddu, lyrics by Indeevar, from Qurbani, 1980.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Laila O Laila",
+        "Yaad Aa Raha Hai",
+        "Pyar Karne Wale"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l025",
+      "topic": "music",
+      "question": "Translated word for word: \"Ankle bells tied on her feet, Meera had danced, and we danced without ankle bells\". Name the song.",
+      "answer": "Pag Ghunghroo Baandh",
+      "accept": [
+        "pag ghunghroo baandh",
+        "pag ghungroo bandh",
+        "pag ghunghroo bandh",
+        "pag ghungroo baandh",
+        "pag ghunghroo",
+        "pag ghungroo",
+        "pag ghunghroo baandh meera naachi thi",
+        "pag ghungroo bandh meera nachi thi"
+      ],
+      "explanation": "Sung by Kishore Kumar, music by Bappi Lahiri, from Namak Halaal, 1982.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Raat Baaki Baat Baaki",
+        "Jahan Teri Yeh Nazar Hai",
+        "Yeh Mera Dil"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l026",
+      "topic": "music",
+      "question": "Translated word for word: \"Having seen you, then this thought came: life is sunshine, you are thick shade\". Name the song.",
+      "answer": "Tumko Dekha To Yeh Khayal Aaya",
+      "accept": [
+        "tumko dekha to yeh khayal aaya",
+        "tum ko dekha to ye khayal aaya",
+        "tumko dekha to ye khayal aaya",
+        "tumko dekha to",
+        "tumko dekha",
+        "tum ko dekha"
+      ],
+      "explanation": "Sung by Jagjit Singh, music by Kuldeep Singh, lyrics by Javed Akhtar, from Saath Saath, 1982.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tum Itna Jo Muskura Rahe Ho",
+        "Yeh Tera Ghar Yeh Mera Ghar",
+        "Hazaar Raahen Mud Ke Dekhin"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l027",
+      "topic": "music",
+      "question": "Translated word for word: \"Love has brought us to which turn, that the heart goes alas, someone at least tell what will happen\". Name the song.",
+      "answer": "Pyar Humein Kis Mod Pe Le Aaya",
+      "accept": [
+        "pyar humein kis mod pe le aaya",
+        "pyar hamen kis mod pe le aaya",
+        "pyar hame kis mod pe le aaya",
+        "pyaar humein kis mod pe le aaya",
+        "pyar humein kis mod pe",
+        "pyar hamen kis mod pe",
+        "pyar hame kis mod pe"
+      ],
+      "explanation": "Sung by Kishore Kumar, R.D. Burman and others, music by R.D. Burman, lyrics by Gulshan Bawra, from Satte Pe Satta, 1982.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Zindagi Milke Bitayenge",
+        "Hum Bane Tum Bane",
+        "Kya Yahi Pyar Hai"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l028",
+      "topic": "music",
+      "question": "Translated word for word: \"Life is a song of love, every heart will have to sing it\". Name the song.",
+      "answer": "Zindagi Pyar Ka Geet Hai",
+      "accept": [
+        "zindagi pyar ka geet hai",
+        "zindagi pyaar ka geet hai",
+        "zindagi pyar ka geet",
+        "zindagi pyar ka geet hai ise har dil ko gaana padega"
+      ],
+      "explanation": "Sung by Lata Mangeshkar, and in a separate version by Kishore Kumar, music by Usha Khanna, lyrics by Saawan Kumar Tak, from Souten, 1983.",
+      "difficulty": 3,
+      "created": "2026-12-08",
+      "distractors": [
+        "Shayad Meri Shaadi Ka Khayal",
+        "Zindagi Ki Na Toote Ladi",
+        "Tu Mera Jaanu Hai"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l029",
+      "topic": "music",
+      "question": "Translated word for word: \"Listen, my lady, listen, the tune of love. I have chosen you, you also choose me\". Name the song.",
+      "answer": "Sun Sahiba Sun",
+      "accept": [
+        "sun sahiba sun",
+        "sun saheba sun",
+        "sun sahiba sun pyar ki dhun",
+        "sun sahiba sun pyaar ki dhun"
+      ],
+      "explanation": "Sung by Lata Mangeshkar, music by Ravindra Jain, lyrics by Hasrat Jaipuri, from Ram Teri Ganga Maili, 1985.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Husn Pahadon Ka",
+        "Jab Hum Jawaan Honge",
+        "Tu Mera Jaanu Hai"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l030",
+      "topic": "music",
+      "question": "Translated word for word: \"I am your enemy, enemy you are mine. I am the she-cobra, you are the snake charmer\". Name the song.",
+      "answer": "Main Teri Dushman",
+      "accept": [
+        "main teri dushman",
+        "main teri dushman dushman tu mera",
+        "mai teri dushman",
+        "main teri dushman dushman tu"
+      ],
+      "explanation": "Sung by Lata Mangeshkar, music by Laxmikant-Pyarelal, lyrics by Anand Bakshi, from Nagina, 1986.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tune Bechain Itna Zyada Kiya",
+        "Kaate Nahin Kat Te",
+        "Jab Hum Jawaan Honge"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l031",
+      "topic": "music",
+      "question": "Translated word for word: \"When some matter goes bad, when some difficulty falls, you give me your company, O companion\". Name the song.",
+      "answer": "Jab Koi Baat Bigad Jaaye",
+      "accept": [
+        "jab koi baat bigad jaaye",
+        "jab koi baat bigad jaye",
+        "jab koi baat bigad jaae",
+        "jab koi baat",
+        "jab koi baat bigad jaaye jab koi mushkil pad jaaye"
+      ],
+      "explanation": "Sung by Kumar Sanu and Sadhana Sargam, music by Rajesh Roshan, from Jurm, 1990.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Dil Hai Ki Manta Nahin",
+        "Tu Shayar Hai",
+        "Gori Hai Kalaiyan"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l032",
+      "topic": "music",
+      "question": "Translated word for word: \"My heart too, how mad it is, this love which it does with you\". Name the song.",
+      "answer": "Mera Dil Bhi Kitna Pagal Hai",
+      "accept": [
+        "mera dil bhi kitna pagal hai",
+        "mera dil bhi kitna paagal hai",
+        "mera dil bhi kitna pagal",
+        "mera dil bhi"
+      ],
+      "explanation": "Sung by Kumar Sanu, music by Nadeem-Shravan, lyrics by Sameer, from Saajan, 1991.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Dil Hai Ki Manta Nahin",
+        "Tu Pyar Hai Kisi Aur Ka",
+        "Tum Dil Ki Dhadkan Mein"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l033",
+      "topic": "music",
+      "question": "Translated word for word: \"Across seven seas, I came behind you, behind you\". Name the song.",
+      "answer": "Saat Samundar Paar",
+      "accept": [
+        "saat samundar paar",
+        "saat samandar paar",
+        "saat samundar",
+        "saat samundar paar main tere peeche peeche aa gayi",
+        "saat samundar paar main tere pichhe pichhe aa gayi"
+      ],
+      "explanation": "Sung by Sadhana Sargam, music by Viju Shah, lyrics by Anand Bakshi, from Vishwatma, 1992.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Dil Le Gayi Teri Bindiya",
+        "Tirchi Topiwale",
+        "Oye Oye"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l034",
+      "topic": "music",
+      "question": "Translated word for word: \"Magic is your gaze, fragrance is your body. Whether you say yes or say no, you are my Sunbeam\". Name the song.",
+      "answer": "Jaadu Teri Nazar",
+      "accept": [
+        "jaadu teri nazar",
+        "jadu teri nazar",
+        "jadoo teri nazar",
+        "jaadu teri nazar khushboo tera badan"
+      ],
+      "explanation": "Sung by Udit Narayan, music by Shiv-Hari, lyrics by Anand Bakshi, from Darr, 1993. The heroine is named Kiran, which means a ray of light.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tu Mere Saamne",
+        "Kitaben Bahut Si",
+        "Ae Mere Humsafar"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l035",
+      "topic": "music",
+      "question": "Translated word for word: \"Having stolen my heart, the fair maiden walked off. Having blown away my sleep, where did you go\". Name the song.",
+      "answer": "Chura Ke Dil Mera",
+      "accept": [
+        "chura ke dil mera",
+        "churake dil mera",
+        "chura ke dil mera goriya chali",
+        "chura ke dil"
+      ],
+      "explanation": "Sung by Kumar Sanu and Alka Yagnik, music by Anu Malik, from Main Khiladi Tu Anari, 1994.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tip Tip Barsa Paani",
+        "Paas Woh Aane Lage",
+        "Ole Ole"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l036",
+      "topic": "music",
+      "question": "Translated word for word: \"Today I am above, the sky below. Today I am ahead, the world is behind\". Name the song.",
+      "answer": "Aaj Main Upar",
+      "accept": [
+        "aaj main upar",
+        "aaj mai upar",
+        "aaj main upar aasman neeche",
+        "aaj main upar aasmaan neeche",
+        "aaj mai upar aasman niche"
+      ],
+      "explanation": "Sung by Kavita Krishnamurthy and Kumar Sanu, music by Jatin-Lalit, lyrics by Majrooh Sultanpuri, from Khamoshi: The Musical, 1996.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Bahon Ke Darmiyan",
+        "Raja Ko Rani Se Pyar Ho Gaya",
+        "Aankhon Ki Gustakhiyan"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l037",
+      "topic": "music",
+      "question": "Translated word for word: \"There is neither tune nor rhythm. Come, my dark beloved, match rhythm with rhythm\". Name the song.",
+      "answer": "Taal Se Taal Mila",
+      "accept": [
+        "taal se taal mila",
+        "tal se tal mila",
+        "taal se taal milaa",
+        "dil ye bechain ve"
+      ],
+      "explanation": "Sung by Alka Yagnik and Udit Narayan, music by A.R. Rahman, lyrics by Anand Bakshi, from Taal, 1999.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Ishq Bina",
+        "Ramta Jogi",
+        "Satrangi Re"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l038",
+      "topic": "music",
+      "question": "Translated word for word: \"The girl is a wonder, oh, that with her eyes she fires bullets\". Name the song.",
+      "answer": "Ankhiyon Se Goli Maare",
+      "accept": [
+        "ankhiyon se goli maare",
+        "akhiyon se goli maare",
+        "ankhiyon se goli mare",
+        "akhiyon se goli mare",
+        "ankhiyon se goli"
+      ],
+      "explanation": "Sung by Sonu Nigam and Jaspinder Narula, music by Anand-Milind, lyrics by Sameer, from Dulhe Raja, 1998.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Sona Kitna Sona Hai",
+        "Husn Hai Suhana",
+        "Kisi Disco Mein Jaayen"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l039",
+      "topic": "music",
+      "question": "Translated word for word: \"The heart has said this to the heart: love has happened with you\". Name the song.",
+      "answer": "Dil Ne Yeh Kaha Hai Dil Se",
+      "accept": [
+        "dil ne yeh kaha hai dil se",
+        "dil ne ye kaha hai dil se",
+        "dil ne yeh kaha hai",
+        "dil ne ye kaha hai",
+        "dil ne yeh kaha"
+      ],
+      "explanation": "Sung by Udit Narayan, Kumar Sanu and Alka Yagnik, music by Nadeem-Shravan, lyrics by Sameer, from Dhadkan, 2000.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Tum Dil Ki Dhadkan Mein",
+        "Dil Deewana Bin Sajna Ke",
+        "Aankhen Khuli Ho Ya Ho Band"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l040",
+      "topic": "music",
+      "question": "Translated word for word: \"The heart wants that the shining days never pass\". Name the song.",
+      "answer": "Dil Chahta Hai",
+      "accept": [
+        "dil chahta hai",
+        "dil chaahta hai",
+        "dil chahta hai kabhi na beete chamkile din"
+      ],
+      "explanation": "Sung by Shankar Mahadevan, music by Shankar-Ehsaan-Loy, lyrics by Javed Akhtar, from Dil Chahta Hai, 2001.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Koi Kahe Kehta Rahe",
+        "Woh Ladki Hai Kahan",
+        "Kaho Naa Pyaar Hai"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l041",
+      "topic": "music",
+      "question": "Translated word for word: \"I set out, oh, taking the car, oh, on the road, oh, on the street. A turn came, I left my heart over there\". Name the song.",
+      "answer": "Main Nikla Gaddi Leke",
+      "accept": [
+        "main nikla gaddi leke",
+        "main nikla o gaddi leke",
+        "main nikla gaddi le ke",
+        "main nikla"
+      ],
+      "explanation": "Sung by Udit Narayan, music by Uttam Singh, lyrics by Anand Bakshi, from Gadar: Ek Prem Katha, 2001.",
+      "difficulty": 1,
+      "created": "2026-12-08",
+      "distractors": [
+        "Udja Kale Kawan",
+        "Mehndi Laga Ke Rakhna",
+        "Ishq Bina"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l042",
+      "topic": "music",
+      "question": "Translated word for word: \"Light the leaf cigarette from the liver, beloved, in the liver there is a great fire\". Name the song.",
+      "answer": "Beedi Jalaile",
+      "accept": [
+        "beedi jalaile",
+        "beedi jalayile",
+        "bidi jalaile",
+        "beedi",
+        "bidi",
+        "beedi jalaile jigar se piya"
+      ],
+      "explanation": "Sung by Sukhwinder Singh, Sunidhi Chauhan and others, music by Vishal Bhardwaj, lyrics by Gulzar, from Omkara, 2006.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Namak Ishq Ka",
+        "Dhoom Machale",
+        "Nach Baliye"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l043",
+      "topic": "music",
+      "question": "Translated word for word: \"Because only you are, now only you are, life now only you are\". Name the song.",
+      "answer": "Tum Hi Ho",
+      "accept": [
+        "tum hi ho",
+        "tumhi ho",
+        "ab tum hi ho"
+      ],
+      "explanation": "Sung by Arijit Singh, music and lyrics by Mithoon, from Aashiqui 2, 2013.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Sun Raha Hai Na Tu",
+        "Channa Mereya",
+        "Tujhe Bhula Diya"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208l044",
+      "topic": "music",
+      "question": "Translated word for word: \"Beloved, the water squirter that you fired at me, then the simple plain girl became a drunkard\". Name the song.",
+      "answer": "Balam Pichkari",
+      "accept": [
+        "balam pichkari",
+        "balam pichkari jo tune mujhe maari",
+        "balam pichkari jo tune mujhe mari"
+      ],
+      "explanation": "Sung by Vishal Dadlani and Shalmali Kholgade, music by Pritam, lyrics by Amitabh Bhattacharya, from Yeh Jawaani Hai Deewani, 2013.",
+      "difficulty": 2,
+      "created": "2026-12-08",
+      "distractors": [
+        "Badtameez Dil",
+        "Holi Khele Raghuveera",
+        "Gallan Goodiyaan"
+      ],
+      "themes": [
+        "lost_in_translation"
+      ]
+    },
+    {
+      "id": "q1208c001",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This film shares its name with the maze built into the upper floors of Lucknow's Bara Imambara, a tangle of passages with 489 identical doorways.",
+        "It is a remake of the 1993 Malayalam hit Manichitrathazhu, which had already been remade in Kannada as Apthamitra and in Tamil as Chandramukhi, with Rajinikanth.",
+        "Priyadarshan's 2007 horror comedy stars Akshay Kumar as a psychiatrist and Vidya Balan as Avni, who comes to believe she is the vengeful dancer Manjulika."
+      ],
+      "answer": "Bhool Bhulaiyaa",
+      "accept": [
+        "bhool bhulaiyaa",
+        "bhool bhulaiya",
+        "bhool bhulaiyan",
+        "bhul bhulaiya",
+        "bhulbhulaiya",
+        "bhool bhulaiyya",
+        "bhool bhulaiyaa 2007",
+        "bhoolbhulaiyaa"
+      ],
+      "explanation": "Bhool Bhulaiyaa (2007), named like the Bara Imambara's labyrinth, is Priyadarshan's Hindi remake of Fazil's Manichitrathazhu, after Apthamitra and Chandramukhi, with Akshay Kumar's psychiatrist curing Vidya Balan's Avni of Manjulika.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c002",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This film character is played by the Tamil actor Sathyaraj, who also played the heroine's father in Chennai Express.",
+        "Born into a family that has always served the royals, he commands the royal guard of the kingdom of Mahishmati and is bound by an oath to serve its throne.",
+        "At the end of the first Baahubali film in 2015 he reveals that he killed Amarendra Baahubali, and audiences waited nearly two years to find out why."
+      ],
+      "answer": "Kattappa",
+      "accept": [
+        "kattappa",
+        "katappa",
+        "kattapa",
+        "katapa",
+        "kattappa mama",
+        "karikala kattappa"
+      ],
+      "explanation": "Kattappa, played by Sathyaraj, is Mahishmati's oath-bound guard commander whose confession at the end of Baahubali: The Beginning (2015) left India asking why he killed Baahubali until the sequel in April 2017.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c003",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This TV show grew out of a weekly humour column that a Gujarati writer began in the magazine Chitralekha in 1971.",
+        "Its hero, Jethalal, runs an electronics shop and lives in Mumbai's Gokuldham Society with his wife Daya, forever getting into scrapes with his neighbours.",
+        "Dilip Joshi plays Jethalal in this Sony SAB sitcom, on air since 2008 and past four thousand episodes, whose title speaks of a writer's upside-down spectacles."
+      ],
+      "answer": "Taarak Mehta Ka Ooltah Chashmah",
+      "accept": [
+        "taarak mehta ka ooltah chashmah",
+        "tarak mehta ka ooltah chashmah",
+        "taarak mehta ka ulta chashma",
+        "tarak mehta ka ulta chashma",
+        "tarak mehta ka oolta chashma",
+        "taarak mehta ka oolta chashma",
+        "tmkoc",
+        "taarak mehta",
+        "tarak mehta",
+        "taarak mehta ka ooltah chashma"
+      ],
+      "explanation": "Taarak Mehta Ka Ooltah Chashmah, based on Tarak Mehta's Chitralekha column Duniya Ne Undha Chashma, has run on Sony SAB since July 2008, with Dilip Joshi as Jethalal Gada of Gokuldham Society.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c004",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This weekly radio programme first went on air in December 1952. It was recorded at a studio in Bombay, and its tapes were then flown to Colombo to be broadcast.",
+        "Beamed into India from Radio Ceylon, it counted down the most popular Hindi film songs, and its first year-end topper was Lata Mangeshkar's Yeh Zindagi Usi Ki Hai from Anarkali.",
+        "Named after a toothpaste, it was hosted for over forty years by Ameen Sayani, who greeted listeners with Behno aur bhaiyo."
+      ],
+      "answer": "Binaca Geetmala",
+      "accept": [
+        "binaca geetmala",
+        "binaca geet mala",
+        "binaca geetmaala",
+        "geetmala",
+        "geet mala",
+        "binaca",
+        "cibaca geetmala",
+        "cibaca sangeetmala",
+        "colgate cibaca geetmala",
+        "colgate cibaca sangeetmala"
+      ],
+      "explanation": "Binaca Geetmala, recorded in Bombay and broadcast from Radio Ceylon from December 1952, counted down Hindi film hits, was named after Binaca toothpaste and was hosted by Ameen Sayani until 1994.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c005",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This television series opened with the Rig Veda's Hymn of Creation, chanted in Sanskrit and then sung in Hindi, with the Hindi part beginning Srishti se pehle sat nahin tha.",
+        "Shyam Benegal made its 53 episodes for Doordarshan in 1988 and 1989, telling some five thousand years of Indian history, with Om Puri as the narrator.",
+        "Roshan Seth plays Jawaharlal Nehru in this series, which is based on Nehru's book The Discovery of India, and whose title means the same in Hindi."
+      ],
+      "answer": "Bharat Ek Khoj",
+      "accept": [
+        "bharat ek khoj",
+        "bharat ek khoj serial",
+        "bharat: ek khoj",
+        "bharat ek khoj tv series",
+        "bharat ek khoj doordarshan"
+      ],
+      "explanation": "Bharat Ek Khoj, Shyam Benegal's 53-episode Doordarshan series of 1988 to 1989 based on Nehru's The Discovery of India, opened with the Nasadiya Sukta and was narrated by Om Puri, with Roshan Seth as Nehru.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c006",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "Sridevi's 1989 film Chaalbaaz, in which she plays twin sisters called Anju and Manju, was a loose remake of this film.",
+        "Ramesh Sippy made it three years before Sholay, from a Salim and Javed script that turned the twin brothers of Dilip Kumar's Ram Aur Shyam into twin sisters.",
+        "Hema Malini won the Filmfare award for Best Actress for playing both twins, a timid heiress bullied by her aunt and a feisty street performer."
+      ],
+      "answer": "Seeta Aur Geeta",
+      "accept": [
+        "seeta aur geeta",
+        "sita aur gita",
+        "sita aur geeta",
+        "seeta aur gita",
+        "seeta or geeta",
+        "sita or gita",
+        "seeta aur geetha",
+        "sita aur geetha"
+      ],
+      "explanation": "Seeta Aur Geeta (1972), Ramesh Sippy's Salim-Javed film that recast Ram Aur Shyam's twins as sisters, won Hema Malini the Filmfare Best Actress award and was loosely remade as Sridevi's Chaalbaaz.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c007",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This first name belonged to the composer nicknamed Pancham, the only son of S. D. Burman.",
+        "In Yash Chopra's 1993 thriller Darr, Shah Rukh Khan's obsessive lover with this name stalks Juhi Chawla's Kiran.",
+        "Shah Rukh Khan's heroes in Kuch Kuch Hota Hai, Kabhi Khushi Kabhie Gham and Chennai Express share this first name, and in Dil To Pagal Hai he says it and adds, naam toh suna hoga."
+      ],
+      "answer": "Rahul",
+      "accept": [
+        "rahul",
+        "raahul",
+        "rahul dev",
+        "rahul raichand",
+        "rahul khanna",
+        "rahul mehra"
+      ],
+      "explanation": "Rahul was R. D. Burman's first name, and Shah Rukh Khan's character name in Darr, Dil To Pagal Hai, Kuch Kuch Hota Hai, Kabhi Khushi Kabhie Gham and Chennai Express.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c008",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This title character of an 1899 Urdu novel by Mirza Hadi Ruswa is a girl called Ameeran who grows up to be a celebrated poet and courtesan of Lucknow.",
+        "For the 1981 film, the composer Khayyam had Asha Bhosle sing its ghazals at a lower pitch than she was used to, and she won a National Award for Dil Cheez Kya Hai.",
+        "Rekha won the National Award for Best Actress in the title role of Muzaffar Ali's film, and Aishwarya Rai played the same role in a new film version in 2006."
+      ],
+      "answer": "Umrao Jaan",
+      "accept": [
+        "umrao jaan",
+        "umrao jan",
+        "umrao jaan ada",
+        "umrao jaan adaa",
+        "umrao",
+        "umraojaan"
+      ],
+      "explanation": "Umrao Jaan, Mirza Hadi Ruswa's 1899 Lucknow courtesan-poet, was played by Rekha in Muzaffar Ali's 1981 film, with Khayyam's ghazals sung low by Asha Bhosle, and by Aishwarya Rai in J. P. Dutta's 2006 film.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c009",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "These three letters stand for a place in Karnataka whose British-run mines were powered from 1902 by electricity carried about 140 kilometres from the Shivanasamudra falls.",
+        "In a 2018 Kannada film named after this place, a boy who promised his dying mother he would become rich and powerful grows up in Bombay, then goes into its mines to kill their heir.",
+        "Yash plays Rocky in these blockbuster Kannada films, and Chapter 2, released in 2022 with Sanjay Dutt as the villain Adheera, earned about twelve hundred crore rupees worldwide."
+      ],
+      "answer": "KGF",
+      "accept": [
+        "kgf",
+        "k g f",
+        "k.g.f",
+        "k.g.f.",
+        "kolar gold fields",
+        "kgf chapter 1",
+        "kgf chapter 2",
+        "kgf chapter one",
+        "kgf chapter two"
+      ],
+      "explanation": "KGF, the Kolar Gold Fields, got hydroelectric power from Shivanasamudra in 1902 and gave its name to Prashanth Neel's KGF films, in which Yash's Rocky rises from Bombay's streets to rule the mines.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c010",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In Yeh Jo Hai Zindagi, the 1984 Doordarshan sitcom, this actor played a different character in nearly every episode.",
+        "In Main Hoon Na he plays Professor Rasai, who sprays his students with spit as he lectures, and in Kal Ho Naa Ho he plays Karshan Bhai Patel.",
+        "He played the mischievous Indravadan, forever teasing his snobbish wife Maya, in the TV comedy Sarabhai vs Sarabhai."
+      ],
+      "answer": "Satish Shah",
+      "accept": [
+        "satish shah",
+        "satish",
+        "satish shaah",
+        "satish sha"
+      ],
+      "explanation": "Satish Shah played a new character in nearly every episode of Yeh Jo Hai Zindagi, the spitting Professor Rasai in Main Hoon Na, Karshan Bhai Patel in Kal Ho Naa Ho and Indravadan in Sarabhai vs Sarabhai.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c011",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This film song turned up in Moulin Rouge, Baz Luhrmann's 2001 musical starring Nicole Kidman, as part of a number called Hindi Sad Diamonds.",
+        "Anu Malik composed it, with words by Sameer, for Rajkumar Santoshi's 1998 film China Gate, a Hindi take on Kurosawa's Seven Samurai.",
+        "Urmila Matondkar makes a special appearance to dance to this Alka Yagnik hit, whose title is one word sung twice."
+      ],
+      "answer": "Chamma Chamma",
+      "accept": [
+        "chamma chamma",
+        "chama chama",
+        "chamma chama",
+        "chamma chamma baje re",
+        "chamma chamma baaje re",
+        "chhamma chhamma"
+      ],
+      "explanation": "Chamma Chamma, Anu Malik's song for China Gate (1998) sung by Alka Yagnik and danced by Urmila Matondkar, was reused in Moulin Rouge! as part of Hindi Sad Diamonds.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c012",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "Beside this musician's tomb in Gwalior stands a tamarind tree, and singers believe that chewing its leaves will improve their voice.",
+        "In the 1952 film Baiju Bawra, Bharat Bhushan's hero grows up vowing revenge on him, and finally beats him in a singing contest before the emperor.",
+        "Legend says a jealous rival got the emperor to order this singer to perform Raag Deepak, and the oil lamps around him lit up by themselves as he sang."
+      ],
+      "answer": "Tansen",
+      "accept": [
+        "tansen",
+        "mian tansen",
+        "miyan tansen",
+        "tan sen"
+      ],
+      "explanation": "Tansen, the legendary singer of Akbar's court, lies buried in Gwalior beside a tamarind tree whose leaves are said to sweeten the voice, is the rival Baiju defeats in the 1952 film Baiju Bawra, and is said to have lit lamps by singing Raag Deepak.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c013",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "When a friend who disliked mangoes pointed out that even a donkey would not eat one, this poet, who adored the fruit, shot back: Of course, donkeys don't eat mangoes.",
+        "Born in Agra, he spent his last years in a haveli in Ballimaran in Old Delhi, and in 1854 became poetry tutor to the last Mughal emperor, Bahadur Shah Zafar.",
+        "Naseeruddin Shah played this Urdu poet in Gulzar's 1988 Doordarshan serial, with ghazals sung by Jagjit Singh and Chitra Singh."
+      ],
+      "answer": "Mirza Ghalib",
+      "accept": [
+        "ghalib",
+        "mirza ghalib",
+        "mirza asadullah khan ghalib",
+        "asadullah khan ghalib",
+        "mirza asadullah baig khan"
+      ],
+      "explanation": "Mirza Ghalib, the mango-loving poet born in Agra, lived his last years in Ballimaran, became Bahadur Shah Zafar's poetry tutor in 1854, and was played by Naseeruddin Shah in Gulzar's 1988 serial.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c014",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "Hugh Rose, a British general who fought against this queen in 1858, wrote in his report that she was the best and bravest of the rebels.",
+        "She was born in Varanasi as Manikarnika, was called Manu as a child, and grew up at the exiled Peshwa Baji Rao the Second's court at Bithoor.",
+        "Most statues of this heroine of 1857 show her on horseback, with her adopted son, Damodar Rao, riding on her back."
+      ],
+      "answer": "Rani Lakshmibai",
+      "accept": [
+        "rani lakshmibai",
+        "lakshmibai",
+        "lakshmi bai",
+        "laxmibai",
+        "laxmi bai",
+        "rani laxmibai",
+        "rani lakshmi bai",
+        "rani of jhansi",
+        "jhansi ki rani",
+        "the rani of jhansi"
+      ],
+      "explanation": "Rani Lakshmibai of Jhansi was called the best and bravest of the rebels by Hugh Rose, was born Manikarnika in Varanasi and raised at Baji Rao II's court in Bithoor, and is usually sculpted on horseback with her adopted son Damodar Rao on her back.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c015",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In February 1952 this hunter was accompanying Princess Elizabeth at the Treetops lodge in Kenya, and wrote in its logbook that she had climbed into the tree a princess and come down the next day a queen.",
+        "Born in Nainital, he tracked man-eating tigers and leopards in the hills of Uttarakhand, and wrote about them in his 1944 book Man-Eaters of Kumaon.",
+        "India's first national park, set up in 1936 in what is now Uttarakhand, was later renamed after this hunter turned conservationist."
+      ],
+      "answer": "Jim Corbett",
+      "accept": [
+        "jim corbett",
+        "corbett",
+        "edward james corbett",
+        "james corbett",
+        "edward jim corbett"
+      ],
+      "explanation": "Jim Corbett was at Treetops in Kenya the night Princess Elizabeth became Queen in 1952, was born in Nainital and wrote Man-Eaters of Kumaon in 1944, and India's first national park, set up in 1936, was renamed after him.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c016",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In 1887 a young clerk from the Agra jail, Abdul Karim, came to serve this monarch, who made him her Munshi, or teacher, and learnt Hindustani from him.",
+        "Though she never set foot in India, an act of the British Parliament in 1876 made her its Empress, a title proclaimed at a grand assembly in Delhi on the first day of 1877.",
+        "Mumbai's great Gothic railway terminus was named after this British queen to mark her Golden Jubilee, and Kolkata's white marble memorial also bears her name."
+      ],
+      "answer": "Queen Victoria",
+      "accept": [
+        "queen victoria",
+        "victoria",
+        "empress victoria",
+        "alexandrina victoria"
+      ],
+      "explanation": "Queen Victoria learnt Hindustani from her Munshi, Abdul Karim, became Empress of India in 1876 without ever visiting the country, and gave her name to Bombay's Victoria Terminus and Kolkata's Victoria Memorial.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c017",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In February 1959 this preacher landed in New Delhi for a five-week tour of India, and told reporters: To other countries I may go as a tourist, but to India I come as a pilgrim.",
+        "He led the year-long bus boycott in Montgomery, Alabama, that began after Rosa Parks refused to give up her seat, and he won the Nobel Peace Prize in 1964.",
+        "This American civil rights leader was born Michael, but when he was five his father renamed them both after the German monk who launched the Protestant Reformation."
+      ],
+      "answer": "Martin Luther King Jr.",
+      "accept": [
+        "martin luther king",
+        "martin luther king jr",
+        "martin luther king junior",
+        "mlk",
+        "dr king",
+        "martin luther king jr.",
+        "dr martin luther king"
+      ],
+      "explanation": "Martin Luther King Jr. came to India as a pilgrim in 1959, led the Montgomery bus boycott after Rosa Parks's arrest, won the 1964 Nobel Peace Prize, and was renamed from Michael after Martin Luther following his father's 1934 trip to Germany.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c018",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This writer's 1908 Letter to a Hindu, sent to an Indian revolutionary, urged Indians to win freedom through love and peaceful resistance rather than violence, and Gandhi translated it into Gujarati.",
+        "Gandhi said this writer's book The Kingdom of God Is Within You overwhelmed him, and in 1910 Gandhi's community farm in the Transvaal was named in his honour.",
+        "This Russian count wrote the novels War and Peace and Anna Karenina."
+      ],
+      "answer": "Leo Tolstoy",
+      "accept": [
+        "tolstoy",
+        "leo tolstoy",
+        "lev tolstoy",
+        "count tolstoy",
+        "count leo tolstoy",
+        "lev nikolayevich tolstoy"
+      ],
+      "explanation": "Leo Tolstoy, author of War and Peace and Anna Karenina, wrote A Letter to a Hindu in 1908, which Gandhi translated into Gujarati, and Gandhi's Tolstoy Farm in the Transvaal, set up in 1910, was named after him.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c019",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This place is known locally as Gharapuri, the city of caves, and has been a UNESCO World Heritage Site since 1987.",
+        "Visitors reach it by ferry from the Gateway of India, then take a little toy train from the jetty and climb about 120 steep steps to the main cave.",
+        "The Portuguese named this island after a huge stone elephant that marked its landing place, a statue that now stands in Mumbai's Jijamata Udyan."
+      ],
+      "answer": "Elephanta Caves",
+      "accept": [
+        "elephanta caves",
+        "elephanta",
+        "elephanta island",
+        "elephanta cave",
+        "elephanta caves mumbai"
+      ],
+      "explanation": "The Elephanta Caves, on the island known locally as Gharapuri, are reached by ferry from the Gateway of India, a toy train and 120 steps, and the island takes its Portuguese name from a stone elephant that now stands in Mumbai's Jijamata Udyan.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c020",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "A huge round boulder in this town, perched on a slope as if about to roll, defied a British governor who tried to shift it with seven elephants in 1908, and is nicknamed Krishna's butter ball.",
+        "Sailors long knew this place as the Seven Pagodas, and its giant open-air rock carving is called Arjuna's Penance, or the Descent of the Ganga.",
+        "This seaside town about 60 kilometres south of Chennai hosted India's first Chess Olympiad in 2022."
+      ],
+      "answer": "Mahabalipuram",
+      "accept": [
+        "mahabalipuram",
+        "mamallapuram",
+        "mamallai",
+        "mahabalipuram temples",
+        "mamallapuram temples"
+      ],
+      "explanation": "Mahabalipuram, or Mamallapuram, has Krishna's butter ball, which seven elephants could not move in 1908, was the Seven Pagodas to sailors, holds the great relief of Arjuna's Penance, and hosted the 2022 Chess Olympiad, the first held in India.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c021",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This brand's name joins the Latin word for life to part of the name of an English model village that a chocolate-making family built for its factory workers.",
+        "It was first sold in India in 1948, the year its maker set up its Indian company, and its advertisements promise Tayyari Jeet Ki, the preparation for winning.",
+        "Derek O'Brien hosted the television version of the school quiz contest named after this Cadbury chocolate malt drink, which children stir into milk."
+      ],
+      "answer": "Bournvita",
+      "accept": [
+        "bournvita",
+        "cadbury bournvita",
+        "bournvita quiz contest",
+        "bournvita quiz",
+        "bornvita",
+        "bourn vita",
+        "bournvitta"
+      ],
+      "explanation": "Bournvita takes its name from Cadbury's Bournville village plus vita, came to India in 1948, sells itself with Tayyari Jeet Ki, and named the Bournvita Quiz Contest, which began in 1972 with Hamid Sayani as quizmaster and was later hosted on television by Derek O'Brien.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c022",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This brand is named after an Italian chemist who ran away from home at fourteen to fight under Garibaldi, and whose Milan company later sold a tonic liqueur and a malaria medicine.",
+        "An Italian doctor and an Indian businessman opened its first Indian plant at Thane in the 1960s, and in 1969 the Chauhan family of Parle bought it for about four lakh rupees.",
+        "All over India, people use this brand's name to mean any bottle of packaged drinking water."
+      ],
+      "answer": "Bisleri",
+      "accept": [
+        "bisleri",
+        "bisleri water",
+        "bisleri mineral water",
+        "bisleri international",
+        "bislery",
+        "bislari",
+        "bisleri bottle"
+      ],
+      "explanation": "Bisleri is named after Felice Bisleri, a Garibaldi volunteer turned Milan chemist; Cesari Rossi and Khushroo Suntook brought it to Thane in the 1960s, the Chauhans of Parle bought it in 1969 for 4 lakh rupees, and its name now stands for bottled water in India.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c023",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "The name of this dessert comes from a Persian word for a covered cup, and it is traced to Mughal Delhi, where flavoured milk was packed into metal cones and set in a slurry of ice.",
+        "Unlike ice cream, it is not churned while it freezes, so it comes out dense and melts slowly. The thickened milk is sealed in moulds and packed into a matka of ice and salt.",
+        "Often called the traditional Indian ice cream, it comes in saffron, pistachio, cardamom and mango flavours, and it is sometimes served with falooda."
+      ],
+      "answer": "Kulfi",
+      "accept": [
+        "kulfi",
+        "kulfee",
+        "qulfi",
+        "malai kulfi",
+        "matka kulfi",
+        "kulfi falooda",
+        "kesar pista kulfi"
+      ],
+      "explanation": "Kulfi, from the Persian qulfi or covered cup, goes back to Mughal Delhi; it is slow-cooked milk frozen unchurned in sealed moulds in a matka of ice and salt, which makes it dense and slow to melt.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c024",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "The British added meat to this dish and thickened it with flour and butter, turning it into the soup they called mulligatawny.",
+        "Its name comes from a Sanskrit word meaning juice or essence, and in Kannada it is thili saaru while in Telugu it is chaaru.",
+        "This thin, tangy soup of tamarind, tomato and cumin is mixed with rice in a traditional South Indian meal, alongside sambar."
+      ],
+      "answer": "Rasam",
+      "accept": [
+        "rasam",
+        "tomato rasam",
+        "pepper rasam",
+        "milagu rasam",
+        "lemon rasam",
+        "rasam rice",
+        "rassam"
+      ],
+      "explanation": "Rasam, which the British turned into mulligatawny soup, takes its name from the Sanskrit for juice or essence, is thili saaru in Kannada and chaaru in Telugu, and is eaten with rice in a South Indian meal.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c025",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In Alappuzha in Kerala, a family firm that made this everyday item split in the 1990s into two rival brands, Popy and John's.",
+        "In a Ruskin Bond story, filmed by Vishal Bhardwaj in 2005, a village girl in the hills trades her lucky claw necklace for a blue one, which a greedy shopkeeper played by Pankaj Kapur covets.",
+        "In Shree 420, Raj Kapoor and Nargis share one in the rain as they sing Pyar Hua Iqrar Hua."
+      ],
+      "answer": "Umbrella",
+      "accept": [
+        "umbrella",
+        "umbrellas",
+        "chhatri",
+        "chatri",
+        "chhata",
+        "chhatta",
+        "brolly",
+        "kode",
+        "kuda",
+        "kudai",
+        "blue umbrella",
+        "the blue umbrella"
+      ],
+      "explanation": "Umbrellas made Alappuzha's St George firm, which split into Popy and John's; Ruskin Bond's The Blue Umbrella became Vishal Bhardwaj's 2005 film with Pankaj Kapur; and Raj Kapoor and Nargis share one in Shree 420's Pyar Hua Iqrar Hua.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c026",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In 1895, the wife of a Japanese incense-stick maker, Eiichiro Ueyama, is said to have given this product its lasting shape after seeing a snake lying curled up.",
+        "It was first made with pyrethrum, a powder from a kind of chrysanthemum, and one usually smoulders slowly for seven to twelve hours.",
+        "In India the Tortoise brand sold it with the slogan Kachhua Jalao, Machchar Bhagao."
+      ],
+      "answer": "Mosquito coil",
+      "accept": [
+        "mosquito coil",
+        "mosquito coils",
+        "mosquito repellent coil",
+        "mosquito repellant coil",
+        "coil",
+        "machhar coil",
+        "machchar coil",
+        "mosquito agarbatti"
+      ],
+      "explanation": "The mosquito coil got its spiral from Yuki Ueyama's idea of 1895, was first made with pyrethrum, smoulders for seven to twelve hours, and in India was sold by Bombay Chemicals as Tortoise with the slogan Kachhua Jalao, Machchar Bhagao.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c027",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This comic-book hero crashes in the jungle of an Indian princely state called Gaipajama, saves a sick elephant, and helps its maharaja against a gang of opium smugglers.",
+        "He is meant to be a newspaper reporter but is almost never seen delivering a story, and he lives at Marlinspike Hall with a retired sea captain whose favourite curse is billions of blue blistering barnacles.",
+        "Hergé's quiff-haired young Belgian reporter goes everywhere with his white fox terrier, Snowy."
+      ],
+      "answer": "Tintin",
+      "accept": [
+        "tintin",
+        "tin tin",
+        "the adventures of tintin",
+        "adventures of tintin",
+        "tintin comics",
+        "tantan"
+      ],
+      "explanation": "In Cigars of the Pharaoh, Tintin crashes in the Indian state of Gaipajama and helps its maharaja; Hergé's reporter rarely files a story, lives at Marlinspike Hall with Captain Haddock, and travels with Snowy.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c028",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This comic-book teenager first appeared in 1941, and for decades he drove an old Ford Model T called Betsy.",
+        "Zoya Akhtar's 2023 Netflix musical about him and his gang, set in a 1960s Indian hill town, launched Agastya Nanda, Suhana Khan and Khushi Kapoor.",
+        "In his hometown of Riverdale he can never choose between Betty, the girl next door, and the rich Veronica Lodge, while his best friend Jughead looks on."
+      ],
+      "answer": "Archie",
+      "accept": [
+        "archie",
+        "archie andrews",
+        "archie comics",
+        "the archies",
+        "archies",
+        "archie comic"
+      ],
+      "explanation": "Archie Andrews, the red-haired Riverdale teenager of Archie Comics since 1941, drove a Model T called Betsy, is torn between Betty and Veronica, and became Zoya Akhtar's The Archies in 2023 with Agastya Nanda in the title role.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c029",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This cricket tie-breaker was first used in 1991, when the minor county Hertfordshire knocked first-class Derbyshire out of a one-day cup.",
+        "Five bowlers from each side aim at stumps with no batsman in front of them, and the side that hits more often wins. In 2008 the ICC chose a one-over eliminator instead.",
+        "After India and Pakistan tied at Durban in the 2007 World Twenty20, Sehwag, Harbhajan Singh and Robin Uthappa all hit the stumps in this, and Pakistan's bowlers missed every time."
+      ],
+      "answer": "Bowl-out",
+      "accept": [
+        "bowl-out",
+        "bowl out",
+        "bowlout",
+        "the bowl-out",
+        "the bowl out",
+        "bowl-out tie-breaker"
+      ],
+      "explanation": "The bowl-out, first used when Hertfordshire beat Derbyshire in the 1991 NatWest Trophy, had bowlers aim at unguarded stumps; India won the famous one against Pakistan at Durban in 2007 by 3-0, and a one-over eliminator replaced it from 2009.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c030",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In 2020 Srinivasa Gowda of Moodabidri was hailed as India's Usain Bolt after a run in this traditional sport, and the sports minister offered him a trial with the Sports Authority of India.",
+        "It is held on the Karnataka coast from about November to March, on tracks of slushy paddy field, and local Tuluva landlords and households have long sponsored it.",
+        "Rishab Shetty's hero in Kantara is introduced winning this race, sprinting through the mud behind a pair of buffaloes."
+      ],
+      "answer": "Kambala",
+      "accept": [
+        "kambala",
+        "kambla",
+        "kambalam",
+        "kambala race",
+        "kambala buffalo race"
+      ],
+      "explanation": "Kambala, the buffalo race of coastal Karnataka's Tulu Nadu run in slushy paddy fields from November to March, made jockey Srinivasa Gowda India's Usain Bolt in 2020 and introduces the hero of Rishab Shetty's Kantara.",
+      "created": "2026-12-08"
+    },
+    {
+      "id": "q1208c031",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "The Government of India set up this company in 1953 to make lathes and other heavy equipment for factories, and it later made tractors as well.",
+        "In 1961 it opened a factory in Bangalore with Japan's Citizen, and Prime Minister Nehru released its first hand-wound wristwatches.",
+        "Its most popular watch was the Janata, and Indians wore its watches for decades until its watch division shut in 2016."
+      ],
+      "answer": "HMT",
+      "accept": [
+        "hmt",
+        "h m t",
+        "hmt watches",
+        "hmt watch",
+        "hindustan machine tools",
+        "hindustan machine tools limited",
+        "hmt janata"
+      ],
+      "explanation": "HMT, or Hindustan Machine Tools, was founded in 1953, later made tractors, and from 1961 made watches in Bangalore with Citizen, the first released by Nehru and the Janata the best loved, until its watch division closed in 2016.",
+      "created": "2026-12-08"
     }
   ]
 };
