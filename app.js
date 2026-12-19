@@ -722,6 +722,114 @@ function resetPlayerSeen(name) {
   updatePartyHint();
 }
 
+// ----- Moving play history between devices (copy on one, paste on the other) -----
+// Message: "Family Quiz play history (N players)" + newline + HISTORY_TAG + JSON
+// {name: "prefix:abcdef...;prefix2:ghi..."}. IDs are grouped by everything but their last
+// three characters, so each ID costs three characters; IDs are letters and digits only.
+const HISTORY_TAG = 'FQHISTORY1 ';
+
+function allStoredPlayerNames() {
+  const names = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith(PLAYER_KEY_PREFIX)) names.push(k.slice(PLAYER_KEY_PREFIX.length));
+  }
+  return names.sort();
+}
+
+function packIds(ids) {
+  const groups = {};
+  for (const id of ids) {
+    if (!/^[A-Za-z0-9]{4,}$/.test(id)) continue;
+    const p = id.slice(0, -3);
+    (groups[p] = groups[p] || []).push(id.slice(-3));
+  }
+  return Object.keys(groups).sort().map(p => p + ':' + groups[p].sort().join('')).join(';');
+}
+
+function unpackIds(s) {
+  const out = [];
+  for (const part of String(s || '').split(';')) {
+    const i = part.indexOf(':');
+    if (i < 1) continue;
+    const p = part.slice(0, i), body = part.slice(i + 1);
+    if (!/^[A-Za-z0-9]+$/.test(p) || body.length % 3 || !/^[A-Za-z0-9]*$/.test(body)) continue;
+    for (let j = 0; j < body.length; j += 3) out.push(p + body.slice(j, j + 3));
+  }
+  return out;
+}
+
+function buildHistoryMessage() {
+  const data = {};
+  for (const name of allStoredPlayerNames()) {
+    const packed = packIds([...loadPlayerSeen(name)]);
+    if (packed) data[name] = packed;
+  }
+  const n = Object.keys(data).length;
+  return { n, text: `Family Quiz play history (${n} players)\n${HISTORY_TAG}${JSON.stringify(data)}` };
+}
+
+// Returns {players, added: [[name, count], ...], newPlayers: [...]} or throws.
+function importHistoryMessage(text) {
+  const at = String(text || '').indexOf(HISTORY_TAG.trim());
+  if (at < 0) throw new Error('That does not look like a play history message.');
+  const json = String(text).slice(at + HISTORY_TAG.trim().length).trim();
+  let data;
+  try { data = JSON.parse(json); } catch (e) { throw new Error('The message seems cut off. Copy the whole thing and try again.'); }
+  if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('That does not look like a play history message.');
+  const before = new Set(allStoredPlayerNames());
+  const added = [], newPlayers = [];
+  for (const [rawName, packed] of Object.entries(data)) {
+    const name = String(rawName).trim().toLowerCase();
+    if (!name) continue;
+    const ids = unpackIds(packed);
+    if (!ids.length) continue;
+    const set = loadPlayerSeen(name);
+    const n0 = set.size;
+    ids.forEach(id => set.add(id));
+    if (set.size > n0 || !before.has(name)) savePlayerSeenSet(name, set);
+    if (!before.has(name)) newPlayers.push(name);
+    added.push([name, set.size - n0]);
+  }
+  state.partySeen = loadAllPlayersSeen();
+  updatePartyHint();
+  return { players: added.length, added, newPlayers };
+}
+
+function wireHistoryTransfer() {
+  const shareBtn = $('#history-share-btn'), importBtn = $('#history-import-btn');
+  if (!shareBtn || !importBtn) return;
+  shareBtn.addEventListener('click', async () => {
+    const msg = $('#history-share-msg');
+    const { n, text } = buildHistoryMessage();
+    if (!n) { msg.textContent = 'No play history on this device yet.'; return; }
+    try {
+      if (navigator.share) { await navigator.share({ text }); msg.textContent = `Shared the history of ${n} players.`; return; }
+    } catch (e) {
+      if (e && e.name === 'AbortError') { msg.textContent = 'Sharing cancelled.'; return; }
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      msg.textContent = `Copied the history of ${n} players. Paste it into a message to yourself.`;
+    } catch (e) {
+      $('#history-paste').value = text;
+      msg.textContent = 'Could not copy automatically: the history is in the box below. Select it all and copy it.';
+    }
+  });
+  importBtn.addEventListener('click', () => {
+    const msg = $('#history-import-msg');
+    try {
+      const r = importHistoryMessage($('#history-paste').value);
+      const gained = r.added.filter(([, c]) => c > 0).map(([n, c]) => `${n} +${c}`);
+      msg.textContent = (gained.length ? 'Added: ' + gained.join(', ') + '.' : 'Nothing new: this device already had all of it.')
+        + (r.newPlayers.length ? ' New on this device: ' + r.newPlayers.join(', ') + '.' : '');
+      $('#history-paste').value = '';
+    } catch (e) {
+      msg.textContent = e.message;
+    }
+  });
+}
+
 // One-time migration from the old whole-party storage scheme to per-player.
 // Old keys: `quiz_seen_alice|bob|carol`  →  individual `quiz_player_seen_alice`, etc.
 function migrateLegacyHistoryKeys() {
@@ -2511,6 +2619,7 @@ function init() {
   });
   $('#stl-mode').addEventListener('change', e => setStlMode(e.target.checked));
   $('#young-mode').addEventListener('change', e => setYoungMode(e.target.checked));
+  wireHistoryTransfer();
 
   $('#voice-select').addEventListener('change', e => {
     const v = getAllVoices().find(x => x.voiceURI === e.target.value);

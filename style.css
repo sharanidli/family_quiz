@@ -632,3 +632,8 @@ button.pulse {
   .round-row select, .round-row input { grid-column: 1 / -1; max-width: none; }
   .controls button { min-width: 0; flex: 1 1 45%; }
 }
+
+/* Move play history between devices (Settings) */
+.history-transfer { margin: 0.8rem 0 0.4rem; }
+.history-transfer summary { cursor: pointer; color: var(--gold); }
+.history-transfer textarea { width: 100%; box-sizing: border-box; margin: 0.5rem 0 0.3rem; font-size: 0.8rem; }
