@@ -15296,7 +15296,7 @@ window.QUESTIONS_DATA = {
         "south_india",
         "personalities"
       ],
-      "question": "AIADMK Tamil Nadu CM; protégée of MGR; CM five times between 1991 and 2016. Honorific 'Amma'.",
+      "question": "AIADMK Tamil Nadu CM; protégée of MGR; CM six times between 1991 and 2016. Honorific 'Amma'.",
       "answer": "J Jayalalithaa",
       "accept": [
         "jayalalithaa",
