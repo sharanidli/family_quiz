@@ -41573,7 +41573,7 @@ window.QUESTIONS_DATA = {
       "topic": "connect",
       "connect": true,
       "clues": [
-        "It began in a Himalayan district of the newly-carved hill state, where villagers who had been denied ash trees for their own farm tools discovered the same forest had been auctioned to a distant sports-goods firm.",
+        "It began in a Himalayan district of the newly-carved hill state, where villagers who had been denied ash trees for their own farm tools discovered the same forest had been allotted to a distant sports-goods firm.",
         "Its defining moment came in 1974 at Reni village, when Gaura Devi led the women of the hamlet to physically place their bodies between the axes and the trunks while the men had been lured away.",
         "The name of this Gandhian ecological movement means 'to cling' or 'to embrace' — a reference to the tactic of hugging the trees, later a global symbol of grassroots environmentalism."
       ],
@@ -41610,7 +41610,7 @@ window.QUESTIONS_DATA = {
       "connect": true,
       "clues": [
         "A young British woman comes to Delhi to make a documentary about the revolutionaries her grandfather, a colonial jailer, once guarded, and casts a group of aimless college friends to play them.",
-        "Directed by Rakeysh Omprakash Mehra and released on Republic Day 2006, its A.R. Rahman soundtrack and candlelight-vigil scenes became a touchstone for a generation of urban Indian youth.",
+        "Rakeysh Omprakash Mehra directed it, and after its release on Republic Day 2006 its A.R. Rahman soundtrack and candlelight-vigil scenes became a touchstone for a generation of urban Indian youth.",
         "Aamir Khan's character plays Chandrashekhar Azad in the film-within-the-film; the title means 'colour me in the hue of spring,' evoking the martyrdom of Bhagat Singh."
       ],
       "answer": "Rang De Basanti (2006)",
@@ -41699,7 +41699,7 @@ window.QUESTIONS_DATA = {
       "topic": "connect",
       "connect": true,
       "clues": [
-        "The fourth Sikh Guru, Ram Das, founded the pool around which it was built, and the fifth Guru, Arjan, deliberately set the shrine lower than its surroundings so that worshippers must descend to reach it.",
+        "The fourth Sikh Guru, Ram Das, founded the pool in the middle of which it was built, and the fifth Guru, Arjan, deliberately set the shrine lower than its surroundings so that worshippers must descend to reach it.",
         "It sits in the centre of a sacred tank called the Amrit Sarovar, the 'Pool of Nectar,' which gives the surrounding city its name.",
         "Guru Arjan installed the Adi Granth here in 1604; its gilded upper storeys, added by Maharaja Ranjit Singh, give this Amritsar shrine its popular English name."
       ],
@@ -41864,7 +41864,7 @@ window.QUESTIONS_DATA = {
       "connect": true,
       "clues": [
         "A government road inspector began it secretly in 1957 on protected forest land where no building was allowed, working alone in his spare time for eighteen years.",
-        "He built winding courtyards, waterfalls and thousands of figures entirely from industrial and household waste — broken bangles, ceramic shards, tiles and discarded electrical fittings.",
+        "He built winding courtyards, waterfalls and thousands of figures mostly from industrial and household waste — broken bangles, ceramic shards, tiles and discarded electrical fittings.",
         "When officials finally discovered the illegal 12-acre creation in 1975 they chose to protect it; Nek Chand's Rock Garden is now Chandigarh's most visited site."
       ],
       "answer": "Rock Garden of Chandigarh",
@@ -53011,14 +53011,14 @@ window.QUESTIONS_DATA = {
       "clues": [
         "In this 2012 film Amitabh Bachchan has a cameo as a fellow passenger on a flight to New York, a part played by Ajith Kumar in the Tamil version.",
         "Its heroine, a Pune homemaker who sells laddoos from home, is teased by her husband and daughter for her pronunciation, and secretly joins a four-week conversation class in New York.",
-        "Directed by Gauri Shinde, it marked Sridevi's return to acting after fifteen years, as Shashi Godbole."
+        "Directed by Gauri Shinde, it marked Sridevi's return to films after fifteen years, as Shashi Godbole."
       ],
       "answer": "English Vinglish",
       "accept": [
         "english vinglish",
         "english winglish"
       ],
-      "explanation": "English Vinglish, Gauri Shinde's 2012 film about a laddoo-making homemaker learning English in New York, brought Sridevi back after fifteen years.",
+      "explanation": "English Vinglish, Gauri Shinde's 2012 film about a laddoo-making homemaker learning English in New York, brought Sridevi back to films after fifteen years.",
       "created": "2026-10-27"
     },
     {
