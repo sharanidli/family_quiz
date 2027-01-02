@@ -74534,6 +74534,4196 @@ window.QUESTIONS_DATA = {
       ],
       "explanation": "HMT, or Hindustan Machine Tools, was founded in 1953, later made tractors, and from 1961 made watches in Bangalore with Citizen, the first released by Nehru and the Janata the best loved, until its watch division closed in 2016.",
       "created": "2026-12-08"
+    },
+    {
+      "id": "q0102n001",
+      "topic": "history",
+      "question": "The last Nizam of Hyderabad, once among the richest men in the world, found a huge diamond hidden in the toe of his father's old shoe. Known as the Jacob Diamond, it is far bigger than today's Kohinoor, and the Government of India bought it in 1995. What humble job had the Nizam given it on his desk?",
+      "answer": "Paperweight",
+      "accept": [
+        "paperweight",
+        "paper weight",
+        "a paperweight",
+        "holding down papers",
+        "as a paperweight"
+      ],
+      "explanation": "Mir Osman Ali Khan used the Jacob Diamond, about 185 carats, as a paperweight for years before its value was recognised.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bookend",
+        "Pen stand",
+        "Ashtray"
+      ]
+    },
+    {
+      "id": "q0102n002",
+      "topic": "general",
+      "question": "In 2010 a Hyderabad speciality was reported to be the first meat dish in India to win a Geographical Indication tag, and it was not the biryani. Wheat, lentils and meat are pounded and stirred for hours over a slow fire, and crowds line up for it on Ramzan evenings. Name the dish.",
+      "answer": "Haleem",
+      "accept": [
+        "haleem",
+        "halim",
+        "hyderabadi haleem",
+        "haleem hyderabadi"
+      ],
+      "explanation": "Hyderabadi haleem, a slow-cooked paste of pounded wheat, lentils and meat eaten at iftar, got its GI tag in 2010.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nihari",
+        "Paya",
+        "Korma"
+      ]
+    },
+    {
+      "id": "q0102n003",
+      "topic": "general",
+      "question": "Hyderabad is a long way from any beach. Yet for generations, visitors from all over India have carried home strings of these, which form only under water, hidden inside a living creature. The Nizams adored them, and craftsmen who sort, drill and polish them settled in the city. What are they?",
+      "answer": "Pearls",
+      "accept": [
+        "pearls",
+        "pearl",
+        "moti",
+        "hyderabadi pearls",
+        "pearl necklaces",
+        "pearl strings"
+      ],
+      "explanation": "Hyderabad became the City of Pearls because the Nizams' love of pearls drew traders and drillers there, with many of the finest coming from the Gulf through Basra.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Corals",
+        "Cowrie shells",
+        "Conch bangles"
+      ]
+    },
+    {
+      "id": "q0102n004",
+      "topic": "general",
+      "question": "New IAS officers begin their training in the hills, at Mussoorie. Another service once trained its new officers in the hills too, at Mount Abu. Since 1975 it has sent them to an academy in Hyderabad named after Sardar Patel. Which service?",
+      "answer": "Indian Police Service",
+      "accept": [
+        "indian police service",
+        "ips",
+        "police",
+        "the police",
+        "police service",
+        "indian police"
+      ],
+      "explanation": "IPS officers train at the Sardar Vallabhbhai Patel National Police Academy, which moved from Mount Abu to Hyderabad in 1975.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Indian Forest Service",
+        "Indian Foreign Service",
+        "Indian Revenue Service"
+      ]
+    },
+    {
+      "id": "q0102n005",
+      "topic": "general",
+      "question": "At Hyderabad weddings, the dessert is often double ka meetha, golden slices fried in ghee and soaked in saffron syrup. The word double comes from the old household name for something that puffs up as it bakes. So what are those slices made of?",
+      "answer": "Bread",
+      "accept": [
+        "bread",
+        "double roti",
+        "doubleroti",
+        "white bread",
+        "milk bread",
+        "bread slices",
+        "sliced bread",
+        "pav",
+        "dabal roti"
+      ],
+      "explanation": "The name comes from double roti, the everyday Hindi term for leavened bread, usually explained by the way it swells up in the oven.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Paneer",
+        "Sponge cake",
+        "Puff pastry"
+      ]
+    },
+    {
+      "id": "q0102n006",
+      "topic": "history",
+      "question": "Near India Gate in Delhi stands a palace shaped like a butterfly, designed by Edwin Lutyens in the 1920s for one of India's richest princes. Since the 1970s the government has used it for state banquets, and it is where Indian Prime Ministers hold talks with visiting presidents. What is the building called?",
+      "answer": "Hyderabad House",
+      "accept": [
+        "hyderabad house",
+        "hyderabad bhavan"
+      ],
+      "explanation": "Lutyens designed Hyderabad House for the last Nizam, and the Ministry of External Affairs took it over in 1974 for banquets and meetings with foreign leaders.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Baroda House",
+        "Patiala House",
+        "Bikaner House"
+      ]
+    },
+    {
+      "id": "q0102n007",
+      "topic": "business",
+      "question": "The fruit biscuits that people carry home from Hyderabad come from a bakery opened in 1953 by Khanchand Ramnani, a Sindhi who had moved to India after Partition. He named his shop after the city he had left behind. Which city?",
+      "answer": "Karachi",
+      "accept": [
+        "karachi",
+        "karachi bakery"
+      ],
+      "explanation": "Karachi Bakery, now one of Hyderabad's best-known brands, is named after the founder's old home town in Sindh.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Lahore",
+        "Peshawar",
+        "Sukkur"
+      ]
+    },
+    {
+      "id": "q0102n008",
+      "topic": "books",
+      "question": "A poem found in Indian school textbooks begins by asking, what do you sell, O ye merchants? The poem is set in the bazaars of Hyderabad, the city where the poet was born. In 1947 she also became independent India's first woman governor. Who was she?",
+      "answer": "Sarojini Naidu",
+      "accept": [
+        "sarojini naidu",
+        "naidu",
+        "sarojini",
+        "nightingale of india",
+        "sarojini chattopadhyay"
+      ],
+      "explanation": "In the Bazaars of Hyderabad appeared in Sarojini Naidu's 1912 collection The Bird of Time, and she became governor of the United Provinces in 1947.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Toru Dutt",
+        "Kamala Das",
+        "Mahadevi Varma"
+      ]
+    },
+    {
+      "id": "q0102n009",
+      "topic": "cinema",
+      "question": "Just outside Hyderabad is a place with a railway station where no passenger has ever caught a train, and an airport where no flight has ever taken off. It opened in 1996, and Guinness later named it the largest of its kind in the world. What is this place?",
+      "answer": "Ramoji Film City",
+      "accept": [
+        "ramoji film city",
+        "ramoji",
+        "film city",
+        "ramoji rao film city",
+        "ramoji studios",
+        "a film studio",
+        "film studio"
+      ],
+      "explanation": "The station and the airport are permanent sets at Ramoji Film City, which Guinness recognised in 2005 as the largest film studio complex in the world.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Innovative Film City",
+        "Noida Film City",
+        "Annapurna Studios"
+      ]
+    },
+    {
+      "id": "q0102n010",
+      "topic": "cinema",
+      "question": "A photographer's son from Hyderabad made his first film at twelve, with a camera his father gave him. He was a second cousin of Guru Dutt. After hundreds of advertising films and documentaries, he gave Shabana Azmi her first release, Ankur. In 1988 his Bharat Ek Khoj, drawn from Nehru's book, came to Doordarshan. Who was he?",
+      "answer": "Shyam Benegal",
+      "accept": [
+        "shyam benegal",
+        "benegal",
+        "shyam"
+      ],
+      "explanation": "Shyam Benegal, born in Hyderabad State in 1934, set his first feature, Ankur, in the countryside he knew there, and went on to make Manthan, Mandi and Bharat Ek Khoj.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Govind Nihalani",
+        "Basu Chatterjee",
+        "Saeed Mirza"
+      ]
+    },
+    {
+      "id": "q0102n011",
+      "topic": "general",
+      "question": "In 1999 Madhuri Dixit came to Hyderabad to inaugurate a small museum called Cinema Ghar. Its owner had painted cinema hoardings in Bombay as a young man, and he was so taken with Madhuri that he made a whole film as a tribute to her. Who was he?",
+      "answer": "M F Husain",
+      "accept": [
+        "m f husain",
+        "mf husain",
+        "husain",
+        "hussain",
+        "m f hussain",
+        "mf hussain",
+        "maqbool fida husain",
+        "maqbool fida hussain"
+      ],
+      "explanation": "M F Husain, the painter, set up Cinema Ghar in Hyderabad and directed Madhuri Dixit in Gaja Gamini, released in 2000.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "S H Raza",
+        "Satish Gujral",
+        "Tyeb Mehta"
+      ]
+    },
+    {
+      "id": "q0102n012",
+      "topic": "general",
+      "question": "Between 1994 and 2000, four Indian women were crowned Miss World. Aishwarya Rai was the first and Priyanka Chopra was the last, with Yukta Mookhey just before her. The remaining winner was born in Hyderabad, took the crown in 1997, and also studied drama in London. Who is she?",
+      "answer": "Diana Hayden",
+      "accept": [
+        "diana hayden",
+        "hayden",
+        "diana haydon",
+        "diana heyden"
+      ],
+      "explanation": "Diana Hayden of Hyderabad won Miss World 1997 in the Seychelles, three years after Aishwarya Rai, and also trained in drama in London.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Lara Dutta",
+        "Dia Mirza",
+        "Madhu Sapre"
+      ]
+    },
+    {
+      "id": "q0102n013",
+      "topic": "general",
+      "question": "In Hyderabad, this white marble temple stands on top of a rocky hill, and took ten years to build before opening in 1976. Delhi has a much older temple with the same popular name, near Connaught Place. Mahatma Gandhi inaugurated that one on the condition that everyone be let in. Both are called after the business family that built them. What is the name?",
+      "answer": "Birla Mandir",
+      "accept": [
+        "birla mandir",
+        "birla temple",
+        "birla",
+        "birla mandirs",
+        "birla temples"
+      ],
+      "explanation": "Hyderabad's Birla Mandir is dedicated to Lord Venkateswara, while Delhi's is officially the Laxminarayan Temple.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Dalmia Mandir",
+        "Singhania Mandir",
+        "Bajaj Mandir"
+      ]
+    },
+    {
+      "id": "q0102n014",
+      "topic": "history",
+      "question": "In this Hyderabad museum, a crowd gathers every hour to watch a tiny mechanical man step out of a musical clock and strike the bell. Its other star is a marble woman whose face seems to show through a stone veil. The treasures were collected by a noble family who served the Nizams as prime ministers. Name the museum, which carries their title.",
+      "answer": "Salar Jung Museum",
+      "accept": [
+        "salar jung museum",
+        "salar jung",
+        "salarjung museum",
+        "salarjung",
+        "salar jang museum",
+        "salar jang"
+      ],
+      "explanation": "The Salar Jung Museum grew mainly from the collection of Salar Jung III, and is famous for its musical clock and the Veiled Rebecca.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nizam's Museum",
+        "Asaf Jahi Museum",
+        "Qutb Shahi Museum"
+      ]
+    },
+    {
+      "id": "q0102n015",
+      "topic": "cinema",
+      "question": "In the late 1990s, an engineer came back from America with his savings and shot a film in just 17 days. Mostly in English, it followed an NRI suffering culture shock in Hyderabad, and it ran for months in Bombay. In 2005 he directed Iqbal, about a deaf and mute boy who dreams of bowling for India. Who is he?",
+      "answer": "Nagesh Kukunoor",
+      "accept": [
+        "nagesh kukunoor",
+        "kukunoor",
+        "nagesh",
+        "nagesh kukunur",
+        "kukunur",
+        "nagesh kukunooru"
+      ],
+      "explanation": "Nagesh Kukunoor wrote, directed and starred in Hyderabad Blues, released in India in 1998, and later made Iqbal and Dor.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Dev Benegal",
+        "Kaizad Gustad",
+        "Sudhir Mishra"
+      ]
+    },
+    {
+      "id": "q0102n016",
+      "topic": "cricket",
+      "question": "When India beat England three nil at home in 1993, three spinners played in every Test. Anil Kumble bowled leg spin and Rajesh Chauhan bowled off spin. The third was a left-armer from Hyderabad, so thin that a South African cricketer jokingly nicknamed him Muscles. Who was he?",
+      "answer": "Venkatapathy Raju",
+      "accept": [
+        "venkatapathy raju",
+        "raju",
+        "venkatapati raju",
+        "venkatpathy raju",
+        "venkatpati raju",
+        "venkat raju",
+        "muscles raju"
+      ],
+      "explanation": "Venkatapathy Raju, a slow left-arm spinner who played for Hyderabad, got the nickname Muscles from South Africa's Brian McMillan.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Maninder Singh",
+        "Sunil Joshi",
+        "Nilesh Kulkarni"
+      ]
+    },
+    {
+      "id": "q0102n017",
+      "topic": "general",
+      "question": "Feluda, the Calcutta detective created by Satyajit Ray, was loyal to one brand of cigarette, and it was made in Hyderabad. In the early 1980s the rugged face of its advertisements was a young model who soon became a Hindi film hero. Which brand?",
+      "answer": "Charminar",
+      "accept": [
+        "charminar",
+        "char minar",
+        "charminar cigarettes",
+        "charminar cigarette"
+      ],
+      "explanation": "Charminar cigarettes, made by Vazir Sultan Tobacco of Hyderabad, carried the city's best-known monument as their name and emblem.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_hyd",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Gold Flake",
+        "Panama",
+        "Four Square"
+      ]
+    },
+    {
+      "id": "q0102n018",
+      "topic": "business",
+      "question": "In the 90s, a Delhi schoolchild with very good marks had a reason to carry the report card to this restaurant chain: a free ice cream. The chain grew up in Connaught Place, and its most famous order was the hot chocolate fudge. Which chain?",
+      "answer": "Nirula's",
+      "accept": [
+        "nirula's",
+        "nirulas",
+        "nirula"
+      ],
+      "explanation": "Nirula's gave children free ice cream for good report cards, and its hot chocolate fudge is still a Delhi legend.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Wimpy",
+        "Wenger's",
+        "Keventers"
+      ]
+    },
+    {
+      "id": "q0102n019",
+      "topic": "general",
+      "question": "Opened in the late 70s, this Delhi market stayed cool even in May, because the whole place was air-conditioned and underground. Shoppers went down the steps for electronics, video cassettes and fierce bargaining, and came back up into Connaught Place. Which market?",
+      "answer": "Palika Bazaar",
+      "accept": [
+        "palika bazaar",
+        "palika bazar",
+        "palika",
+        "palika market"
+      ],
+      "explanation": "Palika Bazaar was built beneath Connaught Place in the late 1970s, and the crowds of the 1982 Asian Games made it even more popular.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Chawri Bazaar",
+        "Sadar Bazaar",
+        "Khan Market"
+      ]
+    },
+    {
+      "id": "q0102n020",
+      "topic": "general",
+      "question": "In 1982 a cheerful little elephant became the face of the Asian Games in Delhi. About two years later the city got an amusement park named after him, and a generation of children begged to be taken to his house. What was the elephant's name?",
+      "answer": "Appu",
+      "accept": [
+        "appu",
+        "apu",
+        "appu the elephant",
+        "appu elephant"
+      ],
+      "explanation": "Appu was the mascot of the 1982 Asian Games, and the amusement park at Pragati Maidan was called Appu Ghar, meaning Appu's house.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bholu",
+        "Raja",
+        "Moti"
+      ]
+    },
+    {
+      "id": "q0102n021",
+      "topic": "business",
+      "question": "In the 80s, many Delhi children were sent out with a steel can and a few tokens. At the booth you dropped a token into a machine, held the can under the spout, and out poured the milk. Which brand, set up in 1974 under Operation Flood, ran these booths?",
+      "answer": "Mother Dairy",
+      "accept": [
+        "mother dairy",
+        "motherdairy",
+        "mother dairy milk"
+      ],
+      "explanation": "Mother Dairy opened its first Delhi booths in 1974, and its token milk machines became a daily ritual for families across the city.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Amul",
+        "Verka",
+        "Nandini"
+      ]
+    },
+    {
+      "id": "q0102n022",
+      "topic": "history",
+      "question": "On a trip to the Qutub Minar in the 80s, you stood with your back against this and tried to make your hands meet behind it. If they met, it meant good luck. In 1997 a fence went up around it, and the fun ended. What were visitors hugging?",
+      "answer": "The Iron Pillar",
+      "accept": [
+        "iron pillar",
+        "the iron pillar",
+        "iron pillar of delhi",
+        "delhi iron pillar",
+        "loha stambh",
+        "lauh stambh"
+      ],
+      "explanation": "The Iron Pillar, about sixteen hundred years old and famous for hardly rusting, was fenced off in 1997 because so many hands were wearing away its surface.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "The Alai Minar",
+        "The Alai Darwaza",
+        "The Ashokan Pillar"
+      ]
+    },
+    {
+      "id": "q0102n023",
+      "topic": "cinema",
+      "question": "In 1997 the old Anupam cinema in Saket, Delhi, reopened with four screens under one roof, and a night at the movies was never the same. The family behind it owned the Priya cinema, and their partner was an Australian company called Village Roadshow. What three-letter name did they use?",
+      "answer": "PVR",
+      "accept": [
+        "pvr",
+        "p v r",
+        "p.v.r.",
+        "pvr cinemas",
+        "pvr anupam"
+      ],
+      "explanation": "PVR stands for Priya Village Roadshow, and the Saket multiplex of 1997 was the start of what became India's biggest cinema chain.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "SRS",
+        "DLF",
+        "MGM"
+      ]
+    },
+    {
+      "id": "q0102n024",
+      "topic": "general",
+      "question": "From 1987 onwards, many Delhi families spent a February day at a huge crafts fair just across the Haryana border. Weavers, potters and folk dancers came from all over India. The fair is named after a thousand-year-old reservoir beside it, whose name means lake of the sun. Which fair?",
+      "answer": "Surajkund Mela",
+      "accept": [
+        "surajkund mela",
+        "surajkund",
+        "suraj kund",
+        "surajkund crafts mela",
+        "surajkund fair",
+        "suraj kund mela",
+        "surajkund craft mela"
+      ],
+      "explanation": "The Surajkund Mela in Faridabad began in 1987 and takes its name from the old sun reservoir nearby.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Pushkar Mela",
+        "Sonepur Mela",
+        "Tarnetar Mela"
+      ]
+    },
+    {
+      "id": "q0102n025",
+      "topic": "general",
+      "question": "This amusement park opened in 1989 at Gorai, on the edge of Bombay, and for many families the trip included a ferry ride across the creek. In its famous jingle, the singer declares that he will stay right there and will not go home. Which park?",
+      "answer": "EsselWorld",
+      "accept": [
+        "esselworld",
+        "essel world",
+        "essel"
+      ],
+      "explanation": "EsselWorld opened in 1989, and its Hindi jingle about never wanting to go home made it famous far beyond Bombay.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Fantasy Land",
+        "Nicco Park",
+        "Kishkinta"
+      ]
+    },
+    {
+      "id": "q0102n026",
+      "topic": "cinema",
+      "question": "In 1978 a Hindi film star and his English actress wife opened a small theatre in Juhu, Bombay, where the audience sits almost on top of the actors. It carries his father's name, as did the travelling drama company the father had started in the 40s. Which theatre?",
+      "answer": "Prithvi Theatre",
+      "accept": [
+        "prithvi theatre",
+        "prithvi",
+        "prithvi theater",
+        "prithvi theatres"
+      ],
+      "explanation": "Shashi Kapoor and Jennifer Kendal opened Prithvi Theatre in memory of his father, Prithviraj Kapoor.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Tata Theatre",
+        "Royal Opera House",
+        "Rang Bhavan"
+      ]
+    },
+    {
+      "id": "q0102n027",
+      "topic": "music",
+      "question": "On the first of November 1996, tens of thousands of fans packed the Andheri Sports Complex in Bombay for this star's only concert in India. Before he left, he is said to have scribbled a love note to India on his hotel pillow. Who was he?",
+      "answer": "Michael Jackson",
+      "accept": [
+        "michael jackson",
+        "jackson",
+        "mj",
+        "m j",
+        "king of pop"
+      ],
+      "explanation": "Michael Jackson brought his HIStory World Tour to Bombay in 1996, the only time he performed a concert in India.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bryan Adams",
+        "Ricky Martin",
+        "Elton John"
+      ]
+    },
+    {
+      "id": "q0102n028",
+      "topic": "history",
+      "question": "Think of a Bombay child in the 80s. The train left from Victoria Terminus, the plane from Sahar airport, and the school trip went to the Prince of Wales Museum. By the end of the 90s, all three had been renamed after the same person. Who?",
+      "answer": "Chhatrapati Shivaji",
+      "accept": [
+        "chhatrapati shivaji",
+        "shivaji",
+        "chhatrapati shivaji maharaj",
+        "shivaji maharaj",
+        "chatrapati shivaji",
+        "sivaji"
+      ],
+      "explanation": "The station was renamed after Shivaji in 1996, the museum in 1998 and the airport in 1999.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Lokmanya Tilak",
+        "Mahatma Phule",
+        "Peshwa Bajirao"
+      ]
+    },
+    {
+      "id": "q0102n029",
+      "topic": "geography",
+      "question": "On the coast road south of Madras there is a bank where nobody has ever cashed a cheque. Romulus Whitaker, who had already started the city's snake park, helped set it up in 1976, and its deposits spend the day lying in the sun. Which animal is the bank named after?",
+      "answer": "Crocodile",
+      "accept": [
+        "crocodile",
+        "crocodiles",
+        "croc",
+        "crocs",
+        "crocodile bank",
+        "madras crocodile bank",
+        "magarmach",
+        "mugger"
+      ],
+      "explanation": "The Madras Crocodile Bank was founded in 1976 to protect and breed Indian crocodiles, and it has been a favourite outing from the city ever since.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Turtle",
+        "Python",
+        "Lizard"
+      ]
+    },
+    {
+      "id": "q0102n030",
+      "topic": "business",
+      "question": "The British company that created this motorcycle stopped making bikes in 1970. But a factory in Madras, started in the 50s after a big order from the Indian Army, simply kept going. Right through the 80s and 90s its machines thumped along Indian roads. Which motorcycle?",
+      "answer": "Royal Enfield Bullet",
+      "accept": [
+        "royal enfield bullet",
+        "bullet",
+        "enfield bullet",
+        "royal enfield",
+        "enfield",
+        "enfield india"
+      ],
+      "explanation": "The Bullet outlived its British parent because Enfield India went on building it in Madras.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Yezdi Roadking",
+        "Jawa 250",
+        "Rajdoot 175"
+      ]
+    },
+    {
+      "id": "q0102n031",
+      "topic": "books",
+      "question": "In 1985 the French writer Dominique Lapierre published a novel set in the slums of an Indian metropolis. It became a film in the early 90s, with Patrick Swayze as an American doctor and Om Puri as a rickshaw puller. The title stuck to the place as a nickname. What is the title?",
+      "answer": "City of Joy",
+      "accept": [
+        "city of joy",
+        "the city of joy",
+        "la cite de la joie"
+      ],
+      "explanation": "Lapierre's novel City of Joy gave Calcutta the nickname it still uses, and Roland Joffe's film of it came out in 1992.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "City of Palaces",
+        "City of Djinns",
+        "City of Dreams"
+      ]
+    },
+    {
+      "id": "q0102n032",
+      "topic": "general",
+      "question": "Madras gave these up in 1953, Delhi in 1963 and Bombay in 1964. After that, just one Indian city kept them going. All through the 80s and 90s, you could still hop on one there and trundle down the middle of the street. What were they?",
+      "answer": "Trams",
+      "accept": [
+        "trams",
+        "tram",
+        "tramcar",
+        "tramcars",
+        "tram car",
+        "electric trams",
+        "streetcar"
+      ],
+      "explanation": "Calcutta was the only Indian city to keep its trams running after Bombay closed its last line in 1964.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Trolleybuses",
+        "Cycle rickshaws",
+        "Horse carriages"
+      ]
+    },
+    {
+      "id": "q0102n033",
+      "topic": "business",
+      "question": "In June 1995, more than a year before McDonald's came to Delhi, an American food chain opened its first Indian outlet on Brigade Road in Bangalore. The old gentleman on its signboard was a real person, who had started out feeding travellers at a petrol station. Which chain?",
+      "answer": "KFC",
+      "accept": [
+        "kfc",
+        "k f c",
+        "kentucky fried chicken",
+        "kentucky"
+      ],
+      "explanation": "KFC opened on Brigade Road in June 1995, and the gentleman on the sign is Colonel Sanders, who began by serving chicken at a service station in Kentucky.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Pizza Hut",
+        "Domino's",
+        "Subway"
+      ]
+    },
+    {
+      "id": "q0102n034",
+      "topic": "general",
+      "question": "Bombay had these in the 80s and 90s, and so did Hyderabad. In Hyderabad, children raced for the very front seat, because it gave them a grand view over the Hussain Sagar lake. By the early 2000s these vehicles had vanished from Hyderabad's roads. What were they?",
+      "answer": "Double-decker buses",
+      "accept": [
+        "double-decker buses",
+        "double decker buses",
+        "double-decker bus",
+        "double decker bus",
+        "double decker",
+        "double-decker",
+        "double deckers"
+      ],
+      "explanation": "Hyderabad's double-decker buses were gone by the early 2000s, and old passengers still talk about the front seat on the upper deck.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_city",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Trolleybuses",
+        "Toy trains",
+        "Open-top jeeps"
+      ]
+    },
+    {
+      "id": "q0102n035",
+      "topic": "general",
+      "question": "B R Chopra's epic serial ran on Doordarshan on Sunday mornings from 1988. Its story was told by a deep, unhurried voice. The speaker was not a sage, a god or any character in the epic. It was something nobody can see, which had been there from the very beginning and had watched everything happen. Who or what was telling the story?",
+      "answer": "Time",
+      "accept": [
+        "time",
+        "samay",
+        "samay time",
+        "main samay hoon",
+        "main samay hun",
+        "kaal"
+      ],
+      "explanation": "The storyteller was Samay, meaning Time, voiced by Harish Bhimani, and his opening words Main Samay Hoon became famous across the country.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Destiny",
+        "Dharma",
+        "The Soul"
+      ]
+    },
+    {
+      "id": "q0102n036",
+      "topic": "general",
+      "question": "In a television ad of the 1990s, a sulking little boy has left home and got as far as the railway station. Ramu Kaka finds him there and mentions what is being made in the kitchen. The boy is on a bicycle home at once. The ad was for Dhara cooking oil. What was being fried?",
+      "answer": "Jalebi",
+      "accept": [
+        "jalebi",
+        "jalebis",
+        "jilebi",
+        "jalebiyan",
+        "jalebiya"
+      ],
+      "explanation": "The promise of hot jalebis brought the boy home, and the child actor, Parzaan Dastur, later played the little Sikh boy in Kuch Kuch Hota Hai.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Samosas",
+        "Puris",
+        "Pakoras"
+      ],
+      "option_answer": "Jalebis"
+    },
+    {
+      "id": "q0102n037",
+      "topic": "music",
+      "question": "In 1976 Doordarshan unveiled its swirling eye, along with a slow signature tune. Pandit Ravi Shankar is credited with that tune. It was a variation on a much faster patriotic song, whose popular melody he had also composed, back in 1945. Speed up the Doordarshan tune in your head and you may hear it. Which song?",
+      "answer": "Saare Jahan Se Achha",
+      "accept": [
+        "saare jahan se achha",
+        "sare jahan se achha",
+        "saare jahan se accha",
+        "sare jahan se accha",
+        "saare jahan se achcha",
+        "sare jahan se achcha",
+        "saare jahaan se achha",
+        "saare jahan se acha",
+        "sare jahan se acha",
+        "saare jahan",
+        "sare jahan",
+        "saare jahaan",
+        "saare jahan se achha hindustan hamara",
+        "tarana e hindi"
+      ],
+      "explanation": "Ravi Shankar gave Iqbal's Saare Jahan Se Achha its popular melody in 1945, and the Doordarshan signature tune, made with the shehnai player Ali Ahmed Hussain Khan, was a variation on it.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Vande Mataram",
+        "Hum Honge Kamyab",
+        "Mile Sur Mera Tumhara"
+      ]
+    },
+    {
+      "id": "q0102n038",
+      "topic": "general",
+      "question": "When Salma Sultan read the news on Doordarshan, viewers also looked at her hair. Tucked into it, just below her left ear, was something she would pluck from her own garden on the way to work. It became so famous that people who invited her to functions asked her to come wearing one. What was it?",
+      "answer": "A rose",
+      "accept": [
+        "rose",
+        "a rose",
+        "red rose",
+        "a red rose",
+        "gulab",
+        "rose flower"
+      ],
+      "explanation": "Salma Sultan's rose, worn below her left ear, began as something she picked from her garden on the way to the studio and became her signature on Doordarshan.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "A marigold",
+        "A hibiscus",
+        "A sprig of jasmine"
+      ]
+    },
+    {
+      "id": "q0102n039",
+      "topic": "general",
+      "question": "In a famous ad from the 1980s, Shammi Kapoor is the groom's father and Ashok Kumar is the bride's father. Shammi says there is one thing he forgot to mention, and Ashok Kumar fears a dowry demand. All Shammi wants is for the wedding party to be welcomed with a little something to chew. Which brand did he ask for?",
+      "answer": "Pan Parag",
+      "accept": [
+        "pan parag",
+        "paan parag",
+        "parag",
+        "pan prag"
+      ],
+      "explanation": "Shammi Kapoor's only request was that the baraatis be welcomed with Pan Parag, and the two film legends made it one of the best remembered ads of its time.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Pan Bahar",
+        "Rajnigandha",
+        "Manikchand"
+      ]
+    },
+    {
+      "id": "q0102n040",
+      "topic": "general",
+      "question": "Three teams called Deewane, Parwane and Mastane fought it out every week on Zee TV in the nineties, with Annu Kapoor in charge. Indians already knew the game from school buses and long train journeys. It needs no equipment at all, only a good memory for film songs and the last letter of whatever the other side has just sung. What is the game called?",
+      "answer": "Antakshari",
+      "accept": [
+        "antakshari",
+        "antakshri",
+        "anthakshari",
+        "antyakshari",
+        "close up antakshari",
+        "closeup antakshari"
+      ],
+      "explanation": "Close-Up Antakshari, hosted by Annu Kapoor, went on air on Zee TV in the early nineties and turned a train-journey pastime into a television hit.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Dumb charades",
+        "Housie",
+        "Musical chairs"
+      ]
+    },
+    {
+      "id": "q0102n041",
+      "topic": "general",
+      "question": "In the late 1980s serial Mr Yogi, a young man flies in from America to find an Indian wife in a hurry. He decides to meet just twelve women, one for each of a set of twelve that newspapers write about every week. In a 2009 film of the same story, Priyanka Chopra played all twelve. What did each woman represent?",
+      "answer": "A sign of the zodiac",
+      "accept": [
+        "zodiac",
+        "zodiac sign",
+        "zodiac signs",
+        "a zodiac sign",
+        "sign of the zodiac",
+        "a sign of the zodiac",
+        "signs of the zodiac",
+        "sun sign",
+        "sun signs",
+        "star sign",
+        "star signs",
+        "rashi",
+        "raashi",
+        "raashee",
+        "rashis",
+        "horoscope sign",
+        "horoscope"
+      ],
+      "explanation": "Mohan Gokhale's Mr Yogi met one woman from each zodiac sign, and the 2009 film What's Your Raashee came from the same novel by Madhu Rye.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "A month of the year",
+        "A state of India",
+        "A classical raga"
+      ]
+    },
+    {
+      "id": "q0102n042",
+      "topic": "general",
+      "question": "Doordarshan's much loved nineties cartoon about Mowgli came from Japan, but its villain sounded completely Indian. The Hindi voice of the tiger, Sher Khan, was a film star already famous for his thundering dialogues. In 2016 he voiced the tiger once more, in the Hindi version of Disney's film. Who was the actor?",
+      "answer": "Nana Patekar",
+      "accept": [
+        "nana patekar",
+        "patekar",
+        "nana",
+        "vishwanath patekar"
+      ],
+      "explanation": "Nana Patekar, the star of Parinda and Krantiveer, voiced Sher Khan in the Hindi version of the Japanese cartoon in the 1990s and again for Disney's The Jungle Book in 2016.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Om Puri",
+        "Amrish Puri",
+        "Naseeruddin Shah"
+      ]
+    },
+    {
+      "id": "q0102n043",
+      "topic": "books",
+      "question": "In 1987 Amol Palekar made Kachchi Dhoop, a Doordarshan serial about a mother bringing up three daughters, one of them played by a newcomer called Bhagyashree. The story was borrowed from an American novel of 1868, in which there were four sisters and their father was away at war. Which novel?",
+      "answer": "Little Women",
+      "accept": [
+        "little women",
+        "the little women"
+      ],
+      "explanation": "Kachchi Dhoop was an Indian version of Louisa May Alcott's Little Women, and Bhagyashree became a film star two years later with Maine Pyar Kiya.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "The Scarlet Letter",
+        "Uncle Tom's Cabin",
+        "Gone with the Wind"
+      ]
+    },
+    {
+      "id": "q0102n044",
+      "topic": "general",
+      "question": "For city children of the eighties it was the dull programme to be endured while waiting for something better on national television. It began on Republic Day in 1967, when it reached about eighty villages near Delhi with talk of seeds and fertiliser. It went on to become one of the longest running programmes on Indian television. What was it called?",
+      "answer": "Krishi Darshan",
+      "accept": [
+        "krishi darshan",
+        "krishi",
+        "krishidarshan",
+        "krushi darshan"
+      ],
+      "explanation": "Krishi Darshan, Doordarshan's programme for farmers, started on 26 January 1967 and ran for decades.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Kisan Chaupal",
+        "Gram Jagat",
+        "Hara Bhara Bharat"
+      ]
+    },
+    {
+      "id": "q0102n045",
+      "topic": "cinema",
+      "question": "Ekta Kapoor's comedy Hum Paanch, on Zee TV from 1995, was about a harried father and his five daughters. For a while the bookish daughter Radhika, with the big spectacles, was played by an unknown Bombay teenager. Ten years later the same girl made her Hindi film debut, opposite Saif Ali Khan and Sanjay Dutt, in a love story set in the sixties. Who is she?",
+      "answer": "Vidya Balan",
+      "accept": [
+        "vidya balan",
+        "balan",
+        "vidya"
+      ],
+      "explanation": "Vidya Balan played Radhika in Hum Paanch as a teenager, a full decade before her first Hindi film, Parineeta, in 2005.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Konkona Sen Sharma",
+        "Rani Mukerji",
+        "Lara Dutta"
+      ]
+    },
+    {
+      "id": "q0102n046",
+      "topic": "general",
+      "question": "In 1994 she became a familiar face in every home as the young journalist at the centre of the Doordarshan daily soap Shanti. Nine years later she turned up in living rooms again, this time in noodle straps, chatting with the experts during the cricket World Cup. Who is she?",
+      "answer": "Mandira Bedi",
+      "accept": [
+        "mandira bedi",
+        "bedi",
+        "mandira"
+      ],
+      "explanation": "Mandira Bedi played the title role in Shanti and then presented Extraaa Innings during the 2003 cricket World Cup.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Renuka Shahane",
+        "Mini Mathur",
+        "Archana Puran Singh"
+      ]
+    },
+    {
+      "id": "q0102n047",
+      "topic": "general",
+      "question": "An electrical engineer from Punjab wrote, directed and starred in a Doordarshan comedy about everyday Indian misery. It had fake medical bills, phone linemen who never came, and professors who made research students run their errands. He cheekily gave it a title that announced a disaster. Viewers loved it. Who was he?",
+      "answer": "Jaspal Bhatti",
+      "accept": [
+        "jaspal bhatti",
+        "bhatti",
+        "jaspal singh bhatti",
+        "jaspal"
+      ],
+      "explanation": "Jaspal Bhatti, who trained at Punjab Engineering College, made only ten episodes of Flop Show, and they are still loved today.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Shekhar Suman",
+        "Satish Kaushik",
+        "Rakesh Bedi"
+      ]
+    },
+    {
+      "id": "q0102n048",
+      "topic": "general",
+      "question": "In the 1993 comedy Zabaan Sambhalke, Pankaj Kapur is an engineer who ends up teaching Hindi to a classroom of hopeless foreigners and a few equally hopeless Indians. Both the idea and the title came from a British sitcom of the seventies, in which it was English that was being murdered. Which sitcom?",
+      "answer": "Mind Your Language",
+      "accept": [
+        "mind your language",
+        "mind your languages"
+      ],
+      "explanation": "Zabaan Sambhalke was the Indian version of Mind Your Language, which began on British television in 1977.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Fawlty Towers",
+        "Yes Minister",
+        "Are You Being Served"
+      ]
+    },
+    {
+      "id": "q0102n049",
+      "topic": "general",
+      "question": "In the early nineties Zee TV planned a cookery show called Shriman Bawarchi, which means Mr Cook. The young hotel chef who was to present it felt that the name did not suit an executive chef. He suggested another name, which promised viewers a whole treasury of food. Under what name did the show become famous?",
+      "answer": "Khana Khazana",
+      "accept": [
+        "khana khazana",
+        "khana khazaana",
+        "khaana khazana",
+        "khana kazana",
+        "khazana"
+      ],
+      "explanation": "Chef Sanjeev Kapoor suggested the name Khana Khazana, meaning food treasury, and the show ran on Zee TV for more than a decade.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mirch Masala",
+        "Dawat",
+        "Swad Ka Safar"
+      ]
+    },
+    {
+      "id": "q0102n050",
+      "topic": "general",
+      "question": "In 1998 Doordarshan sent a superhero called Captain Vyom into space to round up twelve of the most dangerous criminals in the universe. The man in the space suit was a model. Three years earlier, he had been the dream man in Alisha Chinai's Made in India video. Who is he?",
+      "answer": "Milind Soman",
+      "accept": [
+        "milind soman",
+        "soman",
+        "milind"
+      ],
+      "explanation": "Milind Soman played Captain Vyom in Ketan Mehta's science fiction serial, three years after the Made in India video made him famous.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Arjun Rampal",
+        "Dino Morea",
+        "John Abraham"
+      ]
+    },
+    {
+      "id": "q0102n051",
+      "topic": "general",
+      "question": "In the mid eighties, college teams from across India battled it out on Doordarshan's Quiz Time, and its quizmaster became a star. In 2000 his company produced a quiz with far bigger prizes, Kaun Banega Crorepati. This time he stayed behind the camera and left the questions to Amitabh Bachchan. Who is he?",
+      "answer": "Siddhartha Basu",
+      "accept": [
+        "siddhartha basu",
+        "siddharth basu",
+        "basu",
+        "siddhartha",
+        "sidharth basu"
+      ],
+      "explanation": "Siddhartha Basu hosted Quiz Time on Doordarshan from 1985, and his company later produced Kaun Banega Crorepati.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_tv",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Prannoy Roy",
+        "Vinod Dua",
+        "Barry O'Brien"
+      ]
+    },
+    {
+      "id": "q0102n052",
+      "topic": "books",
+      "question": "An Englishman who worked in the education department in Bombay went on to write Beau Geste, the famous adventure novel about the French Foreign Legion. With a co-author, he also wrote the English grammar book that generations of Indian schoolchildren suffered through. By which two surnames do we all know that book?",
+      "answer": "Wren and Martin",
+      "accept": [
+        "wren and martin",
+        "wren & martin",
+        "wren martin",
+        "ren and martin",
+        "martin and wren"
+      ],
+      "explanation": "P. C. Wren, author of Beau Geste in 1924, wrote High School English Grammar and Composition with H. Martin, and it is still used in many Indian schools.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Hall and Knight",
+        "Resnick and Halliday",
+        "Morrison and Boyd"
+      ]
+    },
+    {
+      "id": "q0102n053",
+      "topic": "general",
+      "question": "If your school had a computer lab in those days, you may have met a language called Logo. You typed forward 100, then right 90, and a little creature crawled across the screen, drawing a line behind it. Which animal was it supposed to be?",
+      "answer": "Turtle",
+      "accept": [
+        "turtle",
+        "a turtle",
+        "the turtle",
+        "tortoise",
+        "kachhua",
+        "kachua"
+      ],
+      "explanation": "Logo's drawing cursor was called the turtle, after the small floor robot that the language could also steer, though on many screens it was just a triangle.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Snail",
+        "Crab",
+        "Mouse"
+      ]
+    },
+    {
+      "id": "q0102n054",
+      "topic": "general",
+      "question": "This game needed no bat, no ball and no ground, just two bored children at the back of the class and a thick history text. You opened it anywhere, and the last digit of the left-hand page number was your score. Those pages are always even, so twos, fours and sixes came easily. What was the game called?",
+      "answer": "Book cricket",
+      "accept": [
+        "book cricket",
+        "bookcricket",
+        "book-cricket",
+        "page cricket"
+      ],
+      "explanation": "In book cricket the last digit of the page number gave your runs, and a page ending in zero usually meant you were out.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Hand cricket",
+        "Gully cricket",
+        "Leg cricket"
+      ]
+    },
+    {
+      "id": "q0102n055",
+      "topic": "books",
+      "question": "Virat Kohli has said that his nickname, Cheeku, goes back to a rabbit in a children's magazine. Many of us read that magazine too, for its stories of talking animals in the jungle. Delhi Press has published it since the late 1960s, in Hindi, English and several other languages. Which magazine?",
+      "answer": "Champak",
+      "accept": [
+        "champak",
+        "champak magazine",
+        "chumpak",
+        "champakvan"
+      ],
+      "explanation": "Cheeku the rabbit is a Champak regular; a coach gave Kohli the name, and M. S. Dhoni made it famous through the stump microphone.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Lotpot",
+        "Chandamama",
+        "Nandan"
+      ]
+    },
+    {
+      "id": "q0102n056",
+      "topic": "books",
+      "question": "Two years before he created the Ghost Who Walks, Lee Falk gave the comics another hero. This one wore a top hat and a cape, had a strongman friend called Lothar, and beat crooks by making them see things with one hypnotic gesture. Indian children met him in Indrajal Comics. Who is he?",
+      "answer": "Mandrake",
+      "accept": [
+        "mandrake",
+        "mandrake the magician",
+        "mandrek",
+        "mandrake magician"
+      ],
+      "explanation": "Mandrake the Magician first appeared in newspapers in June 1934, and The Phantom followed in 1936.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Flash Gordon",
+        "Rip Kirby",
+        "Bahadur"
+      ]
+    },
+    {
+      "id": "q0102n057",
+      "topic": "business",
+      "question": "In November 2026, Coca-Cola India brought back a fizzy orange drink that many of us remember from the school canteen. It had been dropped around the year 2000, leaving the field to Fanta. In the eighties it called itself The Zing Thing. Which drink is it?",
+      "answer": "Gold Spot",
+      "accept": [
+        "gold spot",
+        "goldspot",
+        "gold spot orange"
+      ],
+      "explanation": "Parle launched Gold Spot in the early 1950s and sold it to Coca-Cola in 1993, along with Thums Up and Limca.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mirinda",
+        "Citra",
+        "Crush"
+      ]
+    },
+    {
+      "id": "q0102n058",
+      "topic": "business",
+      "question": "When Coca-Cola packed up and left India in the late seventies, the government decided to make a cola of its own, through the public sector company behind Modern Bread. Its name came out of a public contest, and simply recorded the year of Coca-Cola's exit. What was this sarkari cola called?",
+      "answer": "Double Seven",
+      "accept": [
+        "double seven",
+        "77",
+        "seventy seven",
+        "seventy-seven",
+        "double 7",
+        "seven seven",
+        "double seven cola",
+        "satattar"
+      ],
+      "explanation": "Coca-Cola left in 1977, so the government's replacement was named Double Seven, but it never caught up with its private rivals.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Double Cola",
+        "Triple Five",
+        "Seven Up"
+      ]
+    },
+    {
+      "id": "q0102n059",
+      "topic": "general",
+      "question": "A company in Pune sold these sweets in a small packet with a masked comic-strip hero on the front. Inside were thin white sugar sticks with a red tip. Children held one between two fingers and felt very grown up. What were the sweets made to look like?",
+      "answer": "Cigarettes",
+      "accept": [
+        "cigarettes",
+        "cigarette",
+        "a cigarette",
+        "phantom cigarettes",
+        "phantom cigarette",
+        "phantom sweet cigarettes",
+        "sweet cigarettes",
+        "candy cigarettes"
+      ],
+      "explanation": "Harnik General Foods of Pune made Phantom Sweet Cigarettes, which were mostly sugar, and the red tip stood for the burning end.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Matchsticks",
+        "Lipsticks",
+        "Crayons"
+      ]
+    },
+    {
+      "id": "q0102n060",
+      "topic": "general",
+      "question": "Thirty-two marbles sit on a board with thirty-three holes. You jump one marble over another and take it off, until, if you are brilliant, just one is left in the centre. The West calls it peg solitaire. The name on the box in India sounds like something inside your head joined to the Latin word for life. What did we call it?",
+      "answer": "Brainvita",
+      "accept": [
+        "brainvita",
+        "brain vita",
+        "brainvitta",
+        "brain-vita",
+        "brainveeta"
+      ],
+      "explanation": "Peg solitaire is sold in India as Brainvita, and the perfect finish leaves a single marble in the central hole.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mastermind",
+        "Chinese Checkers",
+        "Ludo"
+      ]
+    },
+    {
+      "id": "q0102n061",
+      "topic": "general",
+      "question": "Three years before Disney's Aladdin, this 1989 computer game already had a wicked vizier called Jaffar and a Sultan's daughter to be rescued. You had one hour to escape a dungeon full of spikes and guards. To make the hero move like a real person, its young American creator had filmed his little brother running and jumping in white clothes. Which game?",
+      "answer": "Prince of Persia",
+      "accept": [
+        "prince of persia",
+        "prince of persia 1",
+        "the prince of persia",
+        "prince persia"
+      ],
+      "explanation": "Jordan Mechner traced over film of his brother David to make the movements in Prince of Persia, released in 1989 and on home PCs from 1990.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Dangerous Dave",
+        "Karateka",
+        "Arabian Nights"
+      ]
+    },
+    {
+      "id": "q0102n062",
+      "topic": "general",
+      "question": "In 1988, Indian Railways began a fast air-conditioned day train from New Delhi towards Jhansi, with meals served at your seat. It marked the birth centenary of Jawaharlal Nehru, and it took its name from the Hindi word for a century. Which train?",
+      "answer": "Shatabdi Express",
+      "accept": [
+        "shatabdi express",
+        "shatabdi",
+        "shatabdhi",
+        "shatabdi train",
+        "bhopal shatabdi",
+        "shatabdhi express"
+      ],
+      "explanation": "Shatabdi means century, and the name honoured the hundredth anniversary of Nehru's birth in 1889; that first service was later extended to Bhopal.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Rajdhani Express",
+        "Taj Express",
+        "Pushpak Express"
+      ]
+    },
+    {
+      "id": "q0102n063",
+      "topic": "general",
+      "question": "On long train journeys, families once carried their own bedding in a big canvas roll, tied up with straps. You unrolled it on the berth and you had a bed for the night. Its English name promises that everything will fit inside. What was it called?",
+      "answer": "Holdall",
+      "accept": [
+        "holdall",
+        "hold-all",
+        "hold all",
+        "holdal",
+        "hold-all bag",
+        "holdol",
+        "bistarband",
+        "bistar band"
+      ],
+      "explanation": "The holdall carried pillows, sheets and blankets, and doubled as a mattress on the sleeper berth.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Rucksack",
+        "Kitbag",
+        "Duffel"
+      ]
+    },
+    {
+      "id": "q0102n064",
+      "topic": "general",
+      "question": "Almost every market in India once had a yellow booth with the letters S T D painted on it. The D was for dialling, and the T was for trunk, as in a long-distance trunk call. The S was the person with the telephone, who could now call without an operator. What did the S stand for?",
+      "answer": "Subscriber",
+      "accept": [
+        "subscriber",
+        "subscribers",
+        "subscriber's",
+        "subscriber trunk dialling"
+      ],
+      "explanation": "STD was Subscriber Trunk Dialling, which reached India in 1960 and let callers dial another city directly.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Standard",
+        "Speaker",
+        "Sender"
+      ]
+    },
+    {
+      "id": "q0102n065",
+      "topic": "general",
+      "question": "Sometimes the Walkman chewed up your favourite cassette and left a loop of brown tape hanging out. You did not throw it away. You reached into your school bag, pushed a certain wooden thing into one of the two holes in the cassette, and twirled until the tape was tight again. Its six sides gripped the little teeth nicely. What was it?",
+      "answer": "Pencil",
+      "accept": [
+        "pencil",
+        "a pencil",
+        "wooden pencil",
+        "lead pencil",
+        "hb pencil",
+        "pencil stick"
+      ],
+      "explanation": "A six-sided pencil catches on the toothed hub of an audio cassette, so you could wind loose tape back in by hand.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Ruler",
+        "Paintbrush",
+        "Spinning top"
+      ]
+    },
+    {
+      "id": "q0102n066",
+      "topic": "business",
+      "question": "In the early sixties, a Bombay woman's German blender burned out, because it could not take the grinding of Indian masalas. Her engineer husband could not repair it, so he designed a stronger mixie. He gave it a Sanskrit name meaning good friend, which is also a common first name. Which brand was it?",
+      "answer": "Sumeet",
+      "accept": [
+        "sumeet",
+        "sumit",
+        "sumeeth",
+        "sumeet mixie",
+        "sumeet mixer"
+      ],
+      "explanation": "Satya Prakash Mathur launched the Sumeet mixie in 1963 after his wife Madhuri's Braun blender gave up, and it became a fixture of Indian kitchens.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Sujata",
+        "Preethi",
+        "Maharaja"
+      ]
+    },
+    {
+      "id": "q0102n067",
+      "topic": "general",
+      "question": "In 1904, two brothers in the Welsh town of Llanelli came up with something for motorists, and named it after the street where they had their workshop. The British have mostly forgotten the word, but every Indian mechanic knows it. It sits in the dicky until you have a puncture. What do we call it?",
+      "answer": "Stepney",
+      "accept": [
+        "stepney",
+        "stepni",
+        "stepny",
+        "stepany",
+        "stepney tyre",
+        "stepney wheel"
+      ],
+      "explanation": "The Davies brothers of Stepney Street sold the Stepney Spare Wheel, and India still calls a spare tyre a stepney.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Spanner",
+        "Jack",
+        "Dunlop"
+      ]
+    },
+    {
+      "id": "q0102n068",
+      "topic": "general",
+      "question": "India's most famous sarkari car had a grand English name, taken from the world of diplomacy. Translate that name into Hindi, and you get a sturdy motorcycle made by Escorts, the tractor company. Farmers and milkmen swore by it. Which motorcycle brand is it?",
+      "answer": "Rajdoot",
+      "accept": [
+        "rajdoot",
+        "raj doot",
+        "rajdoot gts",
+        "rajdoot 175",
+        "rajdut",
+        "rajdoot gts 175"
+      ],
+      "explanation": "Rajdoot is Hindi for ambassador, and the Rajdoot 175 from Escorts was a workhorse of small-town and village India.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_grow",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Yezdi",
+        "Bullet",
+        "Jawa"
+      ]
+    },
+    {
+      "id": "q0102n069",
+      "topic": "cinema",
+      "question": "Two luckless photographers in Bombay stumble on a murder. The chase that follows crashes onto a theatre stage in the middle of a mythological play, with the dead body dressed up as Draupadi. Naseeruddin Shah and Ravi Baswani starred in this 1983 comedy, made on a tiny budget. Name the film.",
+      "answer": "Jaane Bhi Do Yaaro",
+      "accept": [
+        "jaane bhi do yaaro",
+        "jaane bhi do yaaron",
+        "jane bhi do yaro",
+        "jaane bhi do yaro",
+        "jbdy"
+      ],
+      "explanation": "Kundan Shah directed Jaane Bhi Do Yaaro for the National Film Development Corporation, and Satish Shah played the corpse who ends up on stage as Draupadi.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Katha",
+        "Kissi Se Na Kehna",
+        "Peechha Karro"
+      ]
+    },
+    {
+      "id": "q0102n070",
+      "topic": "cinema",
+      "question": "He was born in Delhi and studied at Shri Ram College of Commerce, but made his career playing Hindi cinema's crooks. As Kesariya Vilayati in Ram Lakhan, 1989, he announced himself as Bad Man. The name stuck so firmly that he used it as the title of his autobiography. Who is this actor?",
+      "answer": "Gulshan Grover",
+      "accept": [
+        "gulshan grover",
+        "grover",
+        "gulshan"
+      ],
+      "explanation": "Gulshan Grover has been Bollywood's Bad Man ever since Ram Lakhan, and his autobiography of that name came out in 2019.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Shakti Kapoor",
+        "Kiran Kumar",
+        "Mohan Joshi"
+      ]
+    },
+    {
+      "id": "q0102n071",
+      "topic": "cinema",
+      "question": "Five years after Sholay, director Ramesh Sippy gave India a very different villain in the film Shaan. He was completely bald, ruled from a gadget-filled island, and sat his men at a revolving table with a crocodile waiting below. What was this villain called?",
+      "answer": "Shakaal",
+      "accept": [
+        "shakaal",
+        "shakal",
+        "shakaal sahab"
+      ],
+      "explanation": "Kulbhushan Kharbanda played Shakaal in Shaan, 1980, a villain modelled on Blofeld from the James Bond films.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mogambo",
+        "Kancha Cheena",
+        "Doctor Dang"
+      ]
+    },
+    {
+      "id": "q0102n072",
+      "topic": "cinema",
+      "question": "In Satya, 1998, a Bombay gangster stands on a clifftop above the sea and shouts out a question. Who is the king of Mumbai? Then he answers it himself by yelling his own name. The part turned Manoj Bajpayee into a star. What name does he shout?",
+      "answer": "Bhiku Mhatre",
+      "accept": [
+        "bhiku mhatre",
+        "bhiku",
+        "mhatre",
+        "bhikhu mhatre",
+        "bhikhu",
+        "biku mhatre"
+      ],
+      "explanation": "Mumbai ka king kaun, asks Manoj Bajpayee, and the answer is Bhiku Mhatre. The scene was shot on a cliff at Bandstand, and Bajpayee is scared of heights.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Kallu Mama",
+        "Guru Narayan",
+        "Bhau Thakurdas"
+      ]
+    },
+    {
+      "id": "q0102n073",
+      "topic": "music",
+      "question": "The 1991 film Saudagar had a hit song in which the young lovers keep repeating a made-up word, ilu ilu. Parents across India wondered what on earth it meant, and the song itself explains it. What does ilu stand for?",
+      "answer": "I love you",
+      "accept": [
+        "i love you",
+        "love you",
+        "i l u",
+        "i love u"
+      ],
+      "explanation": "Ilu is simply the first letters of I love you, in a song written by Anand Bakshi and composed by Laxmikant Pyarelal.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "I like you",
+        "I miss you",
+        "I lost you"
+      ]
+    },
+    {
+      "id": "q0102n074",
+      "topic": "music",
+      "question": "Around 1990, two Hindi films borrowed the same tune from Mory Kante, a singer from Guinea in West Africa. One version became Tamma Tamma Loge, for Sanjay Dutt and Madhuri Dixit. In the other, from the film Hum, Amitabh Bachchan sings to Kimi Katkar, asking her for a kiss. Name that second song.",
+      "answer": "Jumma Chumma De De",
+      "accept": [
+        "jumma chumma de de",
+        "jumma chumma",
+        "jumma chumma dede",
+        "juma chuma de de",
+        "jumma chumma de de jumma"
+      ],
+      "explanation": "Mory Kante's Tama was the source for both Tamma Tamma Loge and Jumma Chumma De De, and the title is simply a request for a kiss, because Kimi Katkar's character in Hum is called Jumma.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Ek Chumma Tu Mujhko Udhaar De De",
+        "Gori Hain Kalaiyan",
+        "Tirchhi Topiwale"
+      ]
+    },
+    {
+      "id": "q0102n075",
+      "topic": "cinema",
+      "question": "In this 1982 comedy, Hema Malini marries Amitabh Bachchan and only then discovers his houseful of wild younger brothers. The whole family is named after the days of the week, from Ravi down to Shani. It was adapted from a Hollywood musical, and its title sounds like a move in a game of cards. Name the film.",
+      "answer": "Satte Pe Satta",
+      "accept": [
+        "satte pe satta",
+        "satte pe sata",
+        "satta pe satta",
+        "satte pay satta"
+      ],
+      "explanation": "Satte Pe Satta means seven on seven, and the film was adapted from Seven Brides for Seven Brothers.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Teen Patti",
+        "Do Aur Do Paanch",
+        "Naseeb"
+      ]
+    },
+    {
+      "id": "q0102n076",
+      "topic": "cinema",
+      "question": "This director's first film, in 1988, launched his cousin as a star with Papa Kehte Hain. His second, in 1992, put the same cousin on a bicycle for a college race through the hills of Dehradun. He later gave up Bombay for Coonoor in the Nilgiris, where his family farm makes cheese. Who is he?",
+      "answer": "Mansoor Khan",
+      "accept": [
+        "mansoor khan",
+        "mansoor",
+        "mansur khan",
+        "mansoor hussain khan"
+      ],
+      "explanation": "Mansoor Khan directed his cousin Aamir Khan in Qayamat Se Qayamat Tak and Jo Jeeta Wohi Sikandar before moving to Coonoor.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nasir Hussain",
+        "Indra Kumar",
+        "Rajkumar Santoshi"
+      ]
+    },
+    {
+      "id": "q0102n077",
+      "topic": "cinema",
+      "question": "In 1984 a Malayalam film about a friendly little spirit became the first of its kind made in India, and children later flocked to its Hindi version, Chhota Chetan. Every person in the hall was lent something, which the makers promised was sterilised after each show. What was it?",
+      "answer": "3D glasses",
+      "accept": [
+        "3d glasses",
+        "3 d glasses",
+        "three d glasses",
+        "3d specs",
+        "3d spectacles",
+        "3d chashma",
+        "glasses",
+        "spectacles",
+        "chashma",
+        "goggles",
+        "special glasses"
+      ],
+      "explanation": "My Dear Kuttichathan, released in Hindi as Chhota Chetan, was India's first 3D film, and its makers had to calm rumours that the shared glasses spread eye infections.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Headphones",
+        "Binoculars",
+        "Gloves"
+      ],
+      "option_answer": "Glasses"
+    },
+    {
+      "id": "q0102n078",
+      "topic": "cinema",
+      "question": "Her grandfather was Prime Minister of Nepal, and she finished school at the Army Public School in Delhi's Dhaula Kuan. She went on to become one of the great film faces of the 1990s, with Bombay, Dil Se and 1942 A Love Story. Name her.",
+      "answer": "Manisha Koirala",
+      "accept": [
+        "manisha koirala",
+        "manisha",
+        "koirala"
+      ],
+      "explanation": "Manisha Koirala is the granddaughter of B. P. Koirala, who was Prime Minister of Nepal around 1960.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Sonali Bendre",
+        "Preity Zinta",
+        "Mamta Kulkarni"
+      ]
+    },
+    {
+      "id": "q0102n079",
+      "topic": "music",
+      "question": "This singer played himself in the 1987 film Jalwa and performed its title song. He sang Yehi hai right choice baby in an early Pepsi ad with Juhi Chawla. In the mid 1990s he was a voice of Humma Humma in the Hindi version of the film Bombay. Name him.",
+      "answer": "Remo Fernandes",
+      "accept": [
+        "remo fernandes",
+        "remo",
+        "fernandes",
+        "remo fernandez"
+      ],
+      "explanation": "Remo Fernandes, from Siolim in Goa, composed and sang the title song of Jalwa and later received the Padma Shri.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Gary Lawyer",
+        "Lucky Ali",
+        "Leslie Lewis"
+      ]
+    },
+    {
+      "id": "q0102n080",
+      "topic": "cinema",
+      "question": "When a Hindi film of the 1980s or 90s needed an Englishman, it often called this blue-eyed actor, though he was born in Mussoorie and loved Urdu poetry. He was also a sports journalist, remembered for an early television interview with a teenage Sachin Tendulkar. Who was he?",
+      "answer": "Tom Alter",
+      "accept": [
+        "tom alter",
+        "alter",
+        "thomas alter",
+        "thomas beach alter"
+      ],
+      "explanation": "Tom Alter, the son of American missionaries, acted in films such as Kranti and Parinda, and is credited with Tendulkar's first video interview.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bob Christo",
+        "Gavin Packard",
+        "Benjamin Gilani"
+      ]
+    },
+    {
+      "id": "q0102n081",
+      "topic": "cinema",
+      "question": "In 1983 a Telugu director remade his own hit in Hindi. Jeetendra danced to Naino Mein Sapna beside a heroine the Hindi audience was just discovering, Sridevi. Thirty years later Ajay Devgn starred in a new version of the film. The title means the brave one. What is it called?",
+      "answer": "Himmatwala",
+      "accept": [
+        "himmatwala",
+        "himmatwalla",
+        "himmat wala",
+        "himatwala"
+      ],
+      "explanation": "K. Raghavendra Rao's Himmatwala was Sridevi's breakthrough in Hindi films, remade from his Telugu hit Ooruki Monagadu.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mawaali",
+        "Tohfa",
+        "Justice Chaudhury"
+      ]
+    },
+    {
+      "id": "q0102n082",
+      "topic": "cinema",
+      "question": "On a college campus, a student with no weapon faces a gang of thugs. He turns to a parked bicycle, rips off one part, and beats them with it. That is the most famous scene in Shiva, a 1989 Telugu film that its star, Nagarjuna, made again in Hindi a year later. Which part of the bicycle does he use?",
+      "answer": "The chain",
+      "accept": [
+        "the chain",
+        "chain",
+        "cycle chain",
+        "bicycle chain",
+        "cycle ki chain",
+        "the cycle chain"
+      ],
+      "explanation": "The cycle chain scene made Shiva a cult film, though its director says he tried pulling one off a real bicycle himself and only hurt his hand.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "The pedal",
+        "The handlebar",
+        "The seat"
+      ]
+    },
+    {
+      "id": "q0102n083",
+      "topic": "cinema",
+      "question": "In this 1997 film, Sridevi is so hungry for money that she lets a rich woman, Urmila Matondkar, marry her husband, Anil Kapoor, in return for two crore rupees. Naturally, she regrets it. The title is the Hindi word for separation. Name the film.",
+      "answer": "Judaai",
+      "accept": [
+        "judaai",
+        "judai",
+        "judaayi",
+        "judayi"
+      ],
+      "explanation": "Judaai was directed by Raj Kanwar and remade from the 1994 Telugu film Subhalagnam.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Laadla",
+        "Virasat",
+        "Mr Bechara"
+      ]
+    },
+    {
+      "id": "q0102n084",
+      "topic": "cinema",
+      "question": "In Maine Pyar Kiya, 1989, Salman Khan tells Bhagyashree that friendship has one rule. Two polite English expressions, the kind every well brought up child uses all day, are not allowed between friends. Which two?",
+      "answer": "Sorry and thank you",
+      "accept": [
+        "sorry and thank you",
+        "thank you and sorry",
+        "no sorry no thank you",
+        "sorry thank you",
+        "sorry and thanks",
+        "thanks and sorry"
+      ],
+      "explanation": "Dosti ka ek usool hai, madam, he says, no sorry, no thank you, in Sooraj Barjatya's first film as director.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Please and thank you",
+        "Please and sorry",
+        "Hello and goodbye"
+      ]
+    },
+    {
+      "id": "q0102n085",
+      "topic": "cinema",
+      "question": "A rich girl runs away from home, and on the bus she meets a newspaperman who has just lost his job. Hollywood told that story in 1934, with Clark Gable, in It Happened One Night. In 1991 Mahesh Bhatt told it again in Hindi, with his daughter Pooja and Aamir Khan. Name the Hindi film.",
+      "answer": "Dil Hai Ke Manta Nahin",
+      "accept": [
+        "dil hai ke manta nahin",
+        "dil hai ki manta nahin",
+        "dil hai ki maanta nahin",
+        "dil hai ke maanta nahin",
+        "dil hai ki manta nahi",
+        "dil hai ke manta nahi",
+        "dil hai ke maanta nahi",
+        "dil hai ki maanta nahi"
+      ],
+      "explanation": "Dil Hai Ke Manta Nahin was inspired by It Happened One Night, and its songs were by Nadeem-Shravan.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Hum Hain Rahi Pyar Ke",
+        "Phir Teri Kahani Yaad Aayee",
+        "Afsana Pyar Ka"
+      ]
+    },
+    {
+      "id": "q0102n086",
+      "topic": "music",
+      "question": "In 1989 India was chanting Oye Oye, a hook borrowed from Rhythm Is Gonna Get You, a hit by Gloria Estefan and the Miami Sound Machine. The chant came from a song in a Hindi action film with Sunny Deol and Naseeruddin Shah among its heroes. The film's title counts those heroes, and calls them gods. Name the film.",
+      "answer": "Tridev",
+      "accept": [
+        "tridev",
+        "tri dev",
+        "thridev",
+        "tridevs"
+      ],
+      "explanation": "Tridev means trinity, and Rajiv Rai's film had three heroes, three heroines and Amrish Puri as the villain.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_film",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Vishwatma",
+        "Ram Lakhan",
+        "Chaalbaaz"
+      ]
+    },
+    {
+      "id": "q0102n087",
+      "topic": "cricket",
+      "question": "At the 1992 World Cup this fielder flew through the air like a missile and broke Inzamam-ul-Haq's stumps with his whole body. He was good enough at hockey to be picked for his country in that game too. Years later, when his daughter was born in Mumbai, he named her India. Who is he?",
+      "answer": "Jonty Rhodes",
+      "accept": [
+        "jonty rhodes",
+        "jonty",
+        "rhodes",
+        "jonathan rhodes",
+        "jonty rhoads"
+      ],
+      "explanation": "South Africa's Jonty Rhodes ran out Inzamam with that famous dive at Brisbane in March 1992, and his daughter India was born in Mumbai in 2015.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Hansie Cronje",
+        "Ricky Ponting",
+        "Herschelle Gibbs"
+      ]
+    },
+    {
+      "id": "q0102n088",
+      "topic": "cricket",
+      "question": "The first three cricket World Cups, all held in England, carried the name of a British insurance company. In 1987 the tournament came to India and Pakistan, and an Indian company put its own name on the cup. In those days the company was known for polyester saris and suits, and today it is better known for petrol and phones. Which company?",
+      "answer": "Reliance",
+      "accept": [
+        "reliance",
+        "reliance industries",
+        "reliance cup",
+        "ril",
+        "reliance textiles"
+      ],
+      "explanation": "The 1987 World Cup was officially the Reliance Cup, after three Prudential Cups in England. Reliance then sold its fabrics under the Vimal brand.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bombay Dyeing",
+        "Raymond",
+        "Tata"
+      ]
+    },
+    {
+      "id": "q0102n089",
+      "topic": "cricket",
+      "question": "David Shepherd, the round and much loved English umpire of 1990s television, had a superstition. Whenever the score reached one particular number, he would lift one foot off the ground. English cricketers call that number Nelson, and some say it looks like three stumps without their bails. Which number?",
+      "answer": "111",
+      "accept": [
+        "111",
+        "one hundred and eleven",
+        "one hundred eleven",
+        "a hundred and eleven",
+        "triple one",
+        "one one one",
+        "one eleven"
+      ],
+      "explanation": "English cricketers think 111 is unlucky, and Shepherd had been lifting a foot off the ground at that score since his boyhood team days.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "99",
+        "87",
+        "101"
+      ]
+    },
+    {
+      "id": "q0102n090",
+      "topic": "cricket",
+      "question": "When India won the cricket World Cup in 1983, the cricket board had very little money to reward the players. A famous singer, who was mad about cricket, stepped in and gave a concert in Delhi without taking a fee. Thanks to that evening, each player took home one lakh rupees. Who was the singer?",
+      "answer": "Lata Mangeshkar",
+      "accept": [
+        "lata mangeshkar",
+        "lata",
+        "lata ji",
+        "lataji",
+        "mangeshkar",
+        "lata didi"
+      ],
+      "explanation": "Raj Singh Dungarpur of the cricket board asked his friend Lata Mangeshkar for help, and her concert in Delhi paid for the players' awards.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Asha Bhosle",
+        "Kishore Kumar",
+        "Usha Uthup"
+      ]
+    },
+    {
+      "id": "q0102n091",
+      "topic": "cricket",
+      "question": "Through much of the 1990s, the name across the Indian cricket team's shirt belonged to a cigarette, which would be unthinkable now. The same brand gave its name to the 1996 World Cup. Its old hoardings showed a smiling couple and the words Made for Each Other. Which brand?",
+      "answer": "Wills",
+      "accept": [
+        "wills",
+        "wills navy cut",
+        "wills filter",
+        "navy cut",
+        "itc wills",
+        "wills cigarettes"
+      ],
+      "explanation": "Wills was ITC's cigarette brand. It was on the India shirt in the 1990s, and the 1996 tournament was officially the Wills World Cup.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Gold Flake",
+        "Four Square",
+        "Charminar"
+      ]
+    },
+    {
+      "id": "q0102n092",
+      "topic": "cricket",
+      "question": "Sydney, March 1992, India against Pakistan at the World Cup. Tired of the non-stop appealing from behind the stumps, Javed Miandad began leaping up and down like a kangaroo to mock the Indian wicketkeeper. Two years earlier, at Lord's, the same keeper had dropped Graham Gooch on 36, and Gooch went on to make 333. Who was the keeper?",
+      "answer": "Kiran More",
+      "accept": [
+        "kiran more",
+        "more",
+        "kiran moré",
+        "kiran morey",
+        "kiran"
+      ],
+      "explanation": "Kiran More's constant appealing set off Miandad's famous jump. India won that match at Sydney by 43 runs.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nayan Mongia",
+        "Syed Kirmani",
+        "Sadanand Viswanath"
+      ]
+    },
+    {
+      "id": "q0102n093",
+      "topic": "cricket",
+      "question": "Dhaka, January 1998, a cup final against Pakistan. India are chasing more than three hundred, the light is going, and with two balls left they still need a few runs. A little-known left-hander hits Saqlain Mushtaq for four, and India win. His career for India was short, but nobody forgot that one shot. He shares his first name with the director of Gol Maal and Chupke Chupke. Who is he?",
+      "answer": "Hrishikesh Kanitkar",
+      "accept": [
+        "hrishikesh kanitkar",
+        "kanitkar",
+        "rishikesh kanitkar",
+        "hrishikesh kanetkar",
+        "kanetkar"
+      ],
+      "explanation": "Hrishikesh Kanitkar's boundary took India past Pakistan's 314 in the Silver Jubilee Independence Cup final, a world record chase at the time.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Kambli",
+        "Joshi",
+        "Kulkarni"
+      ],
+      "option_answer": "Kanitkar"
+    },
+    {
+      "id": "q0102n094",
+      "topic": "cricket",
+      "question": "In 1999 one-day international cricket saw its first two partnerships of more than three hundred runs, and both were Indian. The first was at Taunton in England, where Sourav Ganguly made 183. The second was at Hyderabad, where Sachin Tendulkar made 186. The same man was at the other end both times, although critics used to say he was too slow for one-day cricket. Who was he?",
+      "answer": "Rahul Dravid",
+      "accept": [
+        "rahul dravid",
+        "dravid",
+        "the wall",
+        "jammy"
+      ],
+      "explanation": "Rahul Dravid made 145 in the stand of 318 at Taunton during the World Cup, and 153 in the stand of 331 against New Zealand at Hyderabad that November.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mohammad Azharuddin",
+        "Ajay Jadeja",
+        "Robin Singh"
+      ]
+    },
+    {
+      "id": "q0102n095",
+      "topic": "cricket",
+      "question": "This Hyderabad batsman was the son of two doctors, and he was all set to study medicine himself before cricket won. His wrists then tormented Australia for years. An Australian, Ian Chappell, usually gets the credit for the joke that this batsman's initials stood for Very Very Special. Who is he?",
+      "answer": "VVS Laxman",
+      "accept": [
+        "vvs laxman",
+        "v v s laxman",
+        "v.v.s. laxman",
+        "laxman",
+        "lakshman",
+        "vvs lakshman",
+        "vangipurapu venkata sai laxman"
+      ],
+      "explanation": "The initials really stand for Vangipurapu Venkata Sai. VVS Laxman's parents were both doctors, and he gave up plans for a medical career to play cricket.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mohammad Azharuddin",
+        "ML Jaisimha",
+        "Ambati Rayudu"
+      ]
+    },
+    {
+      "id": "q0102n096",
+      "topic": "general",
+      "question": "In 2001 Pullela Gopichand of Hyderabad won the All England badminton title, and the advertisers came calling. He turned one big offer down, because he had not touched a drop of the product himself for years and did not want to push it on others. It was not liquor, but something children all over India loved. What kind of product was it?",
+      "answer": "A soft drink",
+      "accept": [
+        "soft drink",
+        "a soft drink",
+        "cola",
+        "a cola",
+        "coke",
+        "coca-cola",
+        "coca cola",
+        "pepsi",
+        "cold drink",
+        "cool drink",
+        "fizzy drink",
+        "aerated drink",
+        "soda",
+        "soft drinks",
+        "colas",
+        "cold drinks",
+        "thums up"
+      ],
+      "explanation": "Gopichand refused to advertise a cola, saying he would not ask people to drink something he did not drink himself.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Fruit juice",
+        "Flavoured milk",
+        "Iced tea"
+      ],
+      "option_answer": "Soft drink"
+    },
+    {
+      "id": "q0102n097",
+      "topic": "general",
+      "question": "In the late 1970s a boy from Madras was living in Manila, where a television programme set viewers a chess puzzle and gave books as prizes. He won so often that the station told him to take as many books as he liked, and please stop sending in answers. Who was the boy?",
+      "answer": "Viswanathan Anand",
+      "accept": [
+        "viswanathan anand",
+        "vishwanathan anand",
+        "anand",
+        "vishy anand",
+        "vishy"
+      ],
+      "explanation": "Viswanathan Anand's father was posted to Manila when he was a boy. In 1988 he became India's first grandmaster.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Dibyendu Barua",
+        "Pravin Thipsay",
+        "Krishnan Sasikiran"
+      ]
+    },
+    {
+      "id": "q0102n098",
+      "topic": "cinema",
+      "question": "At the 1982 Asian Games in Delhi, the home side lost the hockey final to Pakistan by seven goals to one. The goalkeeper, Mir Ranjan Negi, was blamed for years, until he came back as a goalkeeping coach and won gold with the women's team. He was then hired to teach hockey to a group of actresses for a 2007 film. Which film?",
+      "answer": "Chak De! India",
+      "accept": [
+        "chak de india",
+        "chak de! india",
+        "chak de",
+        "chakde",
+        "chakde india",
+        "chuck de india"
+      ],
+      "explanation": "Mir Ranjan Negi coached the actresses of Chak De! India. He had been goalkeeping coach when the Indian women won gold at the 2002 Commonwealth Games.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Soorma",
+        "Gold",
+        "Dhan Dhana Dhan Goal"
+      ]
+    },
+    {
+      "id": "q0102n099",
+      "topic": "general",
+      "question": "In 1986 P T Usha won four gold medals at one Asian Games, and India won only one other gold there. Two years later the city that had hosted those Games held the Olympics as well, and there Florence Griffith Joyner sprinted to victory with long painted fingernails. Which city was it?",
+      "answer": "Seoul",
+      "accept": [
+        "seoul",
+        "soul",
+        "seol",
+        "seoul south korea"
+      ],
+      "explanation": "Seoul hosted the Asian Games in 1986 and the Olympics in 1988. Usha won the 200 metres, the 400 metres, the 400 metres hurdles and the relay there.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Beijing",
+        "Los Angeles",
+        "Bangkok"
+      ]
+    },
+    {
+      "id": "q0102n100",
+      "topic": "general",
+      "question": "In 1976 hockey at the Olympics moved from grass to a plastic pitch, and for years Indian fans blamed that fast, flat surface for our defeats. The best known brand of this surface took its name from a giant covered stadium in Houston, the city of NASA. What did we all call the surface?",
+      "answer": "AstroTurf",
+      "accept": [
+        "astroturf",
+        "astro turf",
+        "astro",
+        "astro-turf"
+      ],
+      "explanation": "AstroTurf was named after the Astrodome in Houston, where it was laid in 1966. Hockey at the Montreal Olympics of 1976 was played on artificial turf.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Tartan Turf",
+        "PolyTurf",
+        "OmniTurf"
+      ]
+    },
+    {
+      "id": "q0102n101",
+      "topic": "general",
+      "question": "In one Madras tennis family, the father won the boys' title at Wimbledon in 1954 and the son won it in 1979. In 1987, on grass in Sydney, the son won the deciding match against Australia and put India into the Davis Cup final. Name the son.",
+      "answer": "Ramesh Krishnan",
+      "accept": [
+        "ramesh krishnan",
+        "ramesh",
+        "krishnan"
+      ],
+      "explanation": "Ramesh Krishnan, son of Ramanathan Krishnan, beat Wally Masur in the fifth match. India then lost the 1987 final to Sweden.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Vijay Amritraj",
+        "Anand Amritraj",
+        "Zeeshan Ali"
+      ]
+    },
+    {
+      "id": "q0102n102",
+      "topic": "general",
+      "question": "The football World Cup of 1990 in Italy opened with a shock. An African team, down to nine men, beat Maradona's Argentina. That African team's 38-year-old striker, Roger Milla, then became everyone's favourite by dancing at the corner flag when he scored. Which country did he play for?",
+      "answer": "Cameroon",
+      "accept": [
+        "cameroon",
+        "cameroons",
+        "the cameroons",
+        "cameroun"
+      ],
+      "explanation": "Cameroon beat Argentina one nil in the opening match and became the first African team to reach a World Cup quarter-final.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nigeria",
+        "Senegal",
+        "Ghana"
+      ]
+    },
+    {
+      "id": "q0102n103",
+      "topic": "general",
+      "question": "Maruti launched this vehicle in 1985, after its small car and its van. The Army and the police took to it, and because it was light and had four-wheel drive, it also became the king of Indian rallying. Its name suggests somebody who never settles in one place. Which vehicle is it?",
+      "answer": "Gypsy",
+      "accept": [
+        "maruti gypsy",
+        "gypsy",
+        "suzuki gypsy",
+        "maruti suzuki gypsy",
+        "gipsy"
+      ],
+      "explanation": "The Gypsy arrived in December 1985, after the Maruti 800 and the Omni van. N Leelakrishnan and Hari Singh both won national rally titles in it.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nost_sport",
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Esteem",
+        "Zen",
+        "Baleno"
+      ]
+    },
+    {
+      "id": "q0102n104",
+      "topic": "business",
+      "question": "Bombay's black and yellow taxis were once nearly all the same car. It began as a Fiat, and was later renamed after a legendary queen of Chittor. Name the car.",
+      "answer": "Premier Padmini",
+      "accept": [
+        "premier padmini",
+        "padmini",
+        "fiat padmini"
+      ],
+      "explanation": "The Fiat 1100 built by Premier Automobiles in Bombay was renamed the Premier Padmini in the mid 1970s, after Rani Padmini, and the last registered taxi came off Mumbai's roads in October 2023.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Hindustan Contessa",
+        "Standard Herald",
+        "Hindustan Ambassador"
+      ]
+    },
+    {
+      "id": "q0102n105",
+      "topic": "business",
+      "question": "This little Kinetic moped had bicycle pedals, for when the petrol ran out. Its name is the Latin word for the Moon. Name it.",
+      "answer": "Luna",
+      "accept": [
+        "luna",
+        "kinetic luna",
+        "the luna"
+      ],
+      "explanation": "Kinetic Engineering launched the Luna in 1972, and its ads told India, Chal Meri Luna.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Chetak",
+        "Scooty",
+        "Priya"
+      ]
+    },
+    {
+      "id": "q0102n106",
+      "topic": "general",
+      "question": "You paid for it by the word, and if one came late at night, every heart jumped. India's government service sent its last one in July 2013. What was it?",
+      "answer": "Telegram",
+      "accept": [
+        "telegram",
+        "a telegram",
+        "taar",
+        "tar",
+        "telegraph",
+        "the telegram"
+      ],
+      "explanation": "The state telegram service closed in July 2013 after more than 160 years; in 1985, at its peak, it sent about 60 million telegrams a year.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Money order",
+        "Inland letter",
+        "Trunk call"
+      ]
+    },
+    {
+      "id": "q0102n107",
+      "topic": "general",
+      "question": "In the school computer lab of the 1990s, you saved your work on this thin plastic square. Its picture is still the save button on many computers. What is it?",
+      "answer": "Floppy disk",
+      "accept": [
+        "floppy disk",
+        "floppy",
+        "floppy disc",
+        "diskette",
+        "a floppy"
+      ],
+      "explanation": "The three and a half inch floppy held just 1.44 megabytes, less than many phone photos today, yet it lives on as the save icon.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Compact disc",
+        "Pen drive",
+        "Audio cassette"
+      ]
+    },
+    {
+      "id": "q0102n108",
+      "topic": "general",
+      "question": "One morning at Diwali time in 1995, some Indians went out to watch the sky, while many others shut themselves indoors. Doordarshan showed it live. What was happening?",
+      "answer": "A total solar eclipse",
+      "accept": [
+        "total solar eclipse",
+        "solar eclipse",
+        "a solar eclipse",
+        "eclipse",
+        "surya grahan",
+        "an eclipse",
+        "sun eclipse",
+        "a total solar eclipse"
+      ],
+      "explanation": "On 24 October 1995 the path of a total solar eclipse crossed northern India from Rajasthan to Bengal, and Doordarshan covered it live.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "A lunar eclipse",
+        "A comet passing the Sun",
+        "A meteor shower"
+      ]
+    },
+    {
+      "id": "q0102n109",
+      "topic": "general",
+      "question": "Before Aadhaar, this little booklet listed your whole family and proved your address. Its real job was to get you cheap sugar and kerosene. What was it?",
+      "answer": "Ration card",
+      "accept": [
+        "ration card",
+        "rationcard",
+        "the ration card",
+        "ration book"
+      ],
+      "explanation": "The ration card was meant for the fair price shop, but for decades it also served as the standard proof of address for an Indian household.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bank passbook",
+        "Voter identity card",
+        "Savings certificate"
+      ]
+    },
+    {
+      "id": "q0102n110",
+      "topic": "general",
+      "question": "A son in the city handed over cash at his post office. Days later, the postman counted it out at his mother's door in the village. What was this service called?",
+      "answer": "Money order",
+      "accept": [
+        "money order",
+        "moneyorder",
+        "a money order",
+        "mo",
+        "postal money order"
+      ],
+      "explanation": "The money order let families send cash through the post, with room on the form for a short message, and the postman paid it out at the door.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Demand draft",
+        "Registered post",
+        "Speed Post"
+      ]
+    },
+    {
+      "id": "q0102n111",
+      "topic": "business",
+      "question": "Stamped on a pressure cooker or an iron, these three letters meant it met the Indian standard. Pakistan's spy agency has the same initials. Which three letters?",
+      "answer": "ISI",
+      "accept": [
+        "isi",
+        "i s i",
+        "isi mark",
+        "i.s.i."
+      ],
+      "explanation": "The mark is named after the Indian Standards Institution, which later became the Bureau of Indian Standards, but the old initials stayed on the products.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "BIS",
+        "ITI",
+        "HMT"
+      ]
+    },
+    {
+      "id": "q0102n112",
+      "topic": "business",
+      "question": "A Gujarat textile mill began making plastic water tanks in the 1970s. Soon its black tanks sat on roofs all over India, and many people called any such tank by this brand name. Which brand?",
+      "answer": "Sintex",
+      "accept": [
+        "sintex",
+        "syntex",
+        "sintex tank",
+        "cintex"
+      ],
+      "explanation": "Bharat Vijay Mills of Kalol in Gujarat moved into plastics in the mid 1970s, and its Sintex tanks became so common that the brand name came to mean the tank.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Supreme",
+        "Nilkamal",
+        "Finolex"
+      ]
+    },
+    {
+      "id": "q0102n113",
+      "topic": "general",
+      "question": "In a Delhi summer, this big metal box at the window pulled hot air in through wet pads. Its name suggests the Thar or the Sahara. What is it?",
+      "answer": "Desert cooler",
+      "accept": [
+        "desert cooler",
+        "cooler",
+        "air cooler",
+        "a cooler",
+        "room cooler"
+      ],
+      "explanation": "The desert cooler pulls hot dry air through wet pads, which is why it worked well in the dry heat of May and gave up once the monsoon arrived.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Window air conditioner",
+        "Exhaust fan",
+        "Pedestal fan"
+      ]
+    },
+    {
+      "id": "q0102n114",
+      "topic": "general",
+      "question": "In the late 1990s, foreign companies hired Indian programmers to fix old software that might read the year 2000 as 1900. By what three-character name was this problem known?",
+      "answer": "Y2K",
+      "accept": [
+        "y2k",
+        "y 2 k",
+        "y2k bug",
+        "year 2000 problem",
+        "millennium bug",
+        "y2k problem"
+      ],
+      "explanation": "Old programs stored the year as two digits, and the rush to fix them before 1 January 2000 gave Indian software companies a big break abroad.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "MP3",
+        "DOS",
+        "WAP"
+      ]
+    },
+    {
+      "id": "q0102n115",
+      "topic": "general",
+      "question": "In the 1980s the new fridge and the colour TV each needed a bodyguard, sold separately. It was a metal box with a needle on a dial, and it clicked whenever the power supply rose or dipped. What was it?",
+      "answer": "Voltage stabiliser",
+      "accept": [
+        "voltage stabiliser",
+        "voltage stabilizer",
+        "stabiliser",
+        "stabilizer",
+        "a stabiliser",
+        "automatic voltage stabiliser"
+      ],
+      "explanation": "The stabiliser kept the supply steady when the mains voltage swung up and down, and the click was its relay switching.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Fuse box",
+        "Electricity meter",
+        "Battery inverter"
+      ]
+    },
+    {
+      "id": "q0102n116",
+      "topic": "general",
+      "question": "In August 1983 the American space shuttle Challenger carried an Indian satellite into orbit. The satellites in that series beamed Doordarshan across the country and supplied the cloud pictures for the weather report. What five-letter name did they share?",
+      "answer": "INSAT",
+      "accept": [
+        "insat",
+        "in sat",
+        "insat 1b",
+        "insat-1b",
+        "indian national satellite"
+      ],
+      "explanation": "INSAT is short for Indian National Satellite, and INSAT-1B, released from Challenger in August 1983, was the first of the family to work fully.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "ROSAT",
+        "ASTRA",
+        "GISAT"
+      ]
+    },
+    {
+      "id": "q0102n117",
+      "topic": "books",
+      "question": "This pocket-sized monthly, the Indian edition of an American magazine, lay in many a dentist's waiting room. Inside were a jokes page called Laughter, the Best Medicine, a test of your word power, and long books squeezed into a few pages. Name it.",
+      "answer": "Reader's Digest",
+      "accept": [
+        "reader's digest",
+        "readers digest",
+        "reader digest",
+        "digest",
+        "the reader's digest"
+      ],
+      "explanation": "The Indian edition of Reader's Digest began in 1954, and generations of Indians built their English on its word power quiz.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "National Geographic",
+        "Newsweek",
+        "Life"
+      ]
+    },
+    {
+      "id": "q0102n118",
+      "topic": "books",
+      "question": "In 1989 an Indian working at the United Nations retold the freedom struggle as a satire, using the characters of an epic. He called it The Great Indian Novel. The joke is that the title roughly translates the epic's own name. Which epic?",
+      "answer": "Mahabharata",
+      "accept": [
+        "mahabharata",
+        "mahabharat",
+        "the mahabharata",
+        "mahabharatam"
+      ],
+      "explanation": "Maha means great and Bharata means India, so Shashi Tharoor's title is a pun on the Mahabharata.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Ramayana",
+        "Raghuvamsha",
+        "Silappadikaram"
+      ]
+    },
+    {
+      "id": "q0102n119",
+      "topic": "business",
+      "question": "Sumant Moolgaokar built the truck maker Telco into a giant. In 1994 the company joined the first two letters of his first name to the first two of his surname, and gave the result to a big, boxy family vehicle. Which one?",
+      "answer": "Tata Sumo",
+      "accept": [
+        "tata sumo",
+        "sumo",
+        "the sumo"
+      ],
+      "explanation": "Su from Sumant and Mo from Moolgaokar make Sumo, though most people assume it was named after the Japanese wrestlers.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Tata Safari",
+        "Tata Sierra",
+        "Tata Estate"
+      ]
+    },
+    {
+      "id": "q0102n120",
+      "topic": "books",
+      "question": "Indian children got fairy tales and engineering students got physics problems, all in sturdy books that cost a few rupees. The publishers were Mir, Raduga and Progress. In 1991 the country that sent them ceased to exist. Which country?",
+      "answer": "Soviet Union",
+      "accept": [
+        "soviet union",
+        "ussr",
+        "the soviet union",
+        "russia",
+        "u s s r",
+        "soviet russia"
+      ],
+      "explanation": "Moscow's state publishers sold subsidised books across India in many Indian languages, and the supply dried up after the Soviet Union broke up in 1991.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "East Germany",
+        "West Germany",
+        "Yugoslavia"
+      ]
+    },
+    {
+      "id": "q0102n121",
+      "topic": "general",
+      "question": "Even in the early 1980s, many Indian families paid a yearly licence fee for the right to keep this at home. It had no picture, but it brought them Vividh Bharati and Test match commentary. What was it?",
+      "answer": "Radio",
+      "accept": [
+        "radio",
+        "a radio",
+        "radio set",
+        "transistor",
+        "transistor radio",
+        "wireless"
+      ],
+      "explanation": "The broadcast receiver licence, long collected at post offices, was abolished in the mid 1980s.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Telephone",
+        "Gramophone",
+        "Tape recorder"
+      ]
+    },
+    {
+      "id": "q0102n122",
+      "topic": "books",
+      "question": "She began as a teenage model. In her twenties she edited the new film magazine Stardust, home of the gossip column Neeta's Natter. Her first novel, Socialite Evenings, came out in 1989. Who is she?",
+      "answer": "Shobhaa De",
+      "accept": [
+        "shobhaa de",
+        "shobha de",
+        "de",
+        "shobha rajadhyaksha",
+        "shobhaa",
+        "shobha",
+        "shobha day"
+      ],
+      "explanation": "Shobhaa De moved from modelling to editing Stardust and then to bestselling novels, starting with Socialite Evenings.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Anita Desai",
+        "Shashi Deshpande",
+        "Bachi Karkaria"
+      ]
+    },
+    {
+      "id": "q0102n123",
+      "topic": "general",
+      "question": "In 1984 a government project called CLASS began putting computers into Indian schools. The machines were designed by a British firm, Acorn, but they carried the name of a broadcaster that many Indians trusted for the news. Which broadcaster?",
+      "answer": "BBC",
+      "accept": [
+        "bbc",
+        "b b c",
+        "british broadcasting corporation",
+        "the bbc",
+        "bbc micro"
+      ],
+      "explanation": "The school machine was the BBC Micro, made by Acorn for the BBC's own computer literacy project in Britain.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "CNN",
+        "Voice of America",
+        "Radio Ceylon"
+      ]
+    },
+    {
+      "id": "q0102n124",
+      "topic": "business",
+      "question": "When Pepsi came to India in 1990, it was not allowed to sell its cola under the foreign name alone. So it put a Hindi word in front, one that means a wave. Which word?",
+      "answer": "Lehar",
+      "accept": [
+        "lehar",
+        "leher",
+        "lahar",
+        "lehar pepsi",
+        "laher"
+      ],
+      "explanation": "It was sold as Lehar Pepsi until the rules on foreign brand names were relaxed after the 1991 reforms.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Toofan",
+        "Sagar",
+        "Jharna"
+      ]
+    },
+    {
+      "id": "q0102n125",
+      "topic": "books",
+      "question": "In this 1988 novel by an IAS officer, a bored, westernised young man is posted to a hot little town called Madna. The title is made of two words: a language, and his nickname, which is also a month. Name the novel.",
+      "answer": "English, August",
+      "accept": [
+        "english august",
+        "english, august",
+        "english august an indian story"
+      ],
+      "explanation": "Upamanyu Chatterjee's hero is Agastya Sen, whose friends call him August, and Rahul Bose played him in the 1994 film.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "English, April",
+        "Hindi, August",
+        "English, December"
+      ]
+    },
+    {
+      "id": "q0102n126",
+      "topic": "business",
+      "question": "Two brothers named Irani ran a motorcycle factory in Mysore, using European designs. From the 1970s until 1996 their bikes carried a name that recalls an old Zoroastrian city in Iran. Which motorcycle?",
+      "answer": "Yezdi",
+      "accept": [
+        "yezdi",
+        "yazdi",
+        "yezdi roadking",
+        "yezdi motorcycle",
+        "ezdi"
+      ],
+      "explanation": "Ideal Jawa of Mysore switched from the name Jawa to Yezdi, a nod to the Irani family's roots in Yazd in Iran, and the name was revived in 2022.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Rajdoot",
+        "Bullet",
+        "Shogun"
+      ]
+    },
+    {
+      "id": "q0102n127",
+      "topic": "books",
+      "question": "Born in 1880, this large-format magazine from the Times of India group was edited by Khushwant Singh and later by Pritish Nandy. It closed in 1993. Its name promised pictures, and told you how often it came. Name it.",
+      "answer": "The Illustrated Weekly of India",
+      "accept": [
+        "illustrated weekly of india",
+        "the illustrated weekly of india",
+        "illustrated weekly",
+        "the illustrated weekly"
+      ],
+      "explanation": "The Illustrated Weekly of India ran for more than a century, and in its later years carried cartoons by R. K. Laxman and Mario Miranda.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Economic and Political Weekly",
+        "The Sunday Observer",
+        "Competition Success Review"
+      ]
+    },
+    {
+      "id": "q0102n128",
+      "topic": "geography",
+      "question": "By 1989 India had built a second research station in Antarctica, as snow was burying the first one. The new station's name is the Sanskrit word for friendship. A train from Kolkata to Dhaka was later given the same name. What is that name?",
+      "answer": "Maitri",
+      "accept": [
+        "maitri",
+        "maitree",
+        "mythri",
+        "maithri",
+        "maitri station"
+      ],
+      "explanation": "Maitri took over from Dakshin Gangotri, which was buried in ice and abandoned around 1990.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Shakti",
+        "Bharati",
+        "Himadri"
+      ]
+    },
+    {
+      "id": "q0102n129",
+      "topic": "general",
+      "question": "The old street-side soda bottle had no cap. The seller pushed down hard at the mouth, and it opened with a loud pop. What small round thing had been sealing it?",
+      "answer": "A marble",
+      "accept": [
+        "marble",
+        "a marble",
+        "glass marble",
+        "glass ball",
+        "goli",
+        "banta",
+        "kancha",
+        "marbles",
+        "glass marbles",
+        "goti",
+        "kanche"
+      ],
+      "explanation": "The gas in the drink pressed a glass marble up against a rubber ring in the neck, which is why the drink was called goli soda in some cities and banta in Delhi.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "A pebble",
+        "A rubber ball",
+        "A wooden bead"
+      ]
+    },
+    {
+      "id": "q0102n130",
+      "topic": "general",
+      "question": "Generations of Indians have sworn by this dark rum with a hint of vanilla, though its maker, Mohan Meakin, famously does not advertise it. Which rum?",
+      "answer": "Old Monk",
+      "accept": [
+        "old monk",
+        "old monk rum",
+        "oldmonk"
+      ],
+      "explanation": "Old Monk was launched in 1954 and built its following almost entirely by word of mouth.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Hercules",
+        "Contessa",
+        "Captain Morgan"
+      ]
+    },
+    {
+      "id": "q0102n131",
+      "topic": "music",
+      "question": "In 1996 the whole world was doing the same dance: palms down, palms up, hands to the head, hands to the hips, then a little jump and turn. Which Spanish song was playing?",
+      "answer": "Macarena",
+      "accept": [
+        "macarena",
+        "the macarena",
+        "la macarena",
+        "makarena"
+      ],
+      "explanation": "Macarena, by the Spanish duo Los del Rio, spent 14 weeks at number one in America in 1996.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Bamboleo",
+        "La Bamba",
+        "Bailamos"
+      ]
+    },
+    {
+      "id": "q0102n132",
+      "topic": "music",
+      "question": "Rasputin. Daddy Cool. Ma Baker. Brown Girl in the Ring. In the 80s this disco group was on party cassettes all over India. Which group?",
+      "answer": "Boney M",
+      "accept": [
+        "boney m",
+        "bony m",
+        "boney em",
+        "bonny m",
+        "boney m."
+      ],
+      "explanation": "Boney M was put together in West Germany in the 1970s by the producer Frank Farian, and was hugely popular in India.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "ABBA",
+        "Bee Gees",
+        "Modern Talking"
+      ]
+    },
+    {
+      "id": "q0102n133",
+      "topic": "general",
+      "question": "McDonald's opened in India in 1996 with no beef on the menu. Its big two-patty burger was made with mutton instead, and given a royal Indian name. What was it called?",
+      "answer": "Maharaja Mac",
+      "accept": [
+        "maharaja mac",
+        "maharaja",
+        "maharaja burger",
+        "the maharaja mac",
+        "maharajah mac"
+      ],
+      "explanation": "The Maharaja Mac was India's answer to the Big Mac, first made with mutton and later with chicken.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nawab Mac",
+        "Badshah Mac",
+        "Shahenshah Mac"
+      ]
+    },
+    {
+      "id": "q0102n134",
+      "topic": "world",
+      "question": "Our school atlases in the 80s called this Russian city Leningrad. In 1991 it went back to its original name. What is that name?",
+      "answer": "St Petersburg",
+      "accept": [
+        "st petersburg",
+        "saint petersburg",
+        "st. petersburg",
+        "petersburg",
+        "sankt peterburg",
+        "st petersberg"
+      ],
+      "explanation": "The city voted in June 1991 to drop Leningrad and go back to St Petersburg, the name Peter the Great gave it.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Volgograd",
+        "Ekaterinburg",
+        "Novgorod"
+      ]
+    },
+    {
+      "id": "q0102n135",
+      "topic": "general",
+      "question": "In February 1992 a royal visitor was photographed sitting all alone on a bench in front of the Taj Mahal. Who was she?",
+      "answer": "Princess Diana",
+      "accept": [
+        "princess diana",
+        "lady diana",
+        "lady di",
+        "princess di",
+        "princess of wales",
+        "diana spencer"
+      ],
+      "explanation": "Diana went to the Taj Mahal alone while Prince Charles was at an engagement elsewhere in India, and the couple separated later that year.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Princess Anne",
+        "Princess Margaret",
+        "Princess Caroline"
+      ]
+    },
+    {
+      "id": "q0102n136",
+      "topic": "world",
+      "question": "At midnight on the thirtieth of June 1997, Britain handed this glittering Asian city back to China. Which city?",
+      "answer": "Hong Kong",
+      "accept": [
+        "hong kong",
+        "hongkong"
+      ],
+      "explanation": "Hong Kong returned to China on 1 July 1997 after more than 150 years of British rule.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Singapore",
+        "Macau",
+        "Shanghai"
+      ]
+    },
+    {
+      "id": "q0102n137",
+      "topic": "geography",
+      "question": "In 1982 a luxury train began carrying tourists from Delhi through Rajasthan. Its name describes a royal home that moves. What is the train called?",
+      "answer": "Palace on Wheels",
+      "accept": [
+        "palace on wheels",
+        "the palace on wheels",
+        "palace on wheel"
+      ],
+      "explanation": "The Palace on Wheels first ran on 26 January 1982, inspired by the private rail coaches of India's old princely rulers.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Deccan Odyssey",
+        "Golden Chariot",
+        "Royal Orient"
+      ]
+    },
+    {
+      "id": "q0102n138",
+      "topic": "geography",
+      "question": "In 1991 Trivandrum, the capital of Kerala, officially went back to its long Malayalam name. What is that name?",
+      "answer": "Thiruvananthapuram",
+      "accept": [
+        "thiruvananthapuram",
+        "tiruvananthapuram",
+        "thiruvananthpuram",
+        "trivananthapuram"
+      ],
+      "explanation": "Trivandrum was the short British version of Thiruvananthapuram, which means the city of Lord Anantha.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Tiruchirappalli",
+        "Pathanamthitta",
+        "Tiruvannamalai"
+      ]
+    },
+    {
+      "id": "q0102n139",
+      "topic": "general",
+      "question": "This spicy red fried chicken from Madras has a number in its name, and everyone has a different theory about why. Name the dish.",
+      "answer": "Chicken 65",
+      "accept": [
+        "chicken 65",
+        "chicken sixty five",
+        "chicken sixty-five",
+        "65",
+        "sixty five",
+        "chilli chicken 65"
+      ],
+      "explanation": "The Buhari Hotel in Madras says it introduced the dish in 1965 and named it after the year, though people also swear by 65 chillies or the 65th item on the menu.",
+      "difficulty": 1,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Chicken 55",
+        "Chicken 75",
+        "Chicken 99"
+      ]
+    },
+    {
+      "id": "q0102n140",
+      "topic": "general",
+      "question": "At Indian weddings this dessert used to arrive as a neat slice. It had three colours of ice cream on a thin strip of sponge cake, with nuts on the outside. Its name comes from a Sicilian cake. What is it called?",
+      "answer": "Cassata",
+      "accept": [
+        "cassata",
+        "casata",
+        "cassatta",
+        "casatta",
+        "cassata ice cream"
+      ],
+      "explanation": "The Sicilian original is a ricotta cake, but in India cassata came to mean a layered ice cream slice.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Tutti frutti",
+        "Tiramisu",
+        "Baked Alaska"
+      ]
+    },
+    {
+      "id": "q0102n141",
+      "topic": "music",
+      "question": "In March 1997 a Greek composer played his keyboards, with an orchestra behind him, in front of the Taj Mahal. Two months later he did the same at the Forbidden City in Beijing. He goes by a single name. Who is he?",
+      "answer": "Yanni",
+      "accept": [
+        "yanni",
+        "yani",
+        "yanny",
+        "yanni chryssomallis"
+      ],
+      "explanation": "Yanni's Taj Mahal and Forbidden City concerts were released together in 1997 as the live album Tribute.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Vangelis",
+        "Kitaro",
+        "Zamfir"
+      ]
+    },
+    {
+      "id": "q0102n142",
+      "topic": "geography",
+      "question": "Until the 90s, trains from Bombay to Goa went the long way round, inland through Pune and Miraj. In 1998 a new line down the west coast was completed, with more than 2,000 bridges and about 90 tunnels. What is this railway called?",
+      "answer": "Konkan Railway",
+      "accept": [
+        "konkan railway",
+        "konkan",
+        "konkan rail",
+        "konkan railways",
+        "the konkan railway"
+      ],
+      "explanation": "The full Konkan Railway, from Roha in Maharashtra to Mangalore in Karnataka, opened on 26 January 1998.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Malabar Railway",
+        "Sahyadri Railway",
+        "Coromandel Railway"
+      ]
+    },
+    {
+      "id": "q0102n143",
+      "topic": "history",
+      "question": "At the Non-Aligned summit in Delhi in 1983, Indira Gandhi put out her hand to take the chairman's gavel. The tall, bearded leader handing it over pulled her into a bear hug instead. Who was he?",
+      "answer": "Fidel Castro",
+      "accept": [
+        "fidel castro",
+        "castro",
+        "fidel"
+      ],
+      "explanation": "Cuba had hosted the previous summit, so Castro was passing the chair to Indira Gandhi when he hugged her in front of the whole hall at Vigyan Bhavan.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Yasser Arafat",
+        "Muammar Gaddafi",
+        "Julius Nyerere"
+      ]
+    },
+    {
+      "id": "q0102n144",
+      "topic": "world",
+      "question": "In 1998 crowds in the capital of one of India's neighbours watched the football World Cup final on a big screen in a public square. That was a trial run. The country got its own television service only in June 1999. Which country?",
+      "answer": "Bhutan",
+      "accept": [
+        "bhutan",
+        "kingdom of bhutan"
+      ],
+      "explanation": "Bhutan was one of the last countries in the world to get television, which began on 2 June 1999, the silver jubilee of its king.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Nepal",
+        "Maldives",
+        "Myanmar"
+      ]
+    },
+    {
+      "id": "q0102n145",
+      "topic": "general",
+      "question": "In the early 80s this Indian guru lived on a ranch in Oregon, where followers lined the road to watch him drive by in one of his many Rolls-Royces. In 1989, back in Poona, he took a short new name. What was the new name?",
+      "answer": "Osho",
+      "accept": [
+        "osho",
+        "osho rajneesh"
+      ],
+      "explanation": "Bhagwan Shree Rajneesh, whose fleet is usually put at 93 Rolls-Royces, became simply Osho in 1989.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Ram Dass",
+        "Mooji",
+        "Sri M"
+      ]
+    },
+    {
+      "id": "q0102n146",
+      "topic": "music",
+      "question": "In 1980s Britain, Punjabi teenagers slipped out of school to go to discos held in the afternoon, because their parents would not allow a night out. Bands called Alaap and Heera made the music, which grew out of a harvest dance. What is this music called?",
+      "answer": "Bhangra",
+      "accept": [
+        "bhangra",
+        "bhangda",
+        "bhangra music",
+        "punjabi bhangra"
+      ],
+      "explanation": "These afternoon discos were known as daytimers, and they helped make British bhangra a scene of its own.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Giddha",
+        "Dandiya",
+        "Ghoomar"
+      ]
+    },
+    {
+      "id": "q0102n147",
+      "topic": "music",
+      "question": "In 1992 an engineer from Lucknow borrowed the beat of Ice Ice Baby, rapped over it in Hindi about cold water, and had a huge hit. Who is he?",
+      "answer": "Baba Sehgal",
+      "accept": [
+        "baba sehgal",
+        "sehgal",
+        "baba",
+        "baba saigal",
+        "baba sehgall"
+      ],
+      "explanation": "Baba Sehgal's Thanda Thanda Pani made him one of India's first rap stars.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Devang Patel",
+        "Bali Brahmbhatt",
+        "Bally Sagoo"
+      ]
+    },
+    {
+      "id": "q0102n148",
+      "topic": "world",
+      "question": "The family behind Bata shoes came from this country. So did the tennis stars Ivan Lendl and Martina Navratilova. On the first of January 1993 it vanished from the map. Which country?",
+      "answer": "Czechoslovakia",
+      "accept": [
+        "czechoslovakia",
+        "czecho slovakia",
+        "chekoslovakia"
+      ],
+      "explanation": "Czechoslovakia split peacefully into the Czech Republic and Slovakia on 1 January 1993.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Yugoslavia",
+        "East Germany",
+        "West Germany"
+      ]
+    },
+    {
+      "id": "q0102n149",
+      "topic": "music",
+      "question": "This Danish band was a favourite in Asia in the 90s, with soft ballads like 25 Minutes, Sleeping Child and Paint My Love. Oddly, the band's name is a complete sentence. What is it?",
+      "answer": "Michael Learns to Rock",
+      "accept": [
+        "michael learns to rock",
+        "mltr",
+        "michael learn to rock",
+        "michael learns rock"
+      ],
+      "explanation": "Michael Learns to Rock was formed in the Danish city of Aarhus in 1988, and has toured India several times.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Johnny Hates Jazz",
+        "Frankie Goes to Hollywood",
+        "Curiosity Killed the Cat"
+      ]
+    },
+    {
+      "id": "q0102n150",
+      "topic": "music",
+      "question": "As a student in New York, an Indian engineer happened to hear a dhrupad concert by the Dagars. In 1977, back at IIT Delhi, he started a movement to take classical music to schools and colleges. It is known by its initials. What is it called?",
+      "answer": "SPIC MACAY",
+      "accept": [
+        "spic macay",
+        "spicmacay",
+        "spic mackay",
+        "spic macaay",
+        "spik macay",
+        "spic-macay"
+      ],
+      "explanation": "Kiran Seth's SPIC MACAY stands for the Society for the Promotion of Indian Classical Music And Culture Amongst Youth.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "INTACH",
+        "NCPA",
+        "ICCR"
+      ]
+    },
+    {
+      "id": "q0102n151",
+      "topic": "geography",
+      "question": "Since the 1980s this weekly train has linked the foothills of the Himalayas with Kanyakumari, and passengers spend about three days on board. Its name joins the Hindi words for snow and sea. Which express?",
+      "answer": "Himsagar Express",
+      "accept": [
+        "himsagar express",
+        "himsagar",
+        "him sagar",
+        "him sagar express",
+        "himsagar exp"
+      ],
+      "explanation": "The Himsagar Express covers about 3,800 kilometres, one of the longest train journeys in India.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Navyug Express",
+        "Gitanjali Express",
+        "Vivek Express"
+      ]
+    },
+    {
+      "id": "q0102n152",
+      "topic": "music",
+      "question": "Born in Bangalore, he produced Kung Fu Fighting, a worldwide disco hit in 1974. He composed Aap Jaisa Koi for the film Qurbani, and in the 90s he made the album Made in India for Alisha Chinai. Who is he?",
+      "answer": "Biddu",
+      "accept": [
+        "biddu",
+        "biddu appaiah",
+        "bidu",
+        "biddoo"
+      ],
+      "explanation": "Biddu moved to England as a young man and had hits across three decades, in Britain and in India.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Louis Banks",
+        "Leslie Lewis",
+        "Bappi Lahiri"
+      ]
+    },
+    {
+      "id": "q0102n153",
+      "topic": "general",
+      "question": "In 1975 the Bombay model Protima Bedi saw a recital of a classical dance, and it changed her life. She later built a dance village near Bangalore called Nrityagram. The dance comes from the same state as the Konark temple. Which dance?",
+      "answer": "Odissi",
+      "accept": [
+        "odissi",
+        "odisi",
+        "orissi",
+        "odissi dance"
+      ],
+      "explanation": "Protima Bedi trained in Odissi under Kelucharan Mohapatra, and Nrityagram opened in 1990.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Kuchipudi",
+        "Manipuri",
+        "Bharatanatyam"
+      ]
+    },
+    {
+      "id": "q0102n154",
+      "topic": "music",
+      "question": "One summer night in 1989, a German singer sat in Gorky Park in Moscow and felt that the Cold War was ending. He wrote a ballad about it that opens with a whistle. Which rock band did he sing for?",
+      "answer": "Scorpions",
+      "accept": [
+        "scorpions",
+        "the scorpions",
+        "scorpion"
+      ],
+      "explanation": "Klaus Meine of Scorpions wrote Wind of Change after the band played at a peace festival in Moscow, and it became a giant hit in 1991.",
+      "difficulty": 2,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Kraftwerk",
+        "Europe",
+        "Def Leppard"
+      ]
+    },
+    {
+      "id": "q0102n155",
+      "topic": "geography",
+      "question": "Built in Leeds in 1855, this little steam engine came out of retirement in 1997 to pull tourists from Delhi to Alwar. Guinness listed it as the oldest steam engine in regular service. Its two-word name sounds like a character from a children's story. What is the engine called?",
+      "answer": "Fairy Queen",
+      "accept": [
+        "fairy queen",
+        "the fairy queen",
+        "fairyqueen"
+      ],
+      "explanation": "Guinness certified the Fairy Queen in 1998, and its home is now the railway heritage museum at Rewari.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Desert Queen",
+        "Black Beauty",
+        "Sleeping Beauty"
+      ]
+    },
+    {
+      "id": "q0102n156",
+      "topic": "music",
+      "question": "This Carnatic percussion instrument is really just a clay pot, played with the fingers and palms. In the early 90s Vikku Vinayakram played it on the Grammy-winning album Planet Drum, alongside Zakir Hussain on tabla. What is the instrument called?",
+      "answer": "Ghatam",
+      "accept": [
+        "ghatam",
+        "gatam",
+        "ghattam",
+        "ghatam pot",
+        "ghata"
+      ],
+      "explanation": "Planet Drum, led by Mickey Hart of the Grateful Dead, won the Grammy for Best World Music Album.",
+      "difficulty": 3,
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ],
+      "distractors": [
+        "Mridangam",
+        "Kanjira",
+        "Morsing"
+      ]
+    },
+    {
+      "id": "q0102nc01",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This drink came with migrants who landed in Bombay, moved on to Pune and Hyderabad, and opened cafes with marble-topped tables and bent wooden chairs.",
+        "The milk and the strong black brew are boiled in separate vessels and meet only when it is served, often with an Osmania biscuit on the side.",
+        "It is tea, and it takes its name from the country those cafe owners came from."
+      ],
+      "answer": "Irani chai",
+      "accept": [
+        "irani chai",
+        "irani tea",
+        "iranian chai",
+        "iranian tea",
+        "irani cha"
+      ],
+      "explanation": "Migrants from Iran opened the Irani cafes of Bombay, Pune and Hyderabad, and their tea, with milk and decoction boiled separately, is still called Irani chai.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc02",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In 1989 this brand took something the grown-ups had after a heavy dinner and turned it into a sweet for children.",
+        "Its original is a small, dark, salty and sour tablet in a little bottle, and most of us ate far more of them than our stomachs needed.",
+        "It comes from Dabur, Kapil Dev advertised it, and its name comes from the Hindi word for digestion."
+      ],
+      "answer": "Hajmola",
+      "accept": [
+        "hajmola",
+        "hazmola",
+        "hajmola candy",
+        "hajmola goli",
+        "haj mola"
+      ],
+      "explanation": "Hajmola, named from hazma, the word for digestion, is Dabur's tangy digestive tablet, and Hajmola Candy followed for children in 1989.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc03",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This actress was born in Hyderabad in 1975, the daughter of an Air Force officer, and went to school in Delhi.",
+        "For her big night in 1994, a neighbourhood tailor stitched her gown from cloth bought in Sarojini Nagar market, and her gloves were cut from a pair of black socks.",
+        "That night she beat Aishwarya Rai to the Miss India crown. Ten years later she was Miss Chandni, the chemistry teacher in Main Hoon Na."
+      ],
+      "answer": "Sushmita Sen",
+      "accept": [
+        "sushmita sen",
+        "sushmita",
+        "sen",
+        "susmita sen"
+      ],
+      "explanation": "Hyderabad-born Sushmita Sen won Miss India 1994 in a gown made by a local tailor in Delhi, and later played the chemistry teacher in Main Hoon Na.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc04",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In this 1981 film, three Delhi University students share a flat, and two of them waste their days chasing girls while the third sits with his books.",
+        "The girl next door comes round to sell them washing powder, and gives the studious one a soapy demonstration of a brand called Chamko.",
+        "Sai Paranjpye directed Farooq Shaikh and Deepti Naval in it, and its title is what people say to keep the evil eye away."
+      ],
+      "answer": "Chashme Buddoor",
+      "accept": [
+        "chashme buddoor",
+        "chashme baddoor",
+        "chashme badoor",
+        "chashme bad door",
+        "chashme budoor",
+        "chashm e baddoor"
+      ],
+      "explanation": "Sai Paranjpye's 1981 Delhi comedy Chashme Buddoor, a phrase that wards off the evil eye, gave us Farooq Shaikh, Deepti Naval and Chamko washing powder.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc05",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This Delhi building opened to the public on New Year's Day in 1987, and its white marble came from the same Greek mountain that supplied the Parthenon.",
+        "It has nine doors and welcomes people of every religion, but allows no sermons and no musical instruments, and visitors are asked to keep silent inside.",
+        "The Iranian architect Fariborz Sahba designed it for the Bahai faith, and its popular name comes from India's national flower."
+      ],
+      "answer": "Lotus Temple",
+      "accept": [
+        "lotus temple",
+        "the lotus temple",
+        "bahai temple",
+        "baha'i temple",
+        "bahai house of worship",
+        "kamal mandir",
+        "lotus mandir"
+      ],
+      "explanation": "The Bahai House of Worship in Delhi, designed by Fariborz Sahba with 27 petals clad in Greek marble, is known to everyone as the Lotus Temple.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc06",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This television host was a child star in the late 1940s and 50s, and played the heroine as a little girl in Deedar and Baiju Bawra.",
+        "From 1972 to 1993 she sat down with film stars on Doordarshan, laughing merrily through what is often called India's first television talk show.",
+        "The show was Phool Khile Hain Gulshan Gulshan. She used only one name, and it is the Urdu word for a smile."
+      ],
+      "answer": "Tabassum",
+      "accept": [
+        "tabassum",
+        "baby tabassum",
+        "tabassum govil",
+        "tabasum"
+      ],
+      "explanation": "Former child star Baby Tabassum, whose name means smile, hosted Doordarshan's Phool Khile Hain Gulshan Gulshan from 1972 to 1993.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc07",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "In the 80s, even a family with a television might not own this machine. Many hired one for a special occasion, and the whole neighbourhood squeezed in and watched film after film.",
+        "Two Japanese rivals, Sony and JVC, fought a long battle over which kind of tape should go into it. Sony backed Betamax, and lost.",
+        "It sat next to the television and played VHS cassettes hired from a shop nearby. You were supposed to rewind them before giving them back."
+      ],
+      "answer": "VCR",
+      "accept": [
+        "vcr",
+        "vcp",
+        "video cassette recorder",
+        "video cassette player",
+        "video recorder",
+        "video player",
+        "video",
+        "v c r",
+        "v c p",
+        "vhs player",
+        "vcr player"
+      ],
+      "explanation": "The VCR, or video cassette recorder, was rented for family film marathons in 1980s India, and JVC's VHS tapes beat Sony's Betamax.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc08",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This Hyderabad-born actress was still a schoolgirl when she played Dev Anand's daughter in the 1985 film Hum Naujawan.",
+        "In 1994 she and Ajay Devgn had a hit in Vijaypath, where she danced to the song Ruk Ruk Ruk.",
+        "Shabana Azmi is her aunt, Maachis and Chandni Bar won her National Awards, and her screen name is a single word of four letters."
+      ],
+      "answer": "Tabu",
+      "accept": [
+        "tabu",
+        "taboo",
+        "tabbu",
+        "tabassum hashmi",
+        "tabassum fatima hashmi"
+      ],
+      "explanation": "Hyderabad-born Tabu, Shabana Azmi's niece, began as Dev Anand's screen daughter, became a star with Vijaypath and won National Awards for Maachis and Chandni Bar.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc09",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This dish is a pair. One half has to be soaked overnight, and the other, made of maida, is fried in moments and comes to the table blown up like a balloon.",
+        "The story goes that it reached Delhi in the 1940s with families from Punjab. In Paharganj, a shop called Sita Ram Diwan Chand became famous for serving just this one dish.",
+        "It is spicy chickpeas with puffy fried bread, served with pickle and raw onion, and best followed by a long nap."
+      ],
+      "answer": "Chhole bhature",
+      "accept": [
+        "chhole bhature",
+        "chole bhature",
+        "chole bhatura",
+        "chhole bhatura",
+        "chhola bhatura",
+        "chola bhatura",
+        "chana bhatura",
+        "channa bhatura",
+        "chole bhatoore",
+        "bhature",
+        "bhatura",
+        "chana bhature",
+        "chole bhaturey"
+      ],
+      "explanation": "Chhole bhature, soaked chickpeas with balloon-like fried bread, is a Delhi favourite with roots in Punjab, and it made Sita Ram Diwan Chand of Paharganj famous.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc10",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This schoolbag essential was a flat tin with a hinged lid. It came out of the bag for only one subject, and that subject was not art.",
+        "Inside lay a see-through half-moon, two see-through triangles, and metal tools with needle points that could prick a careless thumb.",
+        "It held a compass, a divider, a protractor and two set squares. Camlin is a famous maker, and the tin takes its name from a branch of mathematics."
+      ],
+      "answer": "Geometry box",
+      "accept": [
+        "geometry box",
+        "compass box",
+        "instrument box",
+        "geometry set",
+        "camlin box",
+        "geometry tin",
+        "mathematical instruments box"
+      ],
+      "explanation": "The geometry box was the schoolchild's flat tin of compass, divider, protractor and set squares, and Camlin is one of its best-known makers.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc11",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This actor's father was Jagdeep, the man who played the boastful timber merchant Soorma Bhopali in Sholay.",
+        "The son made his name as a dancing villain in Meri Jung in 1985, and then spent some 25 years clowning in the ads for Maggi Hot and Sweet sauce.",
+        "From 1996 he was on the television dance contest Boogie Woogie with his brother Naved and Ravi Behl, and later did the mad Hindi commentary for Takeshi's Castle."
+      ],
+      "answer": "Jaaved Jaaferi",
+      "accept": [
+        "jaaved jaaferi",
+        "javed jaffrey",
+        "javed jaffery",
+        "jaaved jaffrey",
+        "javed jaffri",
+        "javed jafri",
+        "jaaferi",
+        "jaffrey",
+        "jaffery",
+        "jafri",
+        "javed",
+        "jaaved"
+      ],
+      "explanation": "Jagdeep's son Jaaved Jaaferi danced into films with Meri Jung, sold Maggi sauce for years and was a fixture on Boogie Woogie and the Hindi Takeshi's Castle.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc12",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This game needed only paper and pencils, and it left a generation of Indian children dreading the letters Q and X.",
+        "Someone chose a letter, and everybody scribbled furiously until one player had filled all four columns and shouted that they were done.",
+        "If the letter was D, you might write Deepa, Delhi, donkey and door."
+      ],
+      "answer": "Name, Place, Animal, Thing",
+      "accept": [
+        "name place animal thing",
+        "name place animal and thing",
+        "name, place, animal, thing",
+        "name place thing animal",
+        "name place animal",
+        "npat"
+      ],
+      "explanation": "In Name, Place, Animal, Thing, everyone races to fill four columns with words that start with the same letter.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
+    },
+    {
+      "id": "q0102nc13",
+      "topic": "connect",
+      "connect": true,
+      "clues": [
+        "This game used a pack of cards with no kings, no queens and no suits. Two friends split the pack, and every card carried a whole list of numbers.",
+        "You called out one number from your top card, perhaps height or weight, and if yours was better, your friend's card became yours.",
+        "In the 90s the packs to own had WWF wrestlers, in the days of The Undertaker and Bret Hart. Its name is the word for a winning suit in bridge."
+      ],
+      "answer": "Trump cards",
+      "accept": [
+        "trump cards",
+        "trump card",
+        "wwf trump cards",
+        "wwf cards",
+        "wwe cards",
+        "wwe trump cards",
+        "top trumps",
+        "wrestling cards",
+        "wrestling trump cards",
+        "wrestler cards",
+        "trumps"
+      ],
+      "explanation": "Trump cards, compared number by number, were a school craze in 1990s India, above all the packs of WWF wrestlers.",
+      "created": "2027-01-02",
+      "themes": [
+        "nostalgia_mode"
+      ]
     }
   ]
 };
